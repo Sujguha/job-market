@@ -1,22 +1,30 @@
 [
   {
     "company": "Job-Room",
-    "count": 129
+    "count": 137
   },
   {
     "company": "Synsel Techniek",
-    "count": 59
-  },
-  {
-    "company": "Unknown",
-    "count": 19
+    "count": 54
   },
   {
     "company": "We ARE Recruitment Group",
     "count": 19
   },
   {
+    "company": "Unknown",
+    "count": 18
+  },
+  {
+    "company": "Bright Professionals",
+    "count": 18
+  },
+  {
     "company": "Jobgether",
+    "count": 17
+  },
+  {
+    "company": "AT&S Austria Technologie & Systemtechnik AG",
     "count": 15
   },
   {
@@ -24,19 +32,11 @@
     "count": 15
   },
   {
-    "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 14
-  },
-  {
-    "company": "Bright Professionals",
+    "company": "KIND GmbH & Co. KG",
     "count": 14
   },
   {
     "company": "FERCHAU GmbH",
-    "count": 13
-  },
-  {
-    "company": "KIND GmbH & Co. KG",
     "count": 12
   },
   {
@@ -56,15 +56,15 @@
     "count": 10
   },
   {
-    "company": "Orizon GmbH, Unit Aviation",
+    "company": "NTT",
+    "count": 10
+  },
+  {
+    "company": "PLATH GmbH & Co. KG",
     "count": 9
   },
   {
     "company": "Accenture",
-    "count": 9
-  },
-  {
-    "company": "Passion for People GmbH",
     "count": 9
   },
   {
@@ -76,11 +76,11 @@
     "count": 9
   },
   {
-    "company": "Advantest Europe GmbH",
+    "company": "e-shelter security GmbH",
     "count": 8
   },
   {
-    "company": "NTT",
+    "company": "Advantest Europe GmbH",
     "count": 8
   },
   {
