@@ -1,7 +1,7 @@
 [
   {
     "company": "Job-Room",
-    "count": 137
+    "count": 141
   },
   {
     "company": "Synsel Techniek",
@@ -20,8 +20,8 @@
     "count": 18
   },
   {
-    "company": "Jobgether",
-    "count": 17
+    "company": "FERCHAU GmbH",
+    "count": 15
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
@@ -32,16 +32,12 @@
     "count": 15
   },
   {
-    "company": "KIND GmbH & Co. KG",
+    "company": "Jobgether",
     "count": 14
   },
   {
-    "company": "FERCHAU GmbH",
-    "count": 12
-  },
-  {
-    "company": "CGI",
-    "count": 12
+    "company": "KIND GmbH & Co. KG",
+    "count": 14
   },
   {
     "company": "BJAK",
@@ -60,7 +56,7 @@
     "count": 10
   },
   {
-    "company": "PLATH GmbH & Co. KG",
+    "company": "Advantest Europe GmbH",
     "count": 9
   },
   {
@@ -72,7 +68,15 @@
     "count": 9
   },
   {
+    "company": "Richemont",
+    "count": 9
+  },
+  {
     "company": "Blockstream",
+    "count": 9
+  },
+  {
+    "company": "CGI",
     "count": 9
   },
   {
@@ -80,23 +84,19 @@
     "count": 8
   },
   {
-    "company": "Advantest Europe GmbH",
-    "count": 8
-  },
-  {
-    "company": "Lam Research",
-    "count": 8
-  },
-  {
     "company": "Google",
-    "count": 8
-  },
-  {
-    "company": "Richemont",
     "count": 8
   },
   {
     "company": "ASML",
     "count": 8
+  },
+  {
+    "company": "Team EIFFEL",
+    "count": 8
+  },
+  {
+    "company": "PLATH GmbH & Co. KG",
+    "count": 7
   }
 ]
