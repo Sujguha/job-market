@@ -1,27 +1,27 @@
 [
   {
     "company": "Job-Room",
-    "count": 141
+    "count": 138
   },
   {
     "company": "Synsel Techniek",
-    "count": 54
+    "count": 57
   },
   {
     "company": "We ARE Recruitment Group",
     "count": 19
   },
   {
-    "company": "Unknown",
-    "count": 18
-  },
-  {
-    "company": "Bright Professionals",
-    "count": 18
-  },
-  {
     "company": "FERCHAU GmbH",
-    "count": 15
+    "count": 17
+  },
+  {
+    "company": "Jobgether",
+    "count": 16
+  },
+  {
+    "company": "Unknown",
+    "count": 16
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
@@ -32,19 +32,43 @@
     "count": 15
   },
   {
-    "company": "Jobgether",
-    "count": 14
+    "company": "Bright Professionals",
+    "count": 15
+  },
+  {
+    "company": "Jockel Brandschutztechnik-Service GmbH",
+    "count": 13
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 14
+    "count": 12
+  },
+  {
+    "company": "NTT",
+    "count": 12
+  },
+  {
+    "company": "CGI",
+    "count": 12
+  },
+  {
+    "company": "Advantest Europe GmbH",
+    "count": 11
   },
   {
     "company": "BJAK",
     "count": 11
   },
   {
-    "company": "mycareernow GmbH",
+    "company": "CGM",
+    "count": 10
+  },
+  {
+    "company": "Haufe Group SE",
+    "count": 10
+  },
+  {
+    "company": "Eaton Corporation",
     "count": 10
   },
   {
@@ -52,11 +76,7 @@
     "count": 10
   },
   {
-    "company": "NTT",
-    "count": 10
-  },
-  {
-    "company": "Advantest Europe GmbH",
+    "company": "Instaffo GmbH",
     "count": 9
   },
   {
@@ -64,23 +84,11 @@
     "count": 9
   },
   {
-    "company": "Eaton Corporation",
-    "count": 9
-  },
-  {
-    "company": "Richemont",
-    "count": 9
-  },
-  {
     "company": "Blockstream",
     "count": 9
   },
   {
-    "company": "CGI",
-    "count": 9
-  },
-  {
-    "company": "e-shelter security GmbH",
+    "company": "Lam Research",
     "count": 8
   },
   {
@@ -88,15 +96,7 @@
     "count": 8
   },
   {
-    "company": "ASML",
+    "company": "Richemont",
     "count": 8
-  },
-  {
-    "company": "Team EIFFEL",
-    "count": 8
-  },
-  {
-    "company": "PLATH GmbH & Co. KG",
-    "count": 7
   }
 ]
