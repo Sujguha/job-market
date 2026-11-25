@@ -1,30 +1,38 @@
 [
   {
     "company": "Job-Room",
-    "count": 138
+    "count": 153
   },
   {
     "company": "Synsel Techniek",
-    "count": 57
-  },
-  {
-    "company": "We ARE Recruitment Group",
-    "count": 19
+    "count": 53
   },
   {
     "company": "FERCHAU GmbH",
-    "count": 17
-  },
-  {
-    "company": "Jobgether",
-    "count": 16
+    "count": 18
   },
   {
     "company": "Unknown",
+    "count": 18
+  },
+  {
+    "company": "We ARE Recruitment Group",
+    "count": 18
+  },
+  {
+    "company": "Jockel Brandschutztechnik-Service GmbH",
     "count": 16
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
+    "count": 16
+  },
+  {
+    "company": "Jobgether",
+    "count": 15
+  },
+  {
+    "company": "Orizon GmbH, Unit Aviation",
     "count": 15
   },
   {
@@ -32,19 +40,11 @@
     "count": 15
   },
   {
-    "company": "Bright Professionals",
-    "count": 15
-  },
-  {
-    "company": "Jockel Brandschutztechnik-Service GmbH",
-    "count": 13
-  },
-  {
     "company": "KIND GmbH & Co. KG",
-    "count": 12
+    "count": 14
   },
   {
-    "company": "NTT",
+    "company": "Bright Professionals",
     "count": 12
   },
   {
@@ -52,19 +52,11 @@
     "count": 12
   },
   {
-    "company": "Advantest Europe GmbH",
-    "count": 11
-  },
-  {
     "company": "BJAK",
     "count": 11
   },
   {
-    "company": "CGM",
-    "count": 10
-  },
-  {
-    "company": "Haufe Group SE",
+    "company": "Advantest Europe GmbH",
     "count": 10
   },
   {
@@ -76,7 +68,7 @@
     "count": 10
   },
   {
-    "company": "Instaffo GmbH",
+    "company": "CGM",
     "count": 9
   },
   {
@@ -84,11 +76,19 @@
     "count": 9
   },
   {
+    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+    "count": 9
+  },
+  {
+    "company": "Richemont",
+    "count": 9
+  },
+  {
     "company": "Blockstream",
     "count": 9
   },
   {
-    "company": "Lam Research",
+    "company": "ABB",
     "count": 8
   },
   {
@@ -96,7 +96,7 @@
     "count": 8
   },
   {
-    "company": "Richemont",
+    "company": "Hamilton AG",
     "count": 8
   }
 ]
