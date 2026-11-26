@@ -1,75 +1,63 @@
 [
   {
     "company": "Job-Room",
-    "count": 153
+    "count": 148
   },
   {
     "company": "Synsel Techniek",
     "count": 53
   },
   {
+    "company": "KIND GmbH & Co. KG",
+    "count": 17
+  },
+  {
     "company": "FERCHAU GmbH",
-    "count": 18
+    "count": 17
   },
   {
     "company": "Unknown",
-    "count": 18
+    "count": 17
   },
   {
     "company": "We ARE Recruitment Group",
-    "count": 18
-  },
-  {
-    "company": "Jockel Brandschutztechnik-Service GmbH",
-    "count": 16
+    "count": 17
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
     "count": 16
   },
   {
-    "company": "Jobgether",
-    "count": 15
-  },
-  {
-    "company": "Orizon GmbH, Unit Aviation",
-    "count": 15
-  },
-  {
     "company": "PricewaterhouseCoopers",
     "count": 15
   },
   {
-    "company": "KIND GmbH & Co. KG",
-    "count": 14
-  },
-  {
     "company": "Bright Professionals",
-    "count": 12
+    "count": 13
   },
   {
     "company": "CGI",
     "count": 12
   },
   {
+    "company": "Jobgether",
+    "count": 11
+  },
+  {
     "company": "BJAK",
     "count": 11
   },
   {
-    "company": "Advantest Europe GmbH",
+    "company": "Richemont",
+    "count": 11
+  },
+  {
+    "company": "Haufe Group SE",
     "count": 10
   },
   {
     "company": "Eaton Corporation",
     "count": 10
-  },
-  {
-    "company": "XXXLdigital - Part of XXXL Group",
-    "count": 10
-  },
-  {
-    "company": "CGM",
-    "count": 9
   },
   {
     "company": "Accenture",
@@ -80,7 +68,7 @@
     "count": 9
   },
   {
-    "company": "Richemont",
+    "company": "XXXLdigital - Part of XXXL Group",
     "count": 9
   },
   {
@@ -88,8 +76,8 @@
     "count": 9
   },
   {
-    "company": "ABB",
-    "count": 8
+    "company": "Stryker",
+    "count": 9
   },
   {
     "company": "Google",
@@ -98,5 +86,17 @@
   {
     "company": "Hamilton AG",
     "count": 8
+  },
+  {
+    "company": "Team EIFFEL",
+    "count": 8
+  },
+  {
+    "company": "e-shelter security GmbH",
+    "count": 7
+  },
+  {
+    "company": "Hitachi",
+    "count": 7
   }
 ]
