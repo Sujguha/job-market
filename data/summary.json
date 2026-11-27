@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-11-26T16:17:29+00:00",
-  "total_postings": 2318,
+  "last_updated": "2026-11-27T16:02:46+00:00",
+  "total_postings": 2325,
   "by_country": {
-    "Germany": 706,
+    "Germany": 716,
     "Austria": 404,
-    "Switzerland": 601,
-    "Netherlands": 607
+    "Switzerland": 600,
+    "Netherlands": 605
   },
   "roles_tracked": [
     "Program Manager",

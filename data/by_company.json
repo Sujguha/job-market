@@ -1,58 +1,54 @@
 [
   {
     "company": "Job-Room",
-    "count": 148
+    "count": 142
   },
   {
     "company": "Synsel Techniek",
-    "count": 53
+    "count": 57
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 17
+    "count": 24
   },
   {
-    "company": "FERCHAU GmbH",
-    "count": 17
+    "company": "We ARE Recruitment Group",
+    "count": 19
   },
   {
     "company": "Unknown",
     "count": 17
   },
   {
-    "company": "We ARE Recruitment Group",
-    "count": 17
-  },
-  {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 16
-  },
-  {
-    "company": "PricewaterhouseCoopers",
     "count": 15
   },
   {
+    "company": "FERCHAU GmbH",
+    "count": 14
+  },
+  {
+    "company": "PricewaterhouseCoopers",
+    "count": 14
+  },
+  {
     "company": "Bright Professionals",
-    "count": 13
+    "count": 14
+  },
+  {
+    "company": "Richemont",
+    "count": 12
   },
   {
     "company": "CGI",
     "count": 12
   },
   {
-    "company": "Jobgether",
-    "count": 11
-  },
-  {
     "company": "BJAK",
     "count": 11
   },
   {
-    "company": "Richemont",
-    "count": 11
-  },
-  {
-    "company": "Haufe Group SE",
+    "company": "Bosch Gruppe",
     "count": 10
   },
   {
@@ -64,11 +60,19 @@
     "count": 9
   },
   {
+    "company": "Haufe Group SE",
+    "count": 9
+  },
+  {
+    "company": "Passion for People GmbH",
+    "count": 9
+  },
+  {
     "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
     "count": 9
   },
   {
-    "company": "XXXLdigital - Part of XXXL Group",
+    "company": "Andritz AG",
     "count": 9
   },
   {
@@ -80,23 +84,19 @@
     "count": 9
   },
   {
+    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
+    "count": 8
+  },
+  {
+    "company": "Akkodis",
+    "count": 8
+  },
+  {
+    "company": "XXXLdigital - Part of XXXL Group",
+    "count": 8
+  },
+  {
     "company": "Google",
     "count": 8
-  },
-  {
-    "company": "Hamilton AG",
-    "count": 8
-  },
-  {
-    "company": "Team EIFFEL",
-    "count": 8
-  },
-  {
-    "company": "e-shelter security GmbH",
-    "count": 7
-  },
-  {
-    "company": "Hitachi",
-    "count": 7
   }
 ]
