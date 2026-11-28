@@ -1,19 +1,23 @@
 [
   {
     "company": "Job-Room",
-    "count": 142
+    "count": 131
   },
   {
     "company": "Synsel Techniek",
-    "count": 57
+    "count": 54
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 24
+    "count": 25
+  },
+  {
+    "company": "Orizon GmbH, Unit Aviation",
+    "count": 18
   },
   {
     "company": "We ARE Recruitment Group",
-    "count": 19
+    "count": 18
   },
   {
     "company": "Unknown",
@@ -24,31 +28,35 @@
     "count": 15
   },
   {
-    "company": "FERCHAU GmbH",
-    "count": 14
-  },
-  {
     "company": "PricewaterhouseCoopers",
-    "count": 14
-  },
-  {
-    "company": "Bright Professionals",
-    "count": 14
+    "count": 15
   },
   {
     "company": "Richemont",
     "count": 12
   },
   {
-    "company": "CGI",
-    "count": 12
-  },
-  {
-    "company": "BJAK",
+    "company": "FERCHAU GmbH",
     "count": 11
   },
   {
-    "company": "Bosch Gruppe",
+    "company": "Andritz AG",
+    "count": 11
+  },
+  {
+    "company": "Bright Professionals",
+    "count": 11
+  },
+  {
+    "company": "CGI",
+    "count": 11
+  },
+  {
+    "company": "Accenture",
+    "count": 10
+  },
+  {
+    "company": "mycareernow GmbH",
     "count": 10
   },
   {
@@ -56,8 +64,8 @@
     "count": 10
   },
   {
-    "company": "Accenture",
-    "count": 9
+    "company": "BJAK",
+    "count": 10
   },
   {
     "company": "Haufe Group SE",
@@ -72,14 +80,6 @@
     "count": 9
   },
   {
-    "company": "Andritz AG",
-    "count": 9
-  },
-  {
-    "company": "Blockstream",
-    "count": 9
-  },
-  {
     "company": "Stryker",
     "count": 9
   },
@@ -88,15 +88,15 @@
     "count": 8
   },
   {
+    "company": "Bosch Gruppe",
+    "count": 8
+  },
+  {
     "company": "Akkodis",
     "count": 8
   },
   {
     "company": "XXXLdigital - Part of XXXL Group",
-    "count": 8
-  },
-  {
-    "company": "Google",
     "count": 8
   }
 ]
