@@ -1,19 +1,15 @@
 [
   {
     "company": "Job-Room",
-    "count": 131
+    "count": 127
   },
   {
     "company": "Synsel Techniek",
-    "count": 54
+    "count": 53
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 25
-  },
-  {
-    "company": "Orizon GmbH, Unit Aviation",
-    "count": 18
+    "count": 24
   },
   {
     "company": "We ARE Recruitment Group",
@@ -32,23 +28,23 @@
     "count": 15
   },
   {
+    "company": "FERCHAU GmbH",
+    "count": 13
+  },
+  {
+    "company": "CGI",
+    "count": 13
+  },
+  {
     "company": "Richemont",
     "count": 12
   },
   {
-    "company": "FERCHAU GmbH",
-    "count": 11
-  },
-  {
-    "company": "Andritz AG",
+    "company": "BJAK",
     "count": 11
   },
   {
     "company": "Bright Professionals",
-    "count": 11
-  },
-  {
-    "company": "CGI",
     "count": 11
   },
   {
@@ -61,10 +57,6 @@
   },
   {
     "company": "Eaton Corporation",
-    "count": 10
-  },
-  {
-    "company": "BJAK",
     "count": 10
   },
   {
@@ -92,11 +84,19 @@
     "count": 8
   },
   {
+    "company": "Hitachi",
+    "count": 8
+  },
+  {
     "company": "Akkodis",
     "count": 8
   },
   {
     "company": "XXXLdigital - Part of XXXL Group",
+    "count": 8
+  },
+  {
+    "company": "Google",
     "count": 8
   }
 ]
