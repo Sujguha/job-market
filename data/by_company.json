@@ -1,34 +1,34 @@
 [
   {
     "company": "Job-Room",
-    "count": 127
+    "count": 117
   },
   {
     "company": "Synsel Techniek",
     "count": 53
   },
   {
-    "company": "KIND GmbH & Co. KG",
-    "count": 24
-  },
-  {
     "company": "We ARE Recruitment Group",
     "count": 18
   },
   {
-    "company": "Unknown",
-    "count": 17
+    "company": "KIND GmbH & Co. KG",
+    "count": 16
   },
   {
-    "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 15
+    "company": "Unknown",
+    "count": 16
   },
   {
     "company": "PricewaterhouseCoopers",
     "count": 15
   },
   {
-    "company": "FERCHAU GmbH",
+    "company": "AT&S Austria Technologie & Systemtechnik AG",
+    "count": 14
+  },
+  {
+    "company": "Bright Professionals",
     "count": 13
   },
   {
@@ -36,15 +36,19 @@
     "count": 13
   },
   {
+    "company": "FERCHAU GmbH",
+    "count": 12
+  },
+  {
+    "company": "Andritz AG",
+    "count": 12
+  },
+  {
     "company": "Richemont",
     "count": 12
   },
   {
     "company": "BJAK",
-    "count": 11
-  },
-  {
-    "company": "Bright Professionals",
     "count": 11
   },
   {
@@ -57,6 +61,10 @@
   },
   {
     "company": "Eaton Corporation",
+    "count": 10
+  },
+  {
+    "company": "Bij Oranje",
     "count": 10
   },
   {
@@ -84,19 +92,11 @@
     "count": 8
   },
   {
-    "company": "Hitachi",
-    "count": 8
-  },
-  {
     "company": "Akkodis",
     "count": 8
   },
   {
     "company": "XXXLdigital - Part of XXXL Group",
-    "count": 8
-  },
-  {
-    "company": "Google",
     "count": 8
   }
 ]
