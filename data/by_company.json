@@ -1,34 +1,50 @@
 [
   {
     "company": "Job-Room",
-    "count": 117
+    "count": 151
   },
   {
     "company": "Synsel Techniek",
-    "count": 53
+    "count": 31
+  },
+  {
+    "company": "mycareernow GmbH",
+    "count": 20
   },
   {
     "company": "We ARE Recruitment Group",
     "count": 18
   },
   {
-    "company": "KIND GmbH & Co. KG",
+    "company": "Bij Oranje",
+    "count": 18
+  },
+  {
+    "company": "AT&S Austria Technologie & Systemtechnik AG",
+    "count": 16
+  },
+  {
+    "company": "Andritz AG",
     "count": 16
   },
   {
     "company": "Unknown",
-    "count": 16
+    "count": 15
   },
   {
     "company": "PricewaterhouseCoopers",
     "count": 15
   },
   {
-    "company": "AT&S Austria Technologie & Systemtechnik AG",
+    "company": "Bright Professionals",
     "count": 14
   },
   {
-    "company": "Bright Professionals",
+    "company": "Orizon GmbH, Unit Aviation",
+    "count": 13
+  },
+  {
+    "company": "Richemont",
     "count": 13
   },
   {
@@ -36,16 +52,8 @@
     "count": 13
   },
   {
-    "company": "FERCHAU GmbH",
-    "count": 12
-  },
-  {
-    "company": "Andritz AG",
-    "count": 12
-  },
-  {
-    "company": "Richemont",
-    "count": 12
+    "company": "KIND GmbH & Co. KG",
+    "count": 11
   },
   {
     "company": "BJAK",
@@ -56,19 +64,15 @@
     "count": 10
   },
   {
-    "company": "mycareernow GmbH",
-    "count": 10
-  },
-  {
     "company": "Eaton Corporation",
     "count": 10
   },
   {
-    "company": "Bij Oranje",
-    "count": 10
+    "company": "Akkodis",
+    "count": 9
   },
   {
-    "company": "Haufe Group SE",
+    "company": "Jobgether",
     "count": 9
   },
   {
@@ -80,23 +84,19 @@
     "count": 9
   },
   {
+    "company": "Randstad Professional",
+    "count": 9
+  },
+  {
+    "company": "Talent&Pro",
+    "count": 9
+  },
+  {
     "company": "Stryker",
     "count": 9
   },
   {
     "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
-    "count": 8
-  },
-  {
-    "company": "Bosch Gruppe",
-    "count": 8
-  },
-  {
-    "company": "Akkodis",
-    "count": 8
-  },
-  {
-    "company": "XXXLdigital - Part of XXXL Group",
     "count": 8
   }
 ]
