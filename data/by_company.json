@@ -1,22 +1,22 @@
 [
   {
     "company": "Job-Room",
-    "count": 151
-  },
-  {
-    "company": "Synsel Techniek",
-    "count": 31
+    "count": 166
   },
   {
     "company": "mycareernow GmbH",
-    "count": 20
-  },
-  {
-    "company": "We ARE Recruitment Group",
-    "count": 18
+    "count": 47
   },
   {
     "company": "Bij Oranje",
+    "count": 23
+  },
+  {
+    "company": "Jockel Brandschutztechnik-Service GmbH",
+    "count": 22
+  },
+  {
+    "company": "Unknown",
     "count": 18
   },
   {
@@ -24,35 +24,47 @@
     "count": 16
   },
   {
-    "company": "Andritz AG",
+    "company": "We ARE Recruitment Group",
     "count": 16
   },
   {
-    "company": "Unknown",
-    "count": 15
-  },
-  {
-    "company": "PricewaterhouseCoopers",
+    "company": "Andritz AG",
     "count": 15
   },
   {
     "company": "Bright Professionals",
+    "count": 15
+  },
+  {
+    "company": "PricewaterhouseCoopers",
     "count": 14
   },
   {
-    "company": "Orizon GmbH, Unit Aviation",
-    "count": 13
-  },
-  {
-    "company": "Richemont",
-    "count": 13
+    "company": "Talent&Pro",
+    "count": 14
   },
   {
     "company": "CGI",
     "count": 13
   },
   {
-    "company": "KIND GmbH & Co. KG",
+    "company": "FERCHAU GmbH",
+    "count": 12
+  },
+  {
+    "company": "Jobgether",
+    "count": 12
+  },
+  {
+    "company": "Richemont",
+    "count": 12
+  },
+  {
+    "company": "Werken bij VDL",
+    "count": 12
+  },
+  {
+    "company": "Eaton Corporation",
     "count": 11
   },
   {
@@ -60,19 +72,19 @@
     "count": 11
   },
   {
-    "company": "Accenture",
-    "count": 10
-  },
-  {
-    "company": "Eaton Corporation",
-    "count": 10
+    "company": "KIND GmbH & Co. KG",
+    "count": 9
   },
   {
     "company": "Akkodis",
     "count": 9
   },
   {
-    "company": "Jobgether",
+    "company": "HENSOLDT",
+    "count": 9
+  },
+  {
+    "company": "Accenture",
     "count": 9
   },
   {
@@ -84,19 +96,7 @@
     "count": 9
   },
   {
-    "company": "Randstad Professional",
+    "company": "Ministerie van Defensie",
     "count": 9
-  },
-  {
-    "company": "Talent&Pro",
-    "count": 9
-  },
-  {
-    "company": "Stryker",
-    "count": 9
-  },
-  {
-    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
-    "count": 8
   }
 ]
