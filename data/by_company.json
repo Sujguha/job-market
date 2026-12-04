@@ -1,46 +1,42 @@
 [
   {
     "company": "Job-Room",
-    "count": 166
+    "count": 156
   },
   {
-    "company": "mycareernow GmbH",
+    "company": "Itera Campus",
     "count": 47
   },
   {
-    "company": "Bij Oranje",
-    "count": 23
-  },
-  {
-    "company": "Jockel Brandschutztechnik-Service GmbH",
-    "count": 22
+    "company": "mycareernow GmbH",
+    "count": 25
   },
   {
     "company": "Unknown",
-    "count": 18
+    "count": 19
+  },
+  {
+    "company": "Andritz AG",
+    "count": 17
+  },
+  {
+    "company": "Bij Oranje",
+    "count": 17
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
     "count": 16
   },
   {
-    "company": "We ARE Recruitment Group",
-    "count": 16
-  },
-  {
-    "company": "Andritz AG",
-    "count": 15
-  },
-  {
-    "company": "Bright Professionals",
-    "count": 15
+    "company": "KIND GmbH & Co. KG",
+    "count": 14
   },
   {
     "company": "PricewaterhouseCoopers",
     "count": 14
   },
   {
-    "company": "Talent&Pro",
+    "company": "We ARE Recruitment Group",
     "count": 14
   },
   {
@@ -48,11 +44,11 @@
     "count": 13
   },
   {
-    "company": "FERCHAU GmbH",
-    "count": 12
+    "company": "Talent&Pro",
+    "count": 13
   },
   {
-    "company": "Jobgether",
+    "company": "BWI GmbH",
     "count": 12
   },
   {
@@ -60,11 +56,19 @@
     "count": 12
   },
   {
+    "company": "Bright Professionals",
+    "count": 12
+  },
+  {
     "company": "Werken bij VDL",
     "count": 12
   },
   {
-    "company": "Eaton Corporation",
+    "company": "Akkodis",
+    "count": 11
+  },
+  {
+    "company": "Jobgether",
     "count": 11
   },
   {
@@ -72,19 +76,15 @@
     "count": 11
   },
   {
-    "company": "KIND GmbH & Co. KG",
-    "count": 9
+    "company": "CompuGroup Medical SE & Co. KGaA",
+    "count": 10
   },
   {
-    "company": "Akkodis",
-    "count": 9
+    "company": "Ministerie van Defensie",
+    "count": 10
   },
   {
-    "company": "HENSOLDT",
-    "count": 9
-  },
-  {
-    "company": "Accenture",
+    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
     "count": 9
   },
   {
@@ -92,11 +92,11 @@
     "count": 9
   },
   {
-    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+    "company": "Eaton Corporation",
     "count": 9
   },
   {
-    "company": "Ministerie van Defensie",
+    "company": "ASML",
     "count": 9
   }
 ]
