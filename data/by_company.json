@@ -1,38 +1,38 @@
 [
   {
     "company": "Job-Room",
-    "count": 156
+    "count": 136
   },
   {
     "company": "Itera Campus",
-    "count": 47
+    "count": 64
   },
   {
     "company": "mycareernow GmbH",
-    "count": 25
+    "count": 28
   },
   {
-    "company": "Unknown",
-    "count": 19
-  },
-  {
-    "company": "Andritz AG",
-    "count": 17
+    "company": "Synsel Techniek",
+    "count": 27
   },
   {
     "company": "Bij Oranje",
-    "count": 17
+    "count": 20
   },
   {
-    "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 16
+    "company": "Unknown",
+    "count": 15
+  },
+  {
+    "company": "PricewaterhouseCoopers",
+    "count": 15
   },
   {
     "company": "KIND GmbH & Co. KG",
     "count": 14
   },
   {
-    "company": "PricewaterhouseCoopers",
+    "company": "AT&S Austria Technologie & Systemtechnik AG",
     "count": 14
   },
   {
@@ -40,35 +40,23 @@
     "count": 14
   },
   {
+    "company": "Bright Professionals",
+    "count": 14
+  },
+  {
+    "company": "Jobgether",
+    "count": 13
+  },
+  {
     "company": "CGI",
     "count": 13
   },
   {
-    "company": "Talent&Pro",
-    "count": 13
-  },
-  {
-    "company": "BWI GmbH",
+    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
     "count": 12
   },
   {
-    "company": "Richemont",
-    "count": 12
-  },
-  {
-    "company": "Bright Professionals",
-    "count": 12
-  },
-  {
-    "company": "Werken bij VDL",
-    "count": 12
-  },
-  {
-    "company": "Akkodis",
-    "count": 11
-  },
-  {
-    "company": "Jobgether",
+    "company": "Andritz AG",
     "count": 11
   },
   {
@@ -76,27 +64,39 @@
     "count": 11
   },
   {
-    "company": "CompuGroup Medical SE & Co. KGaA",
-    "count": 10
+    "company": "Richemont",
+    "count": 11
   },
   {
-    "company": "Ministerie van Defensie",
-    "count": 10
-  },
-  {
-    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
-    "count": 9
+    "company": "Talent&Pro",
+    "count": 11
   },
   {
     "company": "Passion for People GmbH",
     "count": 9
   },
   {
-    "company": "Eaton Corporation",
+    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+    "count": 9
+  },
+  {
+    "company": "Accenture",
     "count": 9
   },
   {
     "company": "ASML",
     "count": 9
+  },
+  {
+    "company": "Stryker",
+    "count": 9
+  },
+  {
+    "company": "HENSOLDT",
+    "count": 8
+  },
+  {
+    "company": "CompuGroup Medical SE & Co. KGaA",
+    "count": 8
   }
 ]
