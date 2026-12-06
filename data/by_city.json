@@ -2,224 +2,216 @@
   {
     "city": "Deutschland",
     "country": "Germany",
-    "count": 188,
-    "avg_days_open": 34.7,
-    "lat": 52.6809,
-    "lon": 13.5836
+    "count": 209,
+    "avg_days_open": 30.5,
+    "lat": null,
+    "lon": null
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
-    "count": 188,
-    "avg_days_open": 71.3,
+    "count": 193,
+    "avg_days_open": 70.3,
     "lat": null,
     "lon": null
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
-    "count": 159,
-    "avg_days_open": 91.3,
+    "count": 161,
+    "avg_days_open": 89.3,
     "lat": 53.4214,
     "lon": 6.8648
   },
   {
     "city": "Österreich",
     "country": "Austria",
-    "count": 113,
-    "avg_days_open": 64.4,
+    "count": 114,
+    "avg_days_open": 60.2,
     "lat": null,
     "lon": null
   },
   {
     "city": "Wien",
     "country": "Austria",
-    "count": 109,
-    "avg_days_open": 80.7,
+    "count": 113,
+    "avg_days_open": 78.4,
     "lat": 48.2081,
     "lon": 16.354
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
-    "count": 92,
-    "avg_days_open": 28.7,
-    "lat": 47.3744,
-    "lon": 8.5266
+    "count": 91,
+    "avg_days_open": 29.7,
+    "lat": 47.3745,
+    "lon": 8.5269
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
-    "count": 59,
-    "avg_days_open": 59.7,
+    "count": 60,
+    "avg_days_open": 57.7,
     "lat": 52.355,
     "lon": 4.9194
   },
   {
     "city": "Hamburg",
     "country": "Germany",
-    "count": 42,
-    "avg_days_open": 11.8,
+    "count": 39,
+    "avg_days_open": 13.2,
     "lat": 53.5574,
     "lon": 9.9873
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
-    "count": 38,
-    "avg_days_open": 60.0,
+    "count": 36,
+    "avg_days_open": 64.2,
     "lat": 52.1215,
     "lon": 5.083
+  },
+  {
+    "city": "Bern",
+    "country": "Switzerland",
+    "count": 25,
+    "avg_days_open": 15.3,
+    "lat": 46.946,
+    "lon": 7.4244
   },
   {
     "city": "Rotterdam",
     "country": "Netherlands",
     "count": 25,
-    "avg_days_open": 35.2,
+    "avg_days_open": 36.2,
     "lat": 51.9186,
     "lon": 4.4465
-  },
-  {
-    "city": "Berlin",
-    "country": "Germany",
-    "count": 24,
-    "avg_days_open": 43.1,
-    "lat": 52.5077,
-    "lon": 13.4208
-  },
-  {
-    "city": "Bern",
-    "country": "Switzerland",
-    "count": 23,
-    "avg_days_open": 16.6,
-    "lat": 46.9459,
-    "lon": 7.4244
   },
   {
     "city": "Den Haag",
     "country": "Netherlands",
     "count": 22,
-    "avg_days_open": 14.0,
+    "avg_days_open": 14.7,
     "lat": 52.0713,
     "lon": 4.3
   },
   {
-    "city": "Frankfurt am Main",
+    "city": "Berlin",
     "country": "Germany",
     "count": 19,
-    "avg_days_open": 24.7,
-    "lat": 50.1297,
-    "lon": 8.6506
+    "avg_days_open": 26.0,
+    "lat": 52.5077,
+    "lon": 13.4208
+  },
+  {
+    "city": "Linz",
+    "country": "Austria",
+    "count": 19,
+    "avg_days_open": 20.5,
+    "lat": 48.2903,
+    "lon": 14.2935
   },
   {
     "city": "Kanton Genf",
     "country": "Switzerland",
     "count": 19,
-    "avg_days_open": 29.1,
+    "avg_days_open": 29.9,
     "lat": null,
     "lon": null
   },
   {
-    "city": "Linz",
-    "country": "Austria",
-    "count": 18,
-    "avg_days_open": 20.6,
-    "lat": 48.2903,
-    "lon": 14.2935
-  },
-  {
     "city": "Leoben",
     "country": "Austria",
-    "count": 17,
-    "avg_days_open": 12.4,
+    "count": 18,
+    "avg_days_open": 12.7,
     "lat": 47.3712,
     "lon": 15.0852
   },
   {
-    "city": "Veldhoven",
-    "country": "Netherlands",
-    "count": 16,
-    "avg_days_open": 69.8,
-    "lat": 51.4292,
-    "lon": 5.4025
-  },
-  {
     "city": "Köln",
     "country": "Germany",
-    "count": 15,
-    "avg_days_open": 21.3,
+    "count": 16,
+    "avg_days_open": 20.8,
     "lat": 50.9402,
     "lon": 6.97
+  },
+  {
+    "city": "Eindhoven",
+    "country": "Netherlands",
+    "count": 16,
+    "avg_days_open": 45.3,
+    "lat": 51.4394,
+    "lon": 5.4023
+  },
+  {
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "count": 15,
+    "avg_days_open": 23.5,
+    "lat": 50.1297,
+    "lon": 8.6506
   },
   {
     "city": "München",
     "country": "Germany",
     "count": 15,
-    "avg_days_open": 12.0,
+    "avg_days_open": 13.1,
     "lat": 48.1374,
     "lon": 11.5557
   },
   {
-    "city": "Eindhoven",
+    "city": "Veldhoven",
     "country": "Netherlands",
     "count": 15,
-    "avg_days_open": 43.7,
-    "lat": 51.4394,
-    "lon": 5.4023
-  },
-  {
-    "city": "Genf",
-    "country": "Switzerland",
-    "count": 14,
-    "avg_days_open": 9.1,
-    "lat": 46.2058,
-    "lon": 6.1456
+    "avg_days_open": 73.1,
+    "lat": 51.4287,
+    "lon": 5.4031
   },
   {
     "city": "Arnhem",
     "country": "Netherlands",
-    "count": 14,
-    "avg_days_open": 73.3,
+    "count": 15,
+    "avg_days_open": 69.5,
     "lat": 51.9508,
     "lon": 5.835
   },
   {
     "city": "Salzburg",
     "country": "Austria",
-    "count": 13,
-    "avg_days_open": 40.4,
+    "count": 14,
+    "avg_days_open": 37.3,
     "lat": 47.8014,
     "lon": 13.0385
   },
   {
-    "city": "Basel",
+    "city": "Genf",
     "country": "Switzerland",
     "count": 13,
-    "avg_days_open": 26.8,
-    "lat": 47.557,
-    "lon": 7.5876
-  },
-  {
-    "city": "Bremen",
-    "country": "Germany",
-    "count": 12,
-    "avg_days_open": 8.5,
-    "lat": 53.104,
-    "lon": 8.7865
+    "avg_days_open": 10.8,
+    "lat": 46.206,
+    "lon": 6.1455
   },
   {
     "city": "Graz",
     "country": "Austria",
     "count": 12,
-    "avg_days_open": 34.9,
+    "avg_days_open": 35.6,
     "lat": 47.0705,
     "lon": 15.4394
+  },
+  {
+    "city": "Basel",
+    "country": "Switzerland",
+    "count": 12,
+    "avg_days_open": 28.7,
+    "lat": 47.557,
+    "lon": 7.5875
   },
   {
     "city": "Altstadt",
     "country": "Germany",
     "count": 11,
-    "avg_days_open": 119.4,
+    "avg_days_open": 120.4,
     "lat": 51.581,
     "lon": 8.6708
   },
@@ -227,23 +219,39 @@
     "city": "Jenbach",
     "country": "Austria",
     "count": 10,
-    "avg_days_open": 66.5,
+    "avg_days_open": 66.8,
     "lat": 47.4029,
     "lon": 11.7663
   },
   {
     "city": "Baden",
     "country": "Switzerland",
-    "count": 9,
-    "avg_days_open": 7.8,
+    "count": 10,
+    "avg_days_open": 8.7,
     "lat": 47.4745,
     "lon": 8.3014
+  },
+  {
+    "city": "Ulm",
+    "country": "Germany",
+    "count": 9,
+    "avg_days_open": 7.6,
+    "lat": 48.3831,
+    "lon": 9.8569
+  },
+  {
+    "city": "Bremen",
+    "country": "Germany",
+    "count": 9,
+    "avg_days_open": 11.3,
+    "lat": 53.104,
+    "lon": 8.7865
   },
   {
     "city": "Bonaduz",
     "country": "Switzerland",
     "count": 9,
-    "avg_days_open": 38.9,
+    "avg_days_open": 39.9,
     "lat": 46.8123,
     "lon": 9.4002
   },
@@ -251,39 +259,31 @@
     "city": "Zug",
     "country": "Switzerland",
     "count": 9,
-    "avg_days_open": 59.6,
+    "avg_days_open": 60.6,
     "lat": 47.1662,
     "lon": 8.5154
-  },
-  {
-    "city": "Ulm",
-    "country": "Germany",
-    "count": 8,
-    "avg_days_open": 7.5,
-    "lat": 48.3831,
-    "lon": 9.8569
   },
   {
     "city": "Hannover",
     "country": "Germany",
     "count": 7,
-    "avg_days_open": 9.4,
+    "avg_days_open": 10.4,
     "lat": 52.3788,
     "lon": 9.7428
   },
   {
-    "city": "Innere Stadt",
-    "country": "Austria",
+    "city": "Innenstadt",
+    "country": "Germany",
     "count": 7,
-    "avg_days_open": 22.3,
-    "lat": 48.2086,
-    "lon": 16.3702
+    "avg_days_open": 5.7,
+    "lat": 50.8981,
+    "lon": 8.4412
   },
   {
     "city": "Leopoldstadt",
     "country": "Austria",
     "count": 7,
-    "avg_days_open": 55.9,
+    "avg_days_open": 56.9,
     "lat": 48.2138,
     "lon": 16.3999
   },
@@ -291,79 +291,55 @@
     "city": "Luzern",
     "country": "Switzerland",
     "count": 7,
-    "avg_days_open": 18.6,
+    "avg_days_open": 19.6,
     "lat": 47.0637,
     "lon": 8.2788
+  },
+  {
+    "city": "Hengelo",
+    "country": "Netherlands",
+    "count": 7,
+    "avg_days_open": 58.8,
+    "lat": 52.293,
+    "lon": 6.8035
   },
   {
     "city": "Amstelveen",
     "country": "Netherlands",
     "count": 7,
-    "avg_days_open": 38.9,
+    "avg_days_open": 39.9,
     "lat": 52.291,
     "lon": 4.878
-  },
-  {
-    "city": "'s-Hertogenbosch",
-    "country": "Netherlands",
-    "count": 7,
-    "avg_days_open": 47.1,
-    "lat": 51.6997,
-    "lon": 5.4449
-  },
-  {
-    "city": "Apeldoorn",
-    "country": "Netherlands",
-    "count": 7,
-    "avg_days_open": 9.8,
-    "lat": 52.2024,
-    "lon": 5.9478
-  },
-  {
-    "city": "Bernau bei Berlin",
-    "country": "Germany",
-    "count": 6,
-    "avg_days_open": 45.9,
-    "lat": 52.6809,
-    "lon": 13.5836
   },
   {
     "city": "Kiel",
     "country": "Germany",
     "count": 6,
-    "avg_days_open": 36.9,
+    "avg_days_open": 35.2,
     "lat": 54.3197,
     "lon": 10.138
-  },
-  {
-    "city": "Düsseldorf",
-    "country": "Germany",
-    "count": 6,
-    "avg_days_open": 17.9,
-    "lat": 51.2268,
-    "lon": 6.8084
-  },
-  {
-    "city": "Innenstadt",
-    "country": "Germany",
-    "count": 6,
-    "avg_days_open": 1.6,
-    "lat": 51.0521,
-    "lon": 8.3212
   },
   {
     "city": "Karlsruhe",
     "country": "Germany",
     "count": 6,
-    "avg_days_open": 11.6,
+    "avg_days_open": 12.6,
     "lat": 49.0012,
     "lon": 8.4124
+  },
+  {
+    "city": "Dortmund",
+    "country": "Germany",
+    "count": 6,
+    "avg_days_open": 4.8,
+    "lat": 51.505,
+    "lon": 7.465
   },
   {
     "city": "Villach",
     "country": "Austria",
     "count": 6,
-    "avg_days_open": 18.9,
+    "avg_days_open": 16.2,
     "lat": 46.6129,
     "lon": 13.8614
   },
@@ -371,23 +347,39 @@
     "city": "Wieden",
     "country": "Austria",
     "count": 6,
-    "avg_days_open": 36.4,
+    "avg_days_open": 37.3,
     "lat": 48.193,
     "lon": 16.3691
+  },
+  {
+    "city": "Innere Stadt",
+    "country": "Austria",
+    "count": 6,
+    "avg_days_open": 26.7,
+    "lat": 48.2086,
+    "lon": 16.3702
   },
   {
     "city": "Fehring",
     "country": "Austria",
     "count": 6,
-    "avg_days_open": 13.0,
+    "avg_days_open": 14.0,
     "lat": 46.9555,
     "lon": 16.0038
+  },
+  {
+    "city": "Lausanne",
+    "country": "Switzerland",
+    "count": 6,
+    "avg_days_open": 42.0,
+    "lat": 46.5533,
+    "lon": 6.6883
   },
   {
     "city": "Solothurn",
     "country": "Switzerland",
     "count": 6,
-    "avg_days_open": 22.9,
+    "avg_days_open": 24.0,
     "lat": 47.2078,
     "lon": 7.5332
   },
@@ -395,7 +387,7 @@
     "city": "Risch",
     "country": "Switzerland",
     "count": 6,
-    "avg_days_open": 3.3,
+    "avg_days_open": 4.3,
     "lat": 47.1418,
     "lon": 8.4529
   },
@@ -403,31 +395,47 @@
     "city": "Kriens",
     "country": "Switzerland",
     "count": 6,
-    "avg_days_open": 16.9,
-    "lat": 47.0432,
-    "lon": 8.2901
+    "avg_days_open": 12.9,
+    "lat": 47.0464,
+    "lon": 8.2937
+  },
+  {
+    "city": "Nijmegen",
+    "country": "Netherlands",
+    "count": 6,
+    "avg_days_open": 65.6,
+    "lat": 51.8325,
+    "lon": 5.7844
+  },
+  {
+    "city": "Apeldoorn",
+    "country": "Netherlands",
+    "count": 6,
+    "avg_days_open": 7.2,
+    "lat": 52.2024,
+    "lon": 5.9478
+  },
+  {
+    "city": "Bernau bei Berlin",
+    "country": "Germany",
+    "count": 5,
+    "avg_days_open": 50.2,
+    "lat": 52.6809,
+    "lon": 13.5836
   },
   {
     "city": "Wiesbaden",
     "country": "Germany",
     "count": 5,
-    "avg_days_open": 14.5,
+    "avg_days_open": 15.5,
     "lat": 50.0841,
     "lon": 8.2384
-  },
-  {
-    "city": "Oberkochen",
-    "country": "Germany",
-    "count": 5,
-    "avg_days_open": 26.8,
-    "lat": 48.7841,
-    "lon": 10.1056
   },
   {
     "city": "Allach-Untermenzing",
     "country": "Germany",
     "count": 5,
-    "avg_days_open": 30.6,
+    "avg_days_open": 31.6,
     "lat": 48.1845,
     "lon": 11.4481
   },
@@ -435,7 +443,7 @@
     "city": "Kempten (Allgäu)",
     "country": "Germany",
     "count": 5,
-    "avg_days_open": 5.7,
+    "avg_days_open": 6.7,
     "lat": 47.7327,
     "lon": 10.3071
   },
@@ -443,7 +451,7 @@
     "city": "Bonn",
     "country": "Germany",
     "count": 5,
-    "avg_days_open": 3.2,
+    "avg_days_open": 5.2,
     "lat": 50.7194,
     "lon": 7.1124
   },
@@ -451,87 +459,79 @@
     "city": "Freiburg im Breisgau",
     "country": "Germany",
     "count": 5,
-    "avg_days_open": 10.0,
+    "avg_days_open": 12.1,
     "lat": 47.9995,
     "lon": 7.8163
   },
   {
-    "city": "Dortmund",
-    "country": "Germany",
+    "city": "Weiz",
+    "country": "Austria",
     "count": 5,
-    "avg_days_open": 4.4,
-    "lat": 51.505,
-    "lon": 7.465
+    "avg_days_open": 2.3,
+    "lat": 47.2089,
+    "lon": 15.6554
   },
   {
     "city": "Mendrisio",
     "country": "Switzerland",
     "count": 5,
-    "avg_days_open": 3.8,
+    "avg_days_open": 4.8,
     "lat": 45.8701,
     "lon": 8.9886
-  },
-  {
-    "city": "Lausanne",
-    "country": "Switzerland",
-    "count": 5,
-    "avg_days_open": 45.4,
-    "lat": 46.5533,
-    "lon": 6.6883
   },
   {
     "city": "Aarau",
     "country": "Switzerland",
     "count": 5,
-    "avg_days_open": 6.7,
+    "avg_days_open": 7.7,
     "lat": 47.3903,
     "lon": 8.0484
   },
   {
-    "city": "Baar",
-    "country": "Switzerland",
-    "count": 5,
-    "avg_days_open": 31.6,
-    "lat": 47.1934,
-    "lon": 8.5231
-  },
-  {
-    "city": "Hengelo",
+    "city": "'s-Hertogenbosch",
     "country": "Netherlands",
     "count": 5,
-    "avg_days_open": 76.3,
-    "lat": 52.293,
-    "lon": 6.8035
+    "avg_days_open": 45.0,
+    "lat": 51.6746,
+    "lon": 5.5531
   },
   {
     "city": "Oud West",
     "country": "Netherlands",
     "count": 5,
-    "avg_days_open": 72.0,
+    "avg_days_open": 73.0,
     "lat": 52.3651,
     "lon": 4.8446
   },
   {
-    "city": "Amersfoort",
+    "city": "Tilburg",
     "country": "Netherlands",
     "count": 5,
-    "avg_days_open": 30.8,
-    "lat": 52.1609,
-    "lon": 5.344
+    "avg_days_open": 54.4,
+    "lat": 51.5953,
+    "lon": 5.0809
   },
   {
     "city": "Burgwedel",
     "country": "Germany",
     "count": 4,
-    "avg_days_open": 167.2,
+    "avg_days_open": 168.2,
     "lat": 52.5345,
     "lon": 9.8886
+  },
+  {
+    "city": "Oberkochen",
+    "country": "Germany",
+    "count": 4,
+    "avg_days_open": 34.2,
+    "lat": 48.7841,
+    "lon": 10.1056
   },
   {
     "city": "Dresden",
     "country": "Germany",
     "count": 4,
-    "avg_days_open": 16.6,
+    "avg_days_open": 17.6,
     "lat": 51.0527,
     "lon": 13.7565
   },
@@ -539,7 +539,7 @@
     "city": "Veitshöchheim",
     "country": "Germany",
     "count": 4,
-    "avg_days_open": 1.7,
+    "avg_days_open": 2.7,
     "lat": 49.8331,
     "lon": 9.8726
   },
@@ -547,23 +547,15 @@
     "city": "Koblenz",
     "country": "Germany",
     "count": 4,
-    "avg_days_open": 14.8,
+    "avg_days_open": 15.8,
     "lat": 50.355,
     "lon": 7.5944
-  },
-  {
-    "city": "Stuttgart",
-    "country": "Germany",
-    "count": 4,
-    "avg_days_open": 7.7,
-    "lat": 48.7762,
-    "lon": 9.1872
   },
   {
     "city": "Donauwörth",
     "country": "Germany",
     "count": 4,
-    "avg_days_open": 2.0,
+    "avg_days_open": 3.0,
     "lat": 48.7195,
     "lon": 10.7769
   },
@@ -571,7 +563,7 @@
     "city": "Landsberg am Lech",
     "country": "Germany",
     "count": 4,
-    "avg_days_open": 18.4,
+    "avg_days_open": 19.4,
     "lat": 48.0479,
     "lon": 10.8825
   },
@@ -579,7 +571,7 @@
     "city": "Langenfeld (Rheinland)",
     "country": "Germany",
     "count": 4,
-    "avg_days_open": 21.2,
+    "avg_days_open": 22.2,
     "lat": 51.1024,
     "lon": 6.9471
   },
@@ -587,7 +579,7 @@
     "city": "Schrems",
     "country": "Austria",
     "count": 4,
-    "avg_days_open": 70.1,
+    "avg_days_open": 71.1,
     "lat": 48.7956,
     "lon": 15.0687
   },
@@ -595,23 +587,15 @@
     "city": "Amstetten",
     "country": "Austria",
     "count": 4,
-    "avg_days_open": 10.8,
+    "avg_days_open": 11.8,
     "lat": 48.076,
     "lon": 14.7852
-  },
-  {
-    "city": "Weiz",
-    "country": "Austria",
-    "count": 4,
-    "avg_days_open": 1.7,
-    "lat": 47.2089,
-    "lon": 15.6554
   },
   {
     "city": "Innsbruck",
     "country": "Austria",
     "count": 4,
-    "avg_days_open": 172.1,
+    "avg_days_open": 173.1,
     "lat": 47.2646,
     "lon": 11.402
   },
@@ -619,7 +603,7 @@
     "city": "Lalden",
     "country": "Switzerland",
     "count": 4,
-    "avg_days_open": 10.3,
+    "avg_days_open": 7.8,
     "lat": 46.2949,
     "lon": 7.9087
   },
@@ -627,7 +611,7 @@
     "city": "Le Mont-sur-Lausanne",
     "country": "Switzerland",
     "count": 4,
-    "avg_days_open": 11.6,
+    "avg_days_open": 12.6,
     "lat": 46.5244,
     "lon": 6.6261
   },
@@ -635,23 +619,23 @@
     "city": "Cham",
     "country": "Switzerland",
     "count": 4,
-    "avg_days_open": 63.3,
+    "avg_days_open": 64.3,
     "lat": 47.1813,
     "lon": 8.4593
   },
   {
-    "city": "Neuenburg",
+    "city": "Baar",
     "country": "Switzerland",
     "count": 4,
-    "avg_days_open": 11.1,
-    "lat": 46.9938,
-    "lon": 6.9273
+    "avg_days_open": 32.6,
+    "lat": 47.1934,
+    "lon": 8.5231
   },
   {
     "city": "Zollikofen",
     "country": "Switzerland",
     "count": 4,
-    "avg_days_open": 18.6,
+    "avg_days_open": 19.6,
     "lat": 46.9983,
     "lon": 7.4511
   },
@@ -659,7 +643,7 @@
     "city": "Morges",
     "country": "Switzerland",
     "count": 4,
-    "avg_days_open": 10.9,
+    "avg_days_open": 11.9,
     "lat": 46.5111,
     "lon": 6.5
   },
@@ -667,7 +651,7 @@
     "city": "Allschwil",
     "country": "Switzerland",
     "count": 4,
-    "avg_days_open": 26.9,
+    "avg_days_open": 27.9,
     "lat": 47.5509,
     "lon": 7.5365
   },
@@ -675,23 +659,15 @@
     "city": "Sarnen",
     "country": "Switzerland",
     "count": 4,
-    "avg_days_open": 12.1,
+    "avg_days_open": 13.0,
     "lat": 46.8963,
     "lon": 8.2423
-  },
-  {
-    "city": "Tilburg",
-    "country": "Netherlands",
-    "count": 4,
-    "avg_days_open": 64.4,
-    "lat": 51.5953,
-    "lon": 5.0809
   },
   {
     "city": "Schiphol",
     "country": "Netherlands",
     "count": 4,
-    "avg_days_open": 37.9,
+    "avg_days_open": 38.9,
     "lat": 52.3256,
     "lon": 4.7353
   },
@@ -699,7 +675,7 @@
     "city": "Oud Zuid",
     "country": "Netherlands",
     "count": 4,
-    "avg_days_open": 71.7,
+    "avg_days_open": 72.7,
     "lat": 52.3613,
     "lon": 4.8852
   },
@@ -707,71 +683,55 @@
     "city": "Zoetermeer",
     "country": "Netherlands",
     "count": 4,
-    "avg_days_open": 41.9,
+    "avg_days_open": 42.9,
     "lat": 52.0596,
     "lon": 4.5001
   },
   {
-    "city": "Nijmegen",
+    "city": "Amersfoort",
     "country": "Netherlands",
     "count": 4,
-    "avg_days_open": 11.5,
-    "lat": 51.8325,
-    "lon": 5.7844
-  },
-  {
-    "city": "Breda",
-    "country": "Netherlands",
-    "count": 4,
-    "avg_days_open": 16.0,
-    "lat": 51.5885,
-    "lon": 4.6938
+    "avg_days_open": 36.7,
+    "lat": 52.1609,
+    "lon": 5.344
   },
   {
     "city": "Maassluis",
     "country": "Netherlands",
     "count": 4,
-    "avg_days_open": 26.2,
+    "avg_days_open": 27.2,
     "lat": 51.9288,
     "lon": 4.2503
   },
   {
-    "city": "Weert",
+    "city": "Groningen",
     "country": "Netherlands",
     "count": 4,
-    "avg_days_open": 54.1,
-    "lat": 51.2456,
-    "lon": 5.7127
-  },
-  {
-    "city": "Numansdorp",
-    "country": "Netherlands",
-    "count": 4,
-    "avg_days_open": 28.8,
-    "lat": 51.7499,
-    "lon": 4.4502
+    "avg_days_open": 2.0,
+    "lat": 53.2185,
+    "lon": 6.6595
   },
   {
     "city": "Regensburg",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 8.3,
+    "avg_days_open": 8.8,
     "lat": 49.023,
     "lon": 12.1123
   },
   {
-    "city": "Sonnenberg",
+    "city": "Düsseldorf",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 8.1,
-    "lat": 50.0841,
-    "lon": 8.2384
+    "avg_days_open": 11.4,
+    "lat": 51.2268,
+    "lon": 6.8084
   },
   {
     "city": "Aachen",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 0.5,
+    "avg_days_open": 1.5,
     "lat": 50.7739,
     "lon": 6.0898
   },
@@ -779,15 +739,31 @@
     "city": "Memmingen",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 20.0,
+    "avg_days_open": 21.0,
     "lat": 47.9845,
     "lon": 10.1775
+  },
+  {
+    "city": "Sonnenberg",
+    "country": "Germany",
+    "count": 3,
+    "avg_days_open": 3.0,
+    "lat": 50.0841,
+    "lon": 8.2384
+  },
+  {
+    "city": "Stuttgart",
+    "country": "Germany",
+    "count": 3,
+    "avg_days_open": 11.0,
+    "lat": 48.7762,
+    "lon": 9.1872
   },
   {
     "city": "Paderborn",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 7.2,
+    "avg_days_open": 8.2,
     "lat": 51.7371,
     "lon": 8.7538
   },
@@ -795,23 +771,15 @@
     "city": "Bad Schussenried",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 16.9,
+    "avg_days_open": 17.9,
     "lat": 48.0048,
     "lon": 9.6597
-  },
-  {
-    "city": "Schweinfurt",
-    "country": "Germany",
-    "count": 3,
-    "avg_days_open": 8.1,
-    "lat": 50.0462,
-    "lon": 10.2303
   },
   {
     "city": "Mühldorf am Inn",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 15.1,
+    "avg_days_open": 13.4,
     "lat": 48.2389,
     "lon": 12.5277
   },
@@ -819,7 +787,7 @@
     "city": "Pforzheim",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 4.3,
+    "avg_days_open": 5.3,
     "lat": 48.8836,
     "lon": 8.6974
   },
@@ -827,15 +795,23 @@
     "city": "Schwerin",
     "country": "Germany",
     "count": 3,
-    "avg_days_open": 16.7,
+    "avg_days_open": 17.7,
     "lat": 53.6166,
     "lon": 11.422
+  },
+  {
+    "city": "Jülich",
+    "country": "Germany",
+    "count": 3,
+    "avg_days_open": 12.4,
+    "lat": 50.921,
+    "lon": 6.3612
   },
   {
     "city": "Wiener Neudorf",
     "country": "Austria",
     "count": 3,
-    "avg_days_open": 23.9,
+    "avg_days_open": 24.9,
     "lat": 48.0837,
     "lon": 16.318
   },
@@ -843,7 +819,7 @@
     "city": "Kufstein",
     "country": "Austria",
     "count": 3,
-    "avg_days_open": 6.3,
+    "avg_days_open": 7.3,
     "lat": 47.5603,
     "lon": 12.1415
   },
@@ -851,7 +827,7 @@
     "city": "Raaba-Grambach",
     "country": "Austria",
     "count": 3,
-    "avg_days_open": 2.8,
+    "avg_days_open": 3.8,
     "lat": 47.0257,
     "lon": 15.5148
   },
@@ -859,23 +835,15 @@
     "city": "Enns",
     "country": "Austria",
     "count": 3,
-    "avg_days_open": 108.4,
+    "avg_days_open": 109.4,
     "lat": 48.2111,
     "lon": 14.4611
-  },
-  {
-    "city": "Donaustadt",
-    "country": "Austria",
-    "count": 3,
-    "avg_days_open": 17.4,
-    "lat": 48.2313,
-    "lon": 16.4713
   },
   {
     "city": "Alsergrund",
     "country": "Austria",
     "count": 3,
-    "avg_days_open": 128.8,
+    "avg_days_open": 129.8,
     "lat": 48.2226,
     "lon": 16.3561
   },
@@ -883,31 +851,39 @@
     "city": "Mutters",
     "country": "Austria",
     "count": 3,
-    "avg_days_open": 12.2,
+    "avg_days_open": 13.2,
     "lat": 47.2218,
     "lon": 11.3885
+  },
+  {
+    "city": "Dierikon",
+    "country": "Switzerland",
+    "count": 3,
+    "avg_days_open": 7.1,
+    "lat": 47.0967,
+    "lon": 8.3694
   },
   {
     "city": "Meyrin",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 47.9,
+    "avg_days_open": 48.9,
     "lat": 46.229,
     "lon": 6.0714
   },
   {
-    "city": "Wallisellen",
+    "city": "Neuenburg",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 78.8,
-    "lat": 47.4047,
-    "lon": 8.6021
+    "avg_days_open": 10.4,
+    "lat": 46.9937,
+    "lon": 6.9275
   },
   {
     "city": "Mont-sur-Rolle",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 5.8,
+    "avg_days_open": 6.8,
     "lat": 46.4735,
     "lon": 6.3191
   },
@@ -915,7 +891,7 @@
     "city": "Wohlen",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 13.5,
+    "avg_days_open": 14.5,
     "lat": 47.3514,
     "lon": 8.2739
   },
@@ -923,7 +899,7 @@
     "city": "Dagmersellen",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 16.5,
+    "avg_days_open": 17.5,
     "lat": 47.2169,
     "lon": 7.9842
   },
@@ -931,7 +907,7 @@
     "city": "Steffisburg",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 9.2,
+    "avg_days_open": 10.2,
     "lat": 46.7548,
     "lon": 7.6266
   },
@@ -939,7 +915,7 @@
     "city": "Thun",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 15.0,
+    "avg_days_open": 16.0,
     "lat": 46.7413,
     "lon": 7.5974
   },
@@ -947,7 +923,7 @@
     "city": "Kanton Neuenburg",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 14.8,
+    "avg_days_open": 15.8,
     "lat": null,
     "lon": null
   },
@@ -955,7 +931,7 @@
     "city": "Ammerswil",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 3.8,
+    "avg_days_open": 4.8,
     "lat": 47.3715,
     "lon": 8.2087
   },
@@ -963,7 +939,7 @@
     "city": "Hochdorf",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 15.1,
+    "avg_days_open": 16.1,
     "lat": 47.1668,
     "lon": 8.2919
   },
@@ -971,7 +947,7 @@
     "city": "Losone",
     "country": "Switzerland",
     "count": 3,
-    "avg_days_open": 27.5,
+    "avg_days_open": 28.5,
     "lat": 46.1693,
     "lon": 8.7586
   },
@@ -979,7 +955,7 @@
     "city": "Wervershoof",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 54.6,
+    "avg_days_open": 55.6,
     "lat": 52.7053,
     "lon": 5.1462
   },
@@ -987,23 +963,39 @@
     "city": "Vught",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 316.6,
+    "avg_days_open": 317.6,
     "lat": 51.6805,
     "lon": 5.3137
+  },
+  {
+    "city": "Schiedam",
+    "country": "Netherlands",
+    "count": 3,
+    "avg_days_open": 1.2,
+    "lat": 51.9257,
+    "lon": 4.3909
   },
   {
     "city": "Diemen",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 18.0,
+    "avg_days_open": 19.0,
     "lat": 52.3469,
     "lon": 4.9853
+  },
+  {
+    "city": "Dordrecht",
+    "country": "Netherlands",
+    "count": 3,
+    "avg_days_open": 12.5,
+    "lat": 51.7602,
+    "lon": 4.6713
   },
   {
     "city": "Bavel",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 85.2,
+    "avg_days_open": 86.2,
     "lat": 51.5941,
     "lon": 4.7904
   },
@@ -1011,31 +1003,31 @@
     "city": "Hilversum",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 59.5,
+    "avg_days_open": 60.5,
     "lat": 52.2247,
     "lon": 5.1994
-  },
-  {
-    "city": "Almere",
-    "country": "Netherlands",
-    "count": 3,
-    "avg_days_open": 30.9,
-    "lat": 52.4073,
-    "lon": 5.2442
   },
   {
     "city": "Haarlem",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 13.8,
+    "avg_days_open": 14.8,
     "lat": 52.3605,
     "lon": 4.6571
+  },
+  {
+    "city": "Breda",
+    "country": "Netherlands",
+    "count": 3,
+    "avg_days_open": 10.9,
+    "lat": 51.5885,
+    "lon": 4.6938
   },
   {
     "city": "Zwolle",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 31.9,
+    "avg_days_open": 32.9,
     "lat": 52.5489,
     "lon": 6.0447
   },
@@ -1043,39 +1035,47 @@
     "city": "Majellapark",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 28.1,
+    "avg_days_open": 29.1,
     "lat": 52.0892,
     "lon": 5.1087
   },
   {
-    "city": "Varsseveld",
+    "city": "Numansdorp",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 46.8,
-    "lat": 51.9464,
-    "lon": 6.4661
+    "avg_days_open": 27.9,
+    "lat": 51.7499,
+    "lon": 4.4503
   },
   {
-    "city": "Doetinchem",
+    "city": "Eygelshoven",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 51.2,
-    "lat": 51.9891,
-    "lon": 6.3271
+    "avg_days_open": 18.4,
+    "lat": 50.8972,
+    "lon": 6.063
   },
   {
     "city": "Hapert",
     "country": "Netherlands",
     "count": 3,
-    "avg_days_open": 85.0,
+    "avg_days_open": 121.3,
     "lat": 51.3439,
     "lon": 5.2279
+  },
+  {
+    "city": "Almelo",
+    "country": "Netherlands",
+    "count": 3,
+    "avg_days_open": 243.8,
+    "lat": 52.3894,
+    "lon": 6.6484
   },
   {
     "city": "Hameln",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 37.5,
+    "avg_days_open": 38.5,
     "lat": 52.1137,
     "lon": 9.3999
   },
@@ -1083,7 +1083,7 @@
     "city": "Neuwied",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 53.6,
+    "avg_days_open": 54.6,
     "lat": 50.4438,
     "lon": 7.475
   },
@@ -1091,7 +1091,7 @@
     "city": "Saarbrücken",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 15.9,
+    "avg_days_open": 16.9,
     "lat": 49.2321,
     "lon": 7.0132
   },
@@ -1099,23 +1099,15 @@
     "city": "Lehrte",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 66.9,
+    "avg_days_open": 67.9,
     "lat": 52.3726,
     "lon": 9.9771
-  },
-  {
-    "city": "Burg",
-    "country": "Germany",
-    "count": 2,
-    "avg_days_open": 61.6,
-    "lat": 52.4088,
-    "lon": 9.6957
   },
   {
     "city": "Mitte",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 593.5,
+    "avg_days_open": 594.5,
     "lat": 48.7771,
     "lon": 9.1807
   },
@@ -1123,7 +1115,7 @@
     "city": "Eschborn",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 50.1433,
     "lon": 8.5691
   },
@@ -1131,7 +1123,7 @@
     "city": "Bietigheim-Bissingen",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 11.6,
+    "avg_days_open": 12.6,
     "lat": 48.9446,
     "lon": 9.1094
   },
@@ -1139,7 +1131,7 @@
     "city": "Theisseil",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 5.7,
+    "avg_days_open": 6.7,
     "lat": 49.6916,
     "lon": 12.2265
   },
@@ -1147,7 +1139,7 @@
     "city": "Tuttlingen",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 69.8,
+    "avg_days_open": 70.8,
     "lat": 47.9894,
     "lon": 8.7996
   },
@@ -1155,7 +1147,7 @@
     "city": "Offenburg",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 2.8,
+    "avg_days_open": 3.8,
     "lat": 48.4239,
     "lon": 7.9484
   },
@@ -1163,7 +1155,7 @@
     "city": "Straubing",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 2.1,
+    "avg_days_open": 3.1,
     "lat": 48.8799,
     "lon": 12.5703
   },
@@ -1171,23 +1163,31 @@
     "city": "Neckarsulm",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 15.6,
+    "avg_days_open": 16.6,
     "lat": 49.1897,
     "lon": 9.2274
   },
   {
-    "city": "Essen",
+    "city": "Wetzlar",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 0.8,
-    "lat": 51.4448,
-    "lon": 7.0145
+    "avg_days_open": 4.8,
+    "lat": 50.551,
+    "lon": 8.5035
+  },
+  {
+    "city": "Gescher",
+    "country": "Germany",
+    "count": 2,
+    "avg_days_open": 1.5,
+    "lat": 51.9554,
+    "lon": 7.0107
   },
   {
     "city": "Bubenheim",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 50.3798,
     "lon": 7.5477
   },
@@ -1195,15 +1195,31 @@
     "city": "Bocholt",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 14.5,
+    "avg_days_open": 15.5,
     "lat": 51.8453,
     "lon": 6.5707
+  },
+  {
+    "city": "Leipzig",
+    "country": "Germany",
+    "count": 2,
+    "avg_days_open": 3.0,
+    "lat": 51.3393,
+    "lon": 12.3736
+  },
+  {
+    "city": "Gunzenhausen",
+    "country": "Germany",
+    "count": 2,
+    "avg_days_open": 2.5,
+    "lat": 49.1159,
+    "lon": 10.7534
   },
   {
     "city": "Wedding",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 17.1,
+    "avg_days_open": 18.1,
     "lat": 52.5326,
     "lon": 13.3777
   },
@@ -1211,7 +1227,7 @@
     "city": "Schleswig-Holstein",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 0.6,
+    "avg_days_open": 1.6,
     "lat": 54.1344,
     "lon": 9.9403
   },
@@ -1219,7 +1235,7 @@
     "city": "Bult",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 5.8,
+    "avg_days_open": 6.8,
     "lat": 52.3649,
     "lon": 9.7722
   },
@@ -1227,7 +1243,7 @@
     "city": "Nürnberg",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 23.1,
+    "avg_days_open": 24.1,
     "lat": 49.444,
     "lon": 11.0836
   },
@@ -1235,7 +1251,7 @@
     "city": "Neuss",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 14.8,
+    "avg_days_open": 15.8,
     "lat": 51.1751,
     "lon": 6.6848
   },
@@ -1243,7 +1259,7 @@
     "city": "Wasseralfingen",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 48.836,
     "lon": 10.0899
   },
@@ -1251,7 +1267,7 @@
     "city": "Obercastrop",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 51.5469,
     "lon": 7.3056
   },
@@ -1259,7 +1275,7 @@
     "city": "Zentrum",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 5.2,
+    "avg_days_open": 6.2,
     "lat": 50.7375,
     "lon": 7.1034
   },
@@ -1267,7 +1283,7 @@
     "city": "Erkrath",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 51.2244,
     "lon": 6.9116
   },
@@ -1275,7 +1291,7 @@
     "city": "Erftstadt",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 1.6,
+    "avg_days_open": 2.6,
     "lat": 50.8031,
     "lon": 6.7675
   },
@@ -1283,7 +1299,7 @@
     "city": "Erkelenz",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 1.6,
+    "avg_days_open": 2.6,
     "lat": 51.0798,
     "lon": 6.3182
   },
@@ -1291,31 +1307,15 @@
     "city": "Alsdorf",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 50.8742,
     "lon": 6.1617
-  },
-  {
-    "city": "Hammerbrook",
-    "country": "Germany",
-    "count": 2,
-    "avg_days_open": 362.9,
-    "lat": 53.5451,
-    "lon": 10.0304
-  },
-  {
-    "city": "Bünde",
-    "country": "Germany",
-    "count": 2,
-    "avg_days_open": 1.6,
-    "lat": 52.1958,
-    "lon": 8.5816
   },
   {
     "city": "Altstadt-Nord",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 5.1,
+    "avg_days_open": 6.1,
     "lat": 50.9392,
     "lon": 6.9568
   },
@@ -1323,15 +1323,23 @@
     "city": "Westend-Süd",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 7.9,
+    "avg_days_open": 8.9,
     "lat": 50.1179,
     "lon": 8.6636
+  },
+  {
+    "city": "Hamburg-Altstadt",
+    "country": "Germany",
+    "count": 2,
+    "avg_days_open": 30.5,
+    "lat": 53.5504,
+    "lon": 9.9942
   },
   {
     "city": "Altstadt-Lehel",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 5.4,
+    "avg_days_open": 6.4,
     "lat": 48.1409,
     "lon": 11.5691
   },
@@ -1339,7 +1347,7 @@
     "city": "Winterbach",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 3.5,
+    "avg_days_open": 4.5,
     "lat": 48.4641,
     "lon": 10.4884
   },
@@ -1347,7 +1355,7 @@
     "city": "Remscheid",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 5.3,
+    "avg_days_open": 6.3,
     "lat": 51.1877,
     "lon": 7.1987
   },
@@ -1355,31 +1363,15 @@
     "city": "Buchen",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 5.0,
+    "avg_days_open": 6.0,
     "lat": 50.9371,
     "lon": 7.979
-  },
-  {
-    "city": "Riederich",
-    "country": "Germany",
-    "count": 2,
-    "avg_days_open": 14.9,
-    "lat": 48.5588,
-    "lon": 9.2679
-  },
-  {
-    "city": "Leipzig",
-    "country": "Germany",
-    "count": 2,
-    "avg_days_open": 13.9,
-    "lat": 51.3393,
-    "lon": 12.3736
   },
   {
     "city": "Espelkamp",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 4.0,
+    "avg_days_open": 5.0,
     "lat": 52.3769,
     "lon": 8.633
   },
@@ -1387,55 +1379,63 @@
     "city": "Rottendorf",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 16.0,
+    "avg_days_open": 17.0,
     "lat": 49.7905,
     "lon": 10.0268
-  },
-  {
-    "city": "Reutlingen",
-    "country": "Germany",
-    "count": 2,
-    "avg_days_open": 3.0,
-    "lat": 48.5061,
-    "lon": 9.2029
   },
   {
     "city": "Mannheim",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 49.496,
     "lon": 8.4915
+  },
+  {
+    "city": "Reutlingen",
+    "country": "Germany",
+    "count": 2,
+    "avg_days_open": 3.5,
+    "lat": 48.5061,
+    "lon": 9.2029
+  },
+  {
+    "city": "Münster",
+    "country": "Germany",
+    "count": 2,
+    "avg_days_open": 1.7,
+    "lat": 51.9553,
+    "lon": 7.6215
+  },
+  {
+    "city": "Essen",
+    "country": "Germany",
+    "count": 2,
+    "avg_days_open": 1.8,
+    "lat": 51.4448,
+    "lon": 7.0145
   },
   {
     "city": "Kurtscheid",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 12.1,
+    "avg_days_open": 13.1,
     "lat": 50.534,
     "lon": 7.4612
   },
   {
-    "city": "Stephanskirchen",
+    "city": "Biberach",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 42.6,
-    "lat": 47.8551,
-    "lon": 12.1849
-  },
-  {
-    "city": "Gescher",
-    "country": "Germany",
-    "count": 2,
-    "avg_days_open": 1.3,
-    "lat": 51.9554,
-    "lon": 7.0107
+    "avg_days_open": 1.7,
+    "lat": 49.1928,
+    "lon": 9.1415
   },
   {
     "city": "Griesheim",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 2.2,
+    "avg_days_open": 3.2,
     "lat": 50.1002,
     "lon": 8.6034
   },
@@ -1443,7 +1443,7 @@
     "city": "Lenzen (Elbe)",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 68.4,
+    "avg_days_open": 69.4,
     "lat": 53.0907,
     "lon": 11.4747
   },
@@ -1451,15 +1451,23 @@
     "city": "Homburg",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 2.8,
+    "avg_days_open": 3.8,
     "lat": 49.3194,
     "lon": 7.3341
+  },
+  {
+    "city": "Schweinfurt",
+    "country": "Germany",
+    "count": 2,
+    "avg_days_open": 12.8,
+    "lat": 50.0462,
+    "lon": 10.2303
   },
   {
     "city": "Dietzenbach",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 6.0,
+    "avg_days_open": 7.0,
     "lat": 50.0094,
     "lon": 8.7804
   },
@@ -1467,23 +1475,23 @@
     "city": "Monheim",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 8.0,
+    "avg_days_open": 9.0,
     "lat": 48.841,
     "lon": 10.8579
   },
   {
-    "city": "Jülich",
+    "city": "Gilching",
     "country": "Germany",
     "count": 2,
-    "avg_days_open": 16.8,
-    "lat": 50.921,
-    "lon": 6.3612
+    "avg_days_open": 4.8,
+    "lat": 48.1115,
+    "lon": 11.2964
   },
   {
     "city": "Niederndorf",
     "country": "Austria",
     "count": 2,
-    "avg_days_open": 16.6,
+    "avg_days_open": 17.6,
     "lat": 47.6514,
     "lon": 12.2142
   },
@@ -1491,7 +1499,7 @@
     "city": "Liesing",
     "country": "Austria",
     "count": 2,
-    "avg_days_open": 37.4,
+    "avg_days_open": 38.4,
     "lat": 48.1364,
     "lon": 16.2912
   },
@@ -1499,7 +1507,7 @@
     "city": "St. Marienkirchen am Hausruck",
     "country": "Austria",
     "count": 2,
-    "avg_days_open": 18.0,
+    "avg_days_open": 19.0,
     "lat": 48.1877,
     "lon": 13.5765
   },
@@ -1507,23 +1515,15 @@
     "city": "Wels",
     "country": "Austria",
     "count": 2,
-    "avg_days_open": 39.4,
+    "avg_days_open": 40.4,
     "lat": 48.1493,
     "lon": 14.0059
-  },
-  {
-    "city": "Thalheim bei Wels",
-    "country": "Austria",
-    "count": 2,
-    "avg_days_open": 25.9,
-    "lat": 48.1395,
-    "lon": 14.035
   },
   {
     "city": "Kitzbühel",
     "country": "Austria",
     "count": 2,
-    "avg_days_open": 18.6,
+    "avg_days_open": 19.6,
     "lat": 47.4467,
     "lon": 12.3932
   },
@@ -1531,7 +1531,7 @@
     "city": "Kematen in Tirol",
     "country": "Austria",
     "count": 2,
-    "avg_days_open": 11.4,
+    "avg_days_open": 12.4,
     "lat": 47.2521,
     "lon": 11.2952
   },
@@ -1539,7 +1539,7 @@
     "city": "Kirchdorf an der Krems",
     "country": "Austria",
     "count": 2,
-    "avg_days_open": 7.8,
+    "avg_days_open": 8.8,
     "lat": 47.904,
     "lon": 14.1221
   },
@@ -1547,23 +1547,15 @@
     "city": "Klaus",
     "country": "Austria",
     "count": 2,
-    "avg_days_open": 51.9,
+    "avg_days_open": 52.9,
     "lat": 47.3096,
     "lon": 9.6418
-  },
-  {
-    "city": "Dierikon",
-    "country": "Switzerland",
-    "count": 2,
-    "avg_days_open": 9.2,
-    "lat": 47.0967,
-    "lon": 8.3694
   },
   {
     "city": "Horw",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 11.4,
+    "avg_days_open": 12.4,
     "lat": 47.0198,
     "lon": 8.3398
   },
@@ -1571,7 +1563,7 @@
     "city": "Opfikon",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 1.9,
+    "avg_days_open": 2.9,
     "lat": 47.4342,
     "lon": 8.5653
   },
@@ -1579,23 +1571,23 @@
     "city": "Rolle",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 1.7,
+    "avg_days_open": 2.7,
     "lat": 46.4564,
     "lon": 6.3366
   },
   {
-    "city": "Einsiedeln",
+    "city": "Le Chenit",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 7.8,
-    "lat": 47.1144,
-    "lon": 8.7769
+    "avg_days_open": 6.4,
+    "lat": 46.5828,
+    "lon": 6.2125
   },
   {
     "city": "Ennetbürgen",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 6.5,
+    "avg_days_open": 7.5,
     "lat": 46.9845,
     "lon": 8.4139
   },
@@ -1603,7 +1595,7 @@
     "city": "Bubendorf",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 23.0,
+    "avg_days_open": 24.0,
     "lat": 47.4509,
     "lon": 7.7364
   },
@@ -1611,7 +1603,7 @@
     "city": "Sursee",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 1.9,
+    "avg_days_open": 2.9,
     "lat": 47.2082,
     "lon": 8.0965
   },
@@ -1619,7 +1611,7 @@
     "city": "Hinwil",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 28.6,
+    "avg_days_open": 29.6,
     "lat": 47.3024,
     "lon": 8.8447
   },
@@ -1627,15 +1619,23 @@
     "city": "Bellinzona",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 46.1912,
     "lon": 9.0335
+  },
+  {
+    "city": "Einsiedeln",
+    "country": "Switzerland",
+    "count": 2,
+    "avg_days_open": 8.8,
+    "lat": 47.1144,
+    "lon": 8.7769
   },
   {
     "city": "Weinfelden",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 6.0,
+    "avg_days_open": 7.0,
     "lat": 47.566,
     "lon": 9.1085
   },
@@ -1643,7 +1643,7 @@
     "city": "Biel",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 10.4,
+    "avg_days_open": 11.4,
     "lat": 47.1444,
     "lon": 7.2528
   },
@@ -1651,15 +1651,23 @@
     "city": "Schaffhausen",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 6.9,
+    "avg_days_open": 7.9,
     "lat": 47.7119,
     "lon": 8.636
+  },
+  {
+    "city": "Nidau",
+    "country": "Switzerland",
+    "count": 2,
+    "avg_days_open": 60.1,
+    "lat": 47.1272,
+    "lon": 7.2403
   },
   {
     "city": "Oberengstringen",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 19.2,
+    "avg_days_open": 20.2,
     "lat": 47.3879,
     "lon": 8.4829
   },
@@ -1667,7 +1675,7 @@
     "city": "Oberbüren",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 6.7,
+    "avg_days_open": 7.7,
     "lat": 47.4515,
     "lon": 9.1614
   },
@@ -1675,31 +1683,31 @@
     "city": "Ostermundigen",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 16.3,
+    "avg_days_open": 17.3,
     "lat": 46.9561,
     "lon": 7.4828
+  },
+  {
+    "city": "Winterthur",
+    "country": "Switzerland",
+    "count": 2,
+    "avg_days_open": 40.6,
+    "lat": 47.5013,
+    "lon": 8.7273
   },
   {
     "city": "Dornach",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 22.7,
+    "avg_days_open": 23.7,
     "lat": 47.4882,
     "lon": 7.6063
-  },
-  {
-    "city": "Schlieren",
-    "country": "Switzerland",
-    "count": 2,
-    "avg_days_open": 1.6,
-    "lat": 47.3962,
-    "lon": 8.4481
   },
   {
     "city": "Bülach",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 9.9,
+    "avg_days_open": 10.9,
     "lat": 47.5192,
     "lon": 8.5404
   },
@@ -1707,7 +1715,7 @@
     "city": "Grenchen",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 43.5,
+    "avg_days_open": 44.5,
     "lat": 47.1928,
     "lon": 7.3951
   },
@@ -1715,7 +1723,7 @@
     "city": "Ueberstorf",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 12.6,
+    "avg_days_open": 13.6,
     "lat": 46.8856,
     "lon": 7.3239
   },
@@ -1723,39 +1731,23 @@
     "city": "Domat/Ems",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 21.1,
+    "avg_days_open": 22.1,
     "lat": 46.8352,
     "lon": 9.4509
-  },
-  {
-    "city": "Würenlingen",
-    "country": "Switzerland",
-    "count": 2,
-    "avg_days_open": 29.5,
-    "lat": 47.5309,
-    "lon": 8.258
   },
   {
     "city": "Surpierre",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 5.3,
+    "avg_days_open": 6.3,
     "lat": 46.7422,
     "lon": 6.8833
-  },
-  {
-    "city": "Nürensdorf",
-    "country": "Switzerland",
-    "count": 2,
-    "avg_days_open": 14.4,
-    "lat": 47.4314,
-    "lon": 8.6403
   },
   {
     "city": "Bassersdorf",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 14.2,
+    "avg_days_open": 15.2,
     "lat": 47.444,
     "lon": 8.6271
   },
@@ -1763,23 +1755,15 @@
     "city": "Altdorf",
     "country": "Switzerland",
     "count": 2,
-    "avg_days_open": 14.4,
+    "avg_days_open": 15.4,
     "lat": 46.8805,
     "lon": 8.6446
-  },
-  {
-    "city": "Nidau",
-    "country": "Switzerland",
-    "count": 2,
-    "avg_days_open": 59.1,
-    "lat": 47.1272,
-    "lon": 7.2403
   },
   {
     "city": "Waalre",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 13.1,
+    "avg_days_open": 14.1,
     "lat": 51.4265,
     "lon": 5.469
   },
@@ -1787,7 +1771,7 @@
     "city": "Leiden",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 6.9,
+    "avg_days_open": 7.9,
     "lat": 52.174,
     "lon": 4.481
   },
@@ -1795,7 +1779,7 @@
     "city": "Den Hoorn",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 8.6,
+    "avg_days_open": 9.6,
     "lat": 52.0086,
     "lon": 4.3032
   },
@@ -1803,31 +1787,15 @@
     "city": "Veghel",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 153.2,
+    "avg_days_open": 154.2,
     "lat": 51.6317,
     "lon": 5.5661
-  },
-  {
-    "city": "Leeuwarden",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 8.0,
-    "lat": 53.1603,
-    "lon": 5.7916
-  },
-  {
-    "city": "Dordrecht",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 5.6,
-    "lat": 51.7602,
-    "lon": 4.6713
   },
   {
     "city": "Botlek",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 84.0,
+    "avg_days_open": 85.0,
     "lat": 51.8942,
     "lon": 4.2594
   },
@@ -1835,31 +1803,31 @@
     "city": "Venlo",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 42.6,
+    "avg_days_open": 43.0,
     "lat": 51.3761,
     "lon": 6.1594
-  },
-  {
-    "city": "Renswoude",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 17.8,
-    "lat": 52.0737,
-    "lon": 5.5388
   },
   {
     "city": "Bunschoten",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 8.0,
+    "avg_days_open": 9.1,
     "lat": 52.2447,
     "lon": 5.3502
+  },
+  {
+    "city": "Almere",
+    "country": "Netherlands",
+    "count": 2,
+    "avg_days_open": 30.1,
+    "lat": 52.4073,
+    "lon": 5.2442
   },
   {
     "city": "Noord west",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 29.3,
+    "avg_days_open": 30.3,
     "lat": 52.3928,
     "lon": 4.8816
   },
@@ -1867,23 +1835,15 @@
     "city": "Duiven",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 73.1,
+    "avg_days_open": 74.1,
     "lat": 51.9451,
     "lon": 5.9964
-  },
-  {
-    "city": "Gorinchem",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 13.1,
-    "lat": 51.8326,
-    "lon": 5.0198
   },
   {
     "city": "Deventer",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 9.9,
+    "avg_days_open": 10.9,
     "lat": 52.2451,
     "lon": 6.232
   },
@@ -1891,63 +1851,39 @@
     "city": "Dichterswijk",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 130.7,
+    "avg_days_open": 131.7,
     "lat": 52.0858,
     "lon": 5.1183
+  },
+  {
+    "city": "Weert",
+    "country": "Netherlands",
+    "count": 2,
+    "avg_days_open": 74.8,
+    "lat": 51.2456,
+    "lon": 5.7127
   },
   {
     "city": "'s-Gravenhage",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 20.6,
+    "avg_days_open": 21.6,
     "lat": 52.0186,
     "lon": 4.2997
-  },
-  {
-    "city": "Groningen",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 2.5,
-    "lat": 53.2185,
-    "lon": 6.6595
   },
   {
     "city": "Oosterpoortwijk",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 56.2,
+    "avg_days_open": 57.2,
     "lat": 53.2189,
     "lon": 6.5665
-  },
-  {
-    "city": "Delft",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 49.8,
-    "lat": 51.9785,
-    "lon": 4.3972
-  },
-  {
-    "city": "Oosterhout",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 4.8,
-    "lat": 51.6629,
-    "lon": 4.8709
-  },
-  {
-    "city": "Assen",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 2.9,
-    "lat": 53.0004,
-    "lon": 6.516
   },
   {
     "city": "Zevenaar",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 70.0,
+    "avg_days_open": 71.0,
     "lat": 51.9208,
     "lon": 6.102
   },
@@ -1955,7 +1891,7 @@
     "city": "Noordwijkerhout",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 23.6,
+    "avg_days_open": 24.6,
     "lat": 52.2627,
     "lon": 4.4998
   },
@@ -1963,7 +1899,7 @@
     "city": "Breukelen",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 20.2,
+    "avg_days_open": 21.2,
     "lat": 52.1785,
     "lon": 4.9912
   },
@@ -1971,7 +1907,7 @@
     "city": "Houten",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 32.0,
+    "avg_days_open": 33.0,
     "lat": 52.0169,
     "lon": 5.181
   },
@@ -1979,31 +1915,39 @@
     "city": "Echt",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 9.6,
+    "avg_days_open": 10.6,
     "lat": 51.0944,
     "lon": 5.8831
+  },
+  {
+    "city": "Doetinchem",
+    "country": "Netherlands",
+    "count": 2,
+    "avg_days_open": 77.0,
+    "lat": 51.9891,
+    "lon": 6.3271
+  },
+  {
+    "city": "Varsseveld",
+    "country": "Netherlands",
+    "count": 2,
+    "avg_days_open": 69.8,
+    "lat": 51.9421,
+    "lon": 6.4711
   },
   {
     "city": "Roosendaal",
     "country": "Netherlands",
     "count": 2,
-    "avg_days_open": 17.3,
+    "avg_days_open": 18.3,
     "lat": 51.5181,
     "lon": 4.4195
-  },
-  {
-    "city": "Eygelshoven",
-    "country": "Netherlands",
-    "count": 2,
-    "avg_days_open": 18.1,
-    "lat": 50.8976,
-    "lon": 6.0646
   },
   {
     "city": "Bielefeld",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 44.8,
+    "avg_days_open": 45.8,
     "lat": 52.0212,
     "lon": 8.5433
   },
@@ -2011,7 +1955,7 @@
     "city": "Darmstadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 613.8,
+    "avg_days_open": 614.8,
     "lat": 49.8777,
     "lon": 8.6566
   },
@@ -2019,39 +1963,39 @@
     "city": "Büsnau",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 8.9,
+    "avg_days_open": 9.9,
     "lat": 48.7497,
     "lon": 9.084
-  },
-  {
-    "city": "Wedemark",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 171.0,
-    "lat": 52.5477,
-    "lon": 9.7322
-  },
-  {
-    "city": "Celle",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 171.0,
-    "lat": 52.6396,
-    "lon": 10.0958
   },
   {
     "city": "Burgdorf",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 171.0,
+    "avg_days_open": 172.0,
     "lat": 52.4464,
     "lon": 10.0067
+  },
+  {
+    "city": "Celle",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 172.0,
+    "lat": 52.6396,
+    "lon": 10.0958
+  },
+  {
+    "city": "Wedemark",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 172.0,
+    "lat": 52.5477,
+    "lon": 9.7322
   },
   {
     "city": "Soltau",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 171.0,
+    "avg_days_open": 172.0,
     "lat": 52.9867,
     "lon": 9.8399
   },
@@ -2059,7 +2003,7 @@
     "city": "Duisburg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 66.0,
+    "avg_days_open": 67.0,
     "lat": 51.4434,
     "lon": 6.7437
   },
@@ -2067,15 +2011,23 @@
     "city": "Osnabrück",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
+    "avg_days_open": 1.7,
     "lat": 52.2742,
     "lon": 8.0551
+  },
+  {
+    "city": "Burg",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 62.6,
+    "lat": 52.4088,
+    "lon": 9.6957
   },
   {
     "city": "Salzgitter",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 179.6,
+    "avg_days_open": 180.6,
     "lat": 52.1205,
     "lon": 10.3735
   },
@@ -2083,7 +2035,7 @@
     "city": "Altbrand",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 48.9,
+    "avg_days_open": 49.9,
     "lat": 49.1873,
     "lon": 8.3375
   },
@@ -2091,7 +2043,7 @@
     "city": "Mönchengladbach",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 69.9,
+    "avg_days_open": 70.9,
     "lat": 51.1618,
     "lon": 6.4056
   },
@@ -2099,7 +2051,7 @@
     "city": "Steinweg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 291.5,
+    "avg_days_open": 292.5,
     "lat": 49.035,
     "lon": 12.087
   },
@@ -2107,31 +2059,15 @@
     "city": "Boppard",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 0.3,
     "lat": 50.2317,
     "lon": 7.5881
-  },
-  {
-    "city": "Großreuth h d Veste",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 56.9,
-    "lat": 49.4654,
-    "lon": 11.0757
-  },
-  {
-    "city": "Frauenland",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 2.2,
-    "lat": 49.7866,
-    "lon": 9.9469
   },
   {
     "city": "Schoppershof",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 49.6,
+    "avg_days_open": 50.6,
     "lat": 49.4586,
     "lon": 11.1005
   },
@@ -2139,7 +2075,7 @@
     "city": "Altendorf",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 3.8,
+    "avg_days_open": 4.8,
     "lat": 51.4612,
     "lon": 6.9673
   },
@@ -2147,7 +2083,7 @@
     "city": "Fulda",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 18.2,
+    "avg_days_open": 19.2,
     "lat": 50.55,
     "lon": 9.6483
   },
@@ -2155,7 +2091,7 @@
     "city": "Kirchdorf",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 37.8,
+    "avg_days_open": 38.8,
     "lat": null,
     "lon": null
   },
@@ -2163,23 +2099,15 @@
     "city": "Am Sandkopf",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 44.9,
+    "avg_days_open": 45.9,
     "lat": 51.3465,
     "lon": 9.502
-  },
-  {
-    "city": "Wetzlar",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 8.3,
-    "lat": 50.551,
-    "lon": 8.5035
   },
   {
     "city": "Marburg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 14.5,
+    "avg_days_open": 15.5,
     "lat": 50.805,
     "lon": 8.7897
   },
@@ -2187,7 +2115,7 @@
     "city": "Wesel",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 43.3,
+    "avg_days_open": 44.3,
     "lat": 51.6738,
     "lon": 6.5949
   },
@@ -2195,7 +2123,7 @@
     "city": "Gladbeck",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 32.8,
+    "avg_days_open": 33.8,
     "lat": 51.5787,
     "lon": 7.0526
   },
@@ -2203,7 +2131,7 @@
     "city": "Lichtenau",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
+    "avg_days_open": 1.7,
     "lat": 48.7262,
     "lon": 8.0075
   },
@@ -2211,7 +2139,7 @@
     "city": "Ahrensburg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 12.1,
+    "avg_days_open": 13.1,
     "lat": 53.6757,
     "lon": 10.2398
   },
@@ -2219,31 +2147,31 @@
     "city": "Hanau",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 50.1495,
     "lon": 8.9062
-  },
-  {
-    "city": "Sachsen-Anhalt",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 0.7,
-    "lat": 51.9061,
-    "lon": 11.7782
   },
   {
     "city": "Meitingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
+    "avg_days_open": 1.7,
     "lat": 48.5453,
     "lon": 10.8497
+  },
+  {
+    "city": "Sachsen-Anhalt",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 1.7,
+    "lat": 51.9061,
+    "lon": 11.7782
   },
   {
     "city": "Garching bei München",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 24.9,
+    "avg_days_open": 25.9,
     "lat": 48.2488,
     "lon": 11.6511
   },
@@ -2251,7 +2179,7 @@
     "city": "Erlangen-Höchstadt (Kreis)",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 98.3,
+    "avg_days_open": 99.3,
     "lat": 49.6721,
     "lon": 10.9254
   },
@@ -2259,7 +2187,7 @@
     "city": "Moabit",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 5.8,
+    "avg_days_open": 6.8,
     "lat": 52.5245,
     "lon": 13.3495
   },
@@ -2267,7 +2195,7 @@
     "city": "Haren (Ems)",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 23.9,
+    "avg_days_open": 24.9,
     "lat": 52.7899,
     "lon": 7.2414
   },
@@ -2275,7 +2203,7 @@
     "city": "Paderborn (Kreis)",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 9.8,
+    "avg_days_open": 10.8,
     "lat": 51.6897,
     "lon": 8.7223
   },
@@ -2283,7 +2211,7 @@
     "city": "Feilitzsch",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 527.1,
+    "avg_days_open": 528.1,
     "lat": 50.3621,
     "lon": 11.9351
   },
@@ -2291,7 +2219,7 @@
     "city": "Mülheim an der Ruhr",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.0,
+    "avg_days_open": 1.0,
     "lat": 51.4328,
     "lon": 6.9473
   },
@@ -2299,31 +2227,31 @@
     "city": "Hörde",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 85.9,
+    "avg_days_open": 86.9,
     "lat": 51.4894,
     "lon": 7.5024
-  },
-  {
-    "city": "Buntekuh",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 109.3,
-    "lat": 53.8613,
-    "lon": 10.649
   },
   {
     "city": "Lübeck",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 7.4,
+    "avg_days_open": 8.4,
     "lat": 53.8741,
     "lon": 10.7167
+  },
+  {
+    "city": "Buntekuh",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 110.3,
+    "lat": 53.8613,
+    "lon": 10.649
   },
   {
     "city": "Alsterdorf",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 45.8,
+    "avg_days_open": 46.8,
     "lat": 53.6101,
     "lon": 10.0117
   },
@@ -2331,7 +2259,7 @@
     "city": "Villingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 115.3,
+    "avg_days_open": 116.3,
     "lat": 48.061,
     "lon": 8.4347
   },
@@ -2339,7 +2267,7 @@
     "city": "Altenwerder",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 47.8,
+    "avg_days_open": 48.8,
     "lat": 53.5121,
     "lon": 9.9121
   },
@@ -2347,7 +2275,7 @@
     "city": "Derendorf",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 18.0,
+    "avg_days_open": 19.0,
     "lat": 51.244,
     "lon": 6.7868
   },
@@ -2355,7 +2283,7 @@
     "city": "Brühlervorstadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 46.9,
+    "avg_days_open": 47.9,
     "lat": 50.9714,
     "lon": 11.0113
   },
@@ -2363,23 +2291,15 @@
     "city": "Haar",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 4.0,
+    "avg_days_open": 5.0,
     "lat": 48.1095,
     "lon": 11.7264
-  },
-  {
-    "city": "Gunzenhausen",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 2.8,
-    "lat": 49.1159,
-    "lon": 10.7534
   },
   {
     "city": "Hamm-Mitte",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 8.0,
+    "avg_days_open": 9.0,
     "lat": 51.688,
     "lon": 7.812
   },
@@ -2387,7 +2307,7 @@
     "city": "Kitzingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 8.8,
+    "avg_days_open": 9.8,
     "lat": 49.7381,
     "lon": 10.1554
   },
@@ -2395,23 +2315,15 @@
     "city": "Au-Haidhausen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.9,
+    "avg_days_open": 1.9,
     "lat": 48.1326,
     "lon": 11.5913
-  },
-  {
-    "city": "Biberach an der Riß",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 0.1,
-    "lat": 48.0962,
-    "lon": 9.7897
   },
   {
     "city": "Am Stapp",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 51.5608,
     "lon": 6.695
   },
@@ -2419,7 +2331,7 @@
     "city": "Arheilgen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 49.8724,
     "lon": 8.6509
   },
@@ -2427,7 +2339,7 @@
     "city": "Bornheim",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 50.7638,
     "lon": 6.9847
   },
@@ -2435,7 +2347,7 @@
     "city": "Görden",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 52.4067,
     "lon": 12.524
   },
@@ -2443,7 +2355,7 @@
     "city": "Pliensauvorstadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 48.7399,
     "lon": 9.3057
   },
@@ -2451,7 +2363,7 @@
     "city": "Lohe",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 52.1862,
     "lon": 8.7984
   },
@@ -2459,7 +2371,7 @@
     "city": "Bokholt-Hanredder",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 53.7881,
     "lon": 9.7362
   },
@@ -2467,7 +2379,7 @@
     "city": "Altencelle",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 52.605,
     "lon": 10.1197
   },
@@ -2475,7 +2387,7 @@
     "city": "Außenbereich",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 51.7499,
     "lon": 7.9267
   },
@@ -2483,7 +2395,7 @@
     "city": "Dülmen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 51.8286,
     "lon": 7.2778
   },
@@ -2491,7 +2403,7 @@
     "city": "Brühl",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 50.8261,
     "lon": 6.9016
   },
@@ -2499,7 +2411,7 @@
     "city": "Bruchsal",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 49.1258,
     "lon": 8.5977
   },
@@ -2507,31 +2419,15 @@
     "city": "Eschweiler",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 50.8174,
     "lon": 6.2717
-  },
-  {
-    "city": "Kreuzberg",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 139.6,
-    "lat": 52.4984,
-    "lon": 13.396
-  },
-  {
-    "city": "Ingolstadt",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 0.1,
-    "lat": 48.7547,
-    "lon": 11.4054
   },
   {
     "city": "Knieper",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 54.3308,
     "lon": 13.07
   },
@@ -2539,7 +2435,7 @@
     "city": "Lehe",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 53.573,
     "lon": 8.5939
   },
@@ -2547,7 +2443,7 @@
     "city": "Weißenthurm",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.4267,
     "lon": 7.4619
   },
@@ -2555,7 +2451,7 @@
     "city": "Pulheim",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.9988,
     "lon": 6.7981
   },
@@ -2563,7 +2459,7 @@
     "city": "Frankenthal (Pfalz)",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 49.5408,
     "lon": 8.3539
   },
@@ -2571,7 +2467,7 @@
     "city": "Holthausen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.3933,
     "lon": 7.2241
   },
@@ -2579,7 +2475,7 @@
     "city": "Zieverich",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.9508,
     "lon": 6.6243
   },
@@ -2587,7 +2483,7 @@
     "city": "Rodgau",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.0245,
     "lon": 8.8853
   },
@@ -2595,7 +2491,7 @@
     "city": "Ebingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 48.2134,
     "lon": 9.0241
   },
@@ -2603,7 +2499,7 @@
     "city": "Niederbolheim",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.8307,
     "lon": 6.628
   },
@@ -2611,7 +2507,7 @@
     "city": "Hürth",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.871,
     "lon": 6.8681
   },
@@ -2619,7 +2515,7 @@
     "city": "Kirdorf",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.2407,
     "lon": 8.6081
   },
@@ -2627,7 +2523,7 @@
     "city": "Haidt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.339,
     "lon": 11.9486
   },
@@ -2635,7 +2531,7 @@
     "city": "Altenlingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 52.5396,
     "lon": 7.2951
   },
@@ -2643,7 +2539,7 @@
     "city": "Heinsberg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.0187,
     "lon": 6.1419
   },
@@ -2651,7 +2547,7 @@
     "city": "Velau-Steinfurt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.7886,
     "lon": 6.2239
   },
@@ -2659,7 +2555,7 @@
     "city": "Elverdissen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 52.0801,
     "lon": 8.6601
   },
@@ -2667,7 +2563,7 @@
     "city": "Alstedde",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 52.2637,
     "lon": 7.7495
   },
@@ -2675,7 +2571,7 @@
     "city": "Filderstadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.0,
+    "avg_days_open": 2.0,
     "lat": 48.6585,
     "lon": 9.218
   },
@@ -2683,7 +2579,7 @@
     "city": "Juliusstadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 52.163,
     "lon": 10.5461
   },
@@ -2691,7 +2587,7 @@
     "city": "Schmiden",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 48.8092,
     "lon": 9.2743
   },
@@ -2699,7 +2595,7 @@
     "city": "Barenburg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 53.3811,
     "lon": 7.2093
   },
@@ -2707,7 +2603,7 @@
     "city": "Schwerte",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.4406,
     "lon": 7.5703
   },
@@ -2715,7 +2611,7 @@
     "city": "Sindlingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 491.7,
+    "avg_days_open": 492.7,
     "lat": 50.084,
     "lon": 8.5154
   },
@@ -2723,31 +2619,31 @@
     "city": "Augsburg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 14.0,
+    "avg_days_open": 15.0,
     "lat": 48.3571,
     "lon": 10.8938
+  },
+  {
+    "city": "Rothenturm",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 0.3,
+    "lat": 48.736,
+    "lon": 11.4596
   },
   {
     "city": "Altona-Altstadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 26.0,
+    "avg_days_open": 27.0,
     "lat": 53.5488,
     "lon": 9.9477
-  },
-  {
-    "city": "Hamburg-Altstadt",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 8.8,
-    "lat": 53.5504,
-    "lon": 9.9942
   },
   {
     "city": "Friedrichstadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 8.8,
+    "avg_days_open": 9.8,
     "lat": 51.2139,
     "lon": 6.7808
   },
@@ -2755,7 +2651,7 @@
     "city": "Gleißbühl",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 8.8,
+    "avg_days_open": 9.8,
     "lat": 49.4493,
     "lon": 11.0847
   },
@@ -2763,15 +2659,23 @@
     "city": "Ehmen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 18.0,
+    "avg_days_open": 19.0,
     "lat": 52.3971,
     "lon": 10.7004
+  },
+  {
+    "city": "Hammerbrook",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 625.7,
+    "lat": 53.5451,
+    "lon": 10.0304
   },
   {
     "city": "Monheim am Rhein",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 26.8,
+    "avg_days_open": 27.8,
     "lat": 51.0919,
     "lon": 6.8888
   },
@@ -2779,7 +2683,7 @@
     "city": "Moosach",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 35.9,
+    "avg_days_open": 36.9,
     "lat": 48.182,
     "lon": 11.5213
   },
@@ -2787,7 +2691,7 @@
     "city": "Ermingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 45.1,
+    "avg_days_open": 46.1,
     "lat": 48.3812,
     "lon": 9.8988
   },
@@ -2795,7 +2699,7 @@
     "city": "Ludwigsburg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 48.8764,
     "lon": 9.1983
   },
@@ -2803,7 +2707,7 @@
     "city": "Arlinger",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 11.0,
+    "avg_days_open": 12.0,
     "lat": 48.8865,
     "lon": 8.6574
   },
@@ -2811,7 +2715,7 @@
     "city": "Soest",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.5701,
     "lon": 8.1083
   },
@@ -2819,7 +2723,7 @@
     "city": "Ludwigsfeld",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 48.3668,
     "lon": 10.0094
   },
@@ -2827,7 +2731,7 @@
     "city": "Hervest",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.673,
     "lon": 7.0211
   },
@@ -2835,7 +2739,7 @@
     "city": "Neustadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 48.832,
     "lon": 9.3141
   },
@@ -2843,7 +2747,7 @@
     "city": "Bühl",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 47.7117,
     "lon": 10.2997
   },
@@ -2851,7 +2755,7 @@
     "city": "Ziehers-Nord",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 50.5578,
     "lon": 9.6857
   },
@@ -2859,7 +2763,7 @@
     "city": "Heiligenkirchen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.9088,
     "lon": 8.8719
   },
@@ -2867,7 +2771,7 @@
     "city": "Brinckmansdorf",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 54.0826,
     "lon": 12.1826
   },
@@ -2875,7 +2779,7 @@
     "city": "Wennigloh",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.3826,
     "lon": 8.0196
   },
@@ -2883,7 +2787,7 @@
     "city": "Vötting",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 48.3959,
     "lon": 11.7192
   },
@@ -2891,7 +2795,7 @@
     "city": "Gronau",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 52.2148,
     "lon": 7.0391
   },
@@ -2899,7 +2803,7 @@
     "city": "Neustadt am Rübenberge",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 52.5045,
     "lon": 9.4621
   },
@@ -2907,15 +2811,23 @@
     "city": "Asberg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.4381,
     "lon": 6.659
+  },
+  {
+    "city": "Bünde",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 2.0,
+    "lat": 52.1958,
+    "lon": 8.5816
   },
   {
     "city": "Nordlünen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.6293,
     "lon": 7.523
   },
@@ -2923,7 +2835,7 @@
     "city": "Falkensee",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 52.5665,
     "lon": 13.1051
   },
@@ -2931,7 +2843,7 @@
     "city": "Tumringen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 47.6271,
     "lon": 7.6556
   },
@@ -2939,7 +2851,7 @@
     "city": "Strombach",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.024,
     "lon": 7.5294
   },
@@ -2947,7 +2859,7 @@
     "city": "Düsternort",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 53.0327,
     "lon": 8.6395
   },
@@ -2955,7 +2867,7 @@
     "city": "Altenmelle",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 52.1884,
     "lon": 8.3379
   },
@@ -2963,7 +2875,7 @@
     "city": "West",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 51.1843,
     "lon": 7.1818
   },
@@ -2971,7 +2883,7 @@
     "city": "Dreieich",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 5.5,
+    "avg_days_open": 9.4,
     "lat": 50.0239,
     "lon": 8.6955
   },
@@ -2979,7 +2891,7 @@
     "city": "Weiden in der Oberpfalz",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 8.3,
+    "avg_days_open": 9.3,
     "lat": 49.6786,
     "lon": 12.1667
   },
@@ -2987,15 +2899,23 @@
     "city": "Bramsche",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 12.3,
+    "avg_days_open": 13.3,
     "lat": 52.408,
     "lon": 7.9792
+  },
+  {
+    "city": "Riederich",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 15.9,
+    "lat": 48.5588,
+    "lon": 9.2679
   },
   {
     "city": "Passau",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 5.5,
+    "avg_days_open": 6.5,
     "lat": 48.5784,
     "lon": 13.4309
   },
@@ -3003,7 +2923,7 @@
     "city": "Oldenburg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 10.1,
+    "avg_days_open": 11.1,
     "lat": 53.1472,
     "lon": 8.2188
   },
@@ -3011,7 +2931,7 @@
     "city": "Weinheim",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
+    "avg_days_open": 1.7,
     "lat": 49.5521,
     "lon": 8.6657
   },
@@ -3019,7 +2939,7 @@
     "city": "Hattersheim am Main",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 5.4,
+    "avg_days_open": 6.4,
     "lat": 50.0693,
     "lon": 8.4867
   },
@@ -3027,7 +2947,7 @@
     "city": "Bad Kreuznach",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.4,
+    "avg_days_open": 1.4,
     "lat": 49.8587,
     "lon": 7.8627
   },
@@ -3035,7 +2955,7 @@
     "city": "Künzelsau",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 49.2794,
     "lon": 9.6879
   },
@@ -3043,7 +2963,7 @@
     "city": "Minden",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 52.2978,
     "lon": 8.9046
   },
@@ -3051,7 +2971,7 @@
     "city": "Göttingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 4.4,
+    "avg_days_open": 5.4,
     "lat": 51.539,
     "lon": 9.9056
   },
@@ -3059,7 +2979,7 @@
     "city": "Damme",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 52.5214,
     "lon": 8.1974
   },
@@ -3067,23 +2987,39 @@
     "city": "Schiltach",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 48.2901,
     "lon": 8.3411
   },
   {
-    "city": "Münster",
+    "city": "St. Georgen im Schwarzwald",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
-    "lat": 51.9553,
-    "lon": 7.6215
+    "avg_days_open": 24.7,
+    "lat": 48.1228,
+    "lon": 8.334
+  },
+  {
+    "city": "Oberding",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 18.1,
+    "lat": 48.3229,
+    "lon": 11.8454
+  },
+  {
+    "city": "Langen",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 17.2,
+    "lat": 53.6054,
+    "lon": 8.5948
   },
   {
     "city": "Sulingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 14.3,
+    "avg_days_open": 15.3,
     "lat": 52.6821,
     "lon": 8.8012
   },
@@ -3091,7 +3027,7 @@
     "city": "Nordrhein-Westfalen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 9.1,
+    "avg_days_open": 10.1,
     "lat": null,
     "lon": null
   },
@@ -3099,15 +3035,23 @@
     "city": "Deusen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 18.0,
+    "avg_days_open": 19.0,
     "lat": 51.5468,
     "lon": 7.4281
+  },
+  {
+    "city": "Stephanskirchen",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 0.4,
+    "lat": 47.8551,
+    "lon": 12.1849
   },
   {
     "city": "Ennepetal",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 12.8,
+    "avg_days_open": 13.8,
     "lat": 51.2991,
     "lon": 7.3642
   },
@@ -3115,7 +3059,7 @@
     "city": "Trier",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 5.1,
+    "avg_days_open": 6.1,
     "lat": 49.7547,
     "lon": 6.6666
   },
@@ -3123,7 +3067,7 @@
     "city": "Flensburg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
+    "avg_days_open": 1.7,
     "lat": 54.7881,
     "lon": 9.4383
   },
@@ -3131,7 +3075,7 @@
     "city": "Albstadt",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
+    "avg_days_open": 1.7,
     "lat": 48.24,
     "lon": 8.9795
   },
@@ -3139,23 +3083,31 @@
     "city": "Westhausen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 5.1,
+    "avg_days_open": 6.1,
     "lat": 51.0155,
     "lon": 10.6906
   },
   {
-    "city": "Biberach",
+    "city": "Planegg",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
-    "lat": 49.1928,
-    "lon": 9.1415
+    "avg_days_open": 1.7,
+    "lat": 48.1031,
+    "lon": 11.4215
+  },
+  {
+    "city": "Weßling",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 16.1,
+    "lat": 48.0744,
+    "lon": 11.2482
   },
   {
     "city": "Montabaur",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 50.4362,
     "lon": 7.8331
   },
@@ -3163,7 +3115,7 @@
     "city": "Kassel",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.1,
+    "avg_days_open": 3.1,
     "lat": 51.3077,
     "lon": 9.4809
   },
@@ -3171,39 +3123,31 @@
     "city": "Kehl",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 31.8,
+    "avg_days_open": 32.8,
     "lat": 48.5725,
     "lon": 7.8133
-  },
-  {
-    "city": "Penzberg",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 0.2,
-    "lat": 47.7526,
-    "lon": 11.3775
-  },
-  {
-    "city": "Bad Godesberg",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 7.8,
-    "lat": 50.689,
-    "lon": 7.146
   },
   {
     "city": "Jena",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.8,
+    "avg_days_open": 1.8,
     "lat": 50.923,
     "lon": 11.5895
+  },
+  {
+    "city": "Bad Godesberg",
+    "country": "Germany",
+    "count": 1,
+    "avg_days_open": 8.8,
+    "lat": 50.689,
+    "lon": 7.146
   },
   {
     "city": "Leverkusen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 0.7,
+    "avg_days_open": 1.7,
     "lat": 51.0487,
     "lon": 7.0071
   },
@@ -3211,39 +3155,23 @@
     "city": "Auerbach/Vogtland",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 50.5088,
     "lon": 12.3977
-  },
-  {
-    "city": "Brandlberg-Keilberg",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 8.0,
-    "lat": 49.041,
-    "lon": 12.1371
   },
   {
     "city": "Denzlingen",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 27.2,
+    "avg_days_open": 28.2,
     "lat": 48.0647,
     "lon": 7.8917
-  },
-  {
-    "city": "Gilching",
-    "country": "Germany",
-    "count": 1,
-    "avg_days_open": 5.0,
-    "lat": 48.1115,
-    "lon": 11.2964
   },
   {
     "city": "Lemwerder",
     "country": "Germany",
     "count": 1,
-    "avg_days_open": 2.0,
+    "avg_days_open": 3.0,
     "lat": 53.1602,
     "lon": 8.6111
   },
@@ -3251,7 +3179,7 @@
     "city": "Schwoich",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 47.5412,
     "lon": 12.1417
   },
@@ -3259,7 +3187,7 @@
     "city": "Traun",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 23.9,
+    "avg_days_open": 24.9,
     "lat": 48.2252,
     "lon": 14.2327
   },
@@ -3267,7 +3195,7 @@
     "city": "Döbling",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 2.9,
+    "avg_days_open": 3.9,
     "lat": 48.2483,
     "lon": 16.3048
   },
@@ -3275,7 +3203,7 @@
     "city": "Thomasberg",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 0.9,
+    "avg_days_open": 0.8,
     "lat": 47.5924,
     "lon": 16.1468
   },
@@ -3283,39 +3211,47 @@
     "city": "Leonding",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 231.3,
+    "avg_days_open": 232.3,
     "lat": 48.2769,
     "lon": 14.2505
   },
   {
-    "city": "Lustenau",
+    "city": "Pörtschach am Wörther See",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 50.9,
-    "lat": 47.4477,
-    "lon": 9.6702
-  },
-  {
-    "city": "Maria Enzersdorf",
-    "country": "Austria",
-    "count": 1,
-    "avg_days_open": 37.9,
-    "lat": 48.0896,
-    "lon": 16.2878
+    "avg_days_open": 0.9,
+    "lat": 46.6437,
+    "lon": 14.1733
   },
   {
     "city": "Nenzing",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 81.3,
+    "avg_days_open": 82.3,
     "lat": 47.1746,
     "lon": 9.6565
+  },
+  {
+    "city": "Thalheim bei Wels",
+    "country": "Austria",
+    "count": 1,
+    "avg_days_open": 31.9,
+    "lat": 48.1395,
+    "lon": 14.035
+  },
+  {
+    "city": "Donaustadt",
+    "country": "Austria",
+    "count": 1,
+    "avg_days_open": 2.9,
+    "lat": 48.2313,
+    "lon": 16.4713
   },
   {
     "city": "Telfs",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 0.3,
+    "avg_days_open": 1.3,
     "lat": 47.3204,
     "lon": 11.1012
   },
@@ -3323,7 +3259,7 @@
     "city": "Leibnitz",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 46.7729,
     "lon": 15.5242
   },
@@ -3331,7 +3267,7 @@
     "city": "Sankt Veit in der Südsteiermark",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 46.773,
     "lon": 15.6674
   },
@@ -3339,7 +3275,7 @@
     "city": "Landstraße",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 108.7,
+    "avg_days_open": 109.7,
     "lat": 48.197,
     "lon": 16.3939
   },
@@ -3347,15 +3283,23 @@
     "city": "Kalsdorf bei Graz",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 93.9,
+    "avg_days_open": 94.9,
     "lat": 46.9577,
     "lon": 15.4709
+  },
+  {
+    "city": "Reutte",
+    "country": "Austria",
+    "count": 1,
+    "avg_days_open": 11.9,
+    "lat": 47.49,
+    "lon": 10.7274
   },
   {
     "city": "Korneuburg",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 4.8,
+    "avg_days_open": 5.8,
     "lat": 48.3477,
     "lon": 16.3319
   },
@@ -3363,7 +3307,7 @@
     "city": "Eugendorf",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 36.0,
+    "avg_days_open": 37.0,
     "lat": 47.8598,
     "lon": 13.149
   },
@@ -3371,7 +3315,7 @@
     "city": "Regau",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 57.9,
+    "avg_days_open": 58.9,
     "lat": 47.9743,
     "lon": 13.7007
   },
@@ -3379,7 +3323,7 @@
     "city": "Brixlegg",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 32.4,
+    "avg_days_open": 33.4,
     "lat": 47.429,
     "lon": 11.8781
   },
@@ -3387,7 +3331,7 @@
     "city": "Fußach",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 14.9,
+    "avg_days_open": 15.9,
     "lat": 47.4668,
     "lon": 9.6778
   },
@@ -3395,7 +3339,7 @@
     "city": "Purkersdorf",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 50.9,
+    "avg_days_open": 51.9,
     "lat": 48.22,
     "lon": 16.2274
   },
@@ -3403,7 +3347,7 @@
     "city": "Kematen am Innbach",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 10.3,
+    "avg_days_open": 11.3,
     "lat": 48.1824,
     "lon": 13.8501
   },
@@ -3411,7 +3355,7 @@
     "city": "Pinkafeld",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 4.8,
+    "avg_days_open": 5.8,
     "lat": 47.4056,
     "lon": 16.1139
   },
@@ -3419,31 +3363,31 @@
     "city": "Pischelsdorf am Engelbach",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 16.9,
+    "avg_days_open": 17.9,
     "lat": 48.1241,
     "lon": 13.0787
-  },
-  {
-    "city": "Rauchenwarth",
-    "country": "Austria",
-    "count": 1,
-    "avg_days_open": 128.9,
-    "lat": 48.0818,
-    "lon": 16.5286
   },
   {
     "city": "Klagenfurt",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 0.3,
+    "avg_days_open": 0.6,
     "lat": 46.627,
     "lon": 14.3111
+  },
+  {
+    "city": "Rauchenwarth",
+    "country": "Austria",
+    "count": 1,
+    "avg_days_open": 129.9,
+    "lat": 48.0818,
+    "lon": 16.5286
   },
   {
     "city": "Wildermieming",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 22.0,
+    "avg_days_open": 23.0,
     "lat": 47.3182,
     "lon": 11.0055
   },
@@ -3451,7 +3395,7 @@
     "city": "Naas",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 47.2629,
     "lon": 15.5804
   },
@@ -3459,7 +3403,7 @@
     "city": "Althofen",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 29.9,
+    "avg_days_open": 30.9,
     "lat": 46.879,
     "lon": 14.4569
   },
@@ -3467,7 +3411,7 @@
     "city": "Braunau am Inn",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 139.6,
+    "avg_days_open": 140.6,
     "lat": 48.124,
     "lon": 13.0774
   },
@@ -3475,7 +3419,7 @@
     "city": "Geistthal-Södingberg",
     "country": "Austria",
     "count": 1,
-    "avg_days_open": 1.3,
+    "avg_days_open": 2.3,
     "lat": 47.145,
     "lon": 15.1616
   },
@@ -3483,7 +3427,7 @@
     "city": "Kreuzlingen",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 87.7,
+    "avg_days_open": 88.7,
     "lat": 47.6477,
     "lon": 9.1753
   },
@@ -3491,7 +3435,7 @@
     "city": "Steinach",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 11.3,
+    "avg_days_open": 12.3,
     "lat": 47.5034,
     "lon": 9.4419
   },
@@ -3499,7 +3443,7 @@
     "city": "Dietikon",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 7.9,
+    "avg_days_open": 8.9,
     "lat": 47.4046,
     "lon": 8.4028
   },
@@ -3507,15 +3451,23 @@
     "city": "Bremgarten bei Bern",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 12.9,
+    "avg_days_open": 13.9,
     "lat": 46.9711,
     "lon": 7.4445
+  },
+  {
+    "city": "Wallisellen",
+    "country": "Switzerland",
+    "count": 1,
+    "avg_days_open": 207.6,
+    "lat": 47.4047,
+    "lon": 8.6021
   },
   {
     "city": "Renens",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 24.4,
+    "avg_days_open": 25.4,
     "lat": 46.5425,
     "lon": 6.5813
   },
@@ -3523,7 +3475,7 @@
     "city": "Lugano",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 36.3,
+    "avg_days_open": 37.3,
     "lat": 46.0036,
     "lon": 8.9534
   },
@@ -3531,23 +3483,15 @@
     "city": "Liestal",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 47.4828,
     "lon": 7.7358
-  },
-  {
-    "city": "Le Chenit",
-    "country": "Switzerland",
-    "count": 1,
-    "avg_days_open": 10.9,
-    "lat": 46.5828,
-    "lon": 6.2125
   },
   {
     "city": "Freienbach",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 6.4,
+    "avg_days_open": 7.4,
     "lat": 47.2015,
     "lon": 8.7791
   },
@@ -3555,7 +3499,7 @@
     "city": "Pfäffikon",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 7.5,
+    "avg_days_open": 8.5,
     "lat": 47.3671,
     "lon": 8.7822
   },
@@ -3563,7 +3507,7 @@
     "city": "Köniz",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 17.4,
+    "avg_days_open": 18.4,
     "lat": 46.9295,
     "lon": 7.4163
   },
@@ -3571,15 +3515,23 @@
     "city": "Chiasso",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 120.1,
+    "avg_days_open": 121.1,
     "lat": 45.8343,
     "lon": 9.0297
+  },
+  {
+    "city": "Lyss",
+    "country": "Switzerland",
+    "count": 1,
+    "avg_days_open": 1.4,
+    "lat": 47.0736,
+    "lon": 7.3058
   },
   {
     "city": "Fehraltorf",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 22.5,
+    "avg_days_open": 23.5,
     "lat": 47.3882,
     "lon": 8.7519
   },
@@ -3587,23 +3539,15 @@
     "city": "Saint-Légier-La Chiésaz",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 17.7,
+    "avg_days_open": 18.7,
     "lat": 46.4836,
     "lon": 6.8661
-  },
-  {
-    "city": "Stäfa",
-    "country": "Switzerland",
-    "count": 1,
-    "avg_days_open": 13.9,
-    "lat": 47.2341,
-    "lon": 8.7378
   },
   {
     "city": "La Tène",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 1.8,
+    "avg_days_open": 2.8,
     "lat": 47.0101,
     "lon": 7.0169
   },
@@ -3611,7 +3555,7 @@
     "city": "Appenzell",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 3.8,
+    "avg_days_open": 4.8,
     "lat": 47.3308,
     "lon": 9.411
   },
@@ -3619,23 +3563,39 @@
     "city": "Cheseaux-Noréaz",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 12.8,
+    "avg_days_open": 13.8,
     "lat": 46.7862,
     "lon": 6.6753
   },
   {
-    "city": "Dübendorf",
+    "city": "Visp",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 13.9,
-    "lat": 47.3972,
-    "lon": 8.6181
+    "avg_days_open": 66.4,
+    "lat": 46.2922,
+    "lon": 7.8812
+  },
+  {
+    "city": "Duillier",
+    "country": "Switzerland",
+    "count": 1,
+    "avg_days_open": 2.7,
+    "lat": 46.4074,
+    "lon": 6.2348
+  },
+  {
+    "city": "Thalwil",
+    "country": "Switzerland",
+    "count": 1,
+    "avg_days_open": 2.3,
+    "lat": 47.2944,
+    "lon": 8.5634
   },
   {
     "city": "Carouge",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 13.4,
+    "avg_days_open": 14.4,
     "lat": 46.1857,
     "lon": 6.1403
   },
@@ -3643,15 +3603,23 @@
     "city": "Schönenwerd",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 31.0,
+    "avg_days_open": 32.0,
     "lat": 47.3705,
     "lon": 8.0024
+  },
+  {
+    "city": "Münsterlingen",
+    "country": "Switzerland",
+    "count": 1,
+    "avg_days_open": 0.8,
+    "lat": 47.6321,
+    "lon": 9.2328
   },
   {
     "city": "Schwyz",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 3.8,
+    "avg_days_open": 4.8,
     "lat": 47.0276,
     "lon": 8.6578
   },
@@ -3659,7 +3627,7 @@
     "city": "Reinach",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 56.1,
+    "avg_days_open": 57.1,
     "lat": 47.254,
     "lon": 8.1835
   },
@@ -3667,15 +3635,23 @@
     "city": "Greifensee",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 11.9,
+    "avg_days_open": 12.9,
     "lat": 47.365,
     "lon": 8.6777
+  },
+  {
+    "city": "Schlieren",
+    "country": "Switzerland",
+    "count": 1,
+    "avg_days_open": 3.5,
+    "lat": 47.3962,
+    "lon": 8.4481
   },
   {
     "city": "Schwerzenbach",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 23.4,
+    "avg_days_open": 24.4,
     "lat": 47.3799,
     "lon": 8.652
   },
@@ -3683,7 +3659,7 @@
     "city": "Sankt Gallen",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 8.8,
+    "avg_days_open": 9.8,
     "lat": null,
     "lon": null
   },
@@ -3691,7 +3667,7 @@
     "city": "Untersiggenthal",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 25.0,
+    "avg_days_open": 26.0,
     "lat": 47.5034,
     "lon": 8.2534
   },
@@ -3699,15 +3675,23 @@
     "city": "Muttenz",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 7.9,
+    "avg_days_open": 8.9,
     "lat": 47.5227,
     "lon": 7.6452
+  },
+  {
+    "city": "Burgdorf",
+    "country": "Switzerland",
+    "count": 1,
+    "avg_days_open": 37.9,
+    "lat": 47.058,
+    "lon": 7.6287
   },
   {
     "city": "Buchs",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 10.8,
+    "avg_days_open": 11.8,
     "lat": 47.3885,
     "lon": 8.0755
   },
@@ -3715,7 +3699,7 @@
     "city": "Oberkirch",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 53.1,
+    "avg_days_open": 54.1,
     "lat": 47.1583,
     "lon": 8.1155
   },
@@ -3723,7 +3707,7 @@
     "city": "Freiburg",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 484.1,
+    "avg_days_open": 485.1,
     "lat": null,
     "lon": null
   },
@@ -3731,7 +3715,7 @@
     "city": "Volketswil",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 113.1,
+    "avg_days_open": 114.1,
     "lat": 47.3895,
     "lon": 8.6876
   },
@@ -3739,23 +3723,15 @@
     "city": "Olten",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 22.1,
+    "avg_days_open": 23.1,
     "lat": 47.3501,
     "lon": 7.9026
-  },
-  {
-    "city": "Neuhausen am Rheinfall",
-    "country": "Switzerland",
-    "count": 1,
-    "avg_days_open": 16.7,
-    "lat": 47.6813,
-    "lon": 8.6193
   },
   {
     "city": "Birsfelden",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 46.5,
+    "avg_days_open": 47.5,
     "lat": 47.5493,
     "lon": 7.6077
   },
@@ -3763,15 +3739,23 @@
     "city": "Zollikon",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 2.8,
+    "avg_days_open": 3.8,
     "lat": 47.358,
     "lon": 8.5571
+  },
+  {
+    "city": "Würenlingen",
+    "country": "Switzerland",
+    "count": 1,
+    "avg_days_open": 29.9,
+    "lat": 47.5309,
+    "lon": 8.258
   },
   {
     "city": "Lohn-Ammannsegg",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 17.1,
+    "avg_days_open": 18.1,
     "lat": 47.1747,
     "lon": 7.5351
   },
@@ -3779,7 +3763,7 @@
     "city": "Develier",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 206.6,
+    "avg_days_open": 207.6,
     "lat": 47.3566,
     "lon": 7.2946
   },
@@ -3787,23 +3771,15 @@
     "city": "Brugg",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 0.4,
+    "avg_days_open": 1.4,
     "lat": 47.4838,
     "lon": 8.2073
-  },
-  {
-    "city": "Winterthur",
-    "country": "Switzerland",
-    "count": 1,
-    "avg_days_open": 79.5,
-    "lat": 47.5013,
-    "lon": 8.7273
   },
   {
     "city": "Root",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 13.9,
+    "avg_days_open": 14.9,
     "lat": 47.108,
     "lon": 8.3803
   },
@@ -3811,7 +3787,7 @@
     "city": "Widen",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 17.5,
+    "avg_days_open": 18.5,
     "lat": 47.3696,
     "lon": 8.3595
   },
@@ -3819,7 +3795,7 @@
     "city": "Emmen",
     "country": "Switzerland",
     "count": 1,
-    "avg_days_open": 10.8,
+    "avg_days_open": 11.8,
     "lat": 47.0721,
     "lon": 8.2794
   },
@@ -3827,7 +3803,7 @@
     "city": "Oldenzaal",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 51.2,
+    "avg_days_open": 52.2,
     "lat": 52.3191,
     "lon": 6.9011
   },
@@ -3835,7 +3811,7 @@
     "city": "Schieveen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 51.946,
     "lon": 4.4079
   },
@@ -3843,7 +3819,7 @@
     "city": "Katwijk aan Zee",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 184.6,
+    "avg_days_open": 185.6,
     "lat": 50.8598,
     "lon": 5.8365
   },
@@ -3851,7 +3827,7 @@
     "city": "Provenierswijk",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 8.9,
+    "avg_days_open": 9.9,
     "lat": 51.9237,
     "lon": 4.4697
   },
@@ -3859,15 +3835,23 @@
     "city": "Voorhout",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 21.9,
+    "avg_days_open": 22.9,
     "lat": 52.2127,
     "lon": 4.5048
+  },
+  {
+    "city": "Sassenheim",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 55.3,
+    "lat": 52.2232,
+    "lon": 4.5345
   },
   {
     "city": "Bunnik",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 15.8,
+    "avg_days_open": 16.8,
     "lat": 52.072,
     "lon": 5.1895
   },
@@ -3875,15 +3859,23 @@
     "city": "Tuil",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 23.9,
+    "avg_days_open": 24.9,
     "lat": 51.8301,
     "lon": 5.2517
+  },
+  {
+    "city": "Leeuwarden",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 8.1,
+    "lat": 53.1603,
+    "lon": 5.7916
   },
   {
     "city": "Goutum",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 7.4,
+    "avg_days_open": 8.4,
     "lat": 53.1968,
     "lon": 5.7931
   },
@@ -3891,7 +3883,7 @@
     "city": "Kootstertille",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 50.2,
+    "avg_days_open": 51.2,
     "lat": 53.2165,
     "lon": 6.1013
   },
@@ -3899,23 +3891,15 @@
     "city": "Kattenbroek",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 114.7,
+    "avg_days_open": 115.7,
     "lat": 52.1958,
     "lon": 5.3916
-  },
-  {
-    "city": "Schiedam",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 1.4,
-    "lat": 51.9257,
-    "lon": 4.3909
   },
   {
     "city": "Ridderkerk",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 64.1,
+    "avg_days_open": 65.1,
     "lat": 51.856,
     "lon": 4.6208
   },
@@ -3923,47 +3907,55 @@
     "city": "Culemborg",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 4.5,
+    "avg_days_open": 5.3,
     "lat": 51.921,
     "lon": 5.2189
-  },
-  {
-    "city": "Bennekom",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 28.8,
-    "lat": 51.9982,
-    "lon": 5.676
-  },
-  {
-    "city": "Hagestein",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 28.8,
-    "lat": 51.9906,
-    "lon": 5.1049
   },
   {
     "city": "Andelst",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 28.8,
+    "avg_days_open": 29.8,
     "lat": 51.908,
     "lon": 5.732
+  },
+  {
+    "city": "Hagestein",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 29.8,
+    "lat": 51.9906,
+    "lon": 5.1049
+  },
+  {
+    "city": "Bennekom",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 29.8,
+    "lat": 51.9982,
+    "lon": 5.676
   },
   {
     "city": "Leersum",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 28.8,
+    "avg_days_open": 29.8,
     "lat": 52.0097,
     "lon": 5.4351
+  },
+  {
+    "city": "Renswoude",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 29.8,
+    "lat": 52.0737,
+    "lon": 5.5388
   },
   {
     "city": "Schildersbuurt",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 9.3,
+    "avg_days_open": 10.3,
     "lat": 52.0781,
     "lon": 5.1445
   },
@@ -3971,7 +3963,7 @@
     "city": "Kaag",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 3.6,
+    "avg_days_open": 4.6,
     "lat": 52.218,
     "lon": 4.5607
   },
@@ -3979,7 +3971,7 @@
     "city": "Wijk aan Zee",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 36.9,
+    "avg_days_open": 37.9,
     "lat": 52.4698,
     "lon": 4.6759
   },
@@ -3987,7 +3979,7 @@
     "city": "Luinjeberd",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 80.6,
+    "avg_days_open": 81.6,
     "lat": 52.9709,
     "lon": 5.9366
   },
@@ -3995,7 +3987,7 @@
     "city": "Oosteind",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 618.8,
+    "avg_days_open": 619.8,
     "lat": 51.6395,
     "lon": 4.8629
   },
@@ -4003,7 +3995,7 @@
     "city": "Venray",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 48.4,
+    "avg_days_open": 49.4,
     "lat": 51.5323,
     "lon": 5.9683
   },
@@ -4011,7 +4003,7 @@
     "city": "Groot-Ammers",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 5.4,
+    "avg_days_open": 6.4,
     "lat": 51.9357,
     "lon": 4.8453
   },
@@ -4019,7 +4011,7 @@
     "city": "Son",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 346.6,
+    "avg_days_open": 347.6,
     "lat": 51.5009,
     "lon": 5.4667
   },
@@ -4027,7 +4019,7 @@
     "city": "Eerbeek",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 3.9,
+    "avg_days_open": 4.9,
     "lat": 52.1052,
     "lon": 6.056
   },
@@ -4035,15 +4027,23 @@
     "city": "Drachten",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 11.4,
+    "avg_days_open": 12.4,
     "lat": 53.116,
     "lon": 6.0617
+  },
+  {
+    "city": "Oost",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 36.5,
+    "lat": 52.3387,
+    "lon": 4.9191
   },
   {
     "city": "Lemelerveld",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 15.1,
+    "avg_days_open": 16.1,
     "lat": 52.4381,
     "lon": 6.2885
   },
@@ -4051,7 +4051,7 @@
     "city": "Stadskern",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 83.9,
+    "avg_days_open": 84.9,
     "lat": 52.1562,
     "lon": 5.3869
   },
@@ -4059,7 +4059,7 @@
     "city": "Voorthuizen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 4.3,
+    "avg_days_open": 5.3,
     "lat": 52.1924,
     "lon": 5.6019
   },
@@ -4067,7 +4067,7 @@
     "city": "Benoordenhout",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 4.9,
+    "avg_days_open": 5.9,
     "lat": 52.0873,
     "lon": 4.3165
   },
@@ -4075,7 +4075,7 @@
     "city": "Spoorwijk",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 43.8,
+    "avg_days_open": 44.8,
     "lat": 52.0352,
     "lon": 4.3267
   },
@@ -4083,7 +4083,7 @@
     "city": "Zuid-Holland",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 545.1,
+    "avg_days_open": 546.1,
     "lat": 51.9596,
     "lon": 4.5316
   },
@@ -4091,7 +4091,7 @@
     "city": "'s-Gravendeel",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 90.9,
+    "avg_days_open": 91.9,
     "lat": 51.7774,
     "lon": 4.6381
   },
@@ -4099,7 +4099,7 @@
     "city": "Binnenstad",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 45.8,
+    "avg_days_open": 46.8,
     "lat": 52.365,
     "lon": 4.8985
   },
@@ -4107,7 +4107,7 @@
     "city": "Zielhorst",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 21.3,
+    "avg_days_open": 22.3,
     "lat": 52.1763,
     "lon": 5.4132
   },
@@ -4115,7 +4115,7 @@
     "city": "Zevenbergen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 15.5,
+    "avg_days_open": 16.5,
     "lat": 51.6704,
     "lon": 4.6012
   },
@@ -4123,15 +4123,23 @@
     "city": "Kinderdijk",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 78.9,
+    "avg_days_open": 79.9,
     "lat": 51.8856,
     "lon": 4.6311
+  },
+  {
+    "city": "Capelle aan den IJssel",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 4.4,
+    "lat": 51.9343,
+    "lon": 4.5816
   },
   {
     "city": "Veenendaal",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 22.9,
+    "avg_days_open": 23.9,
     "lat": 52.0194,
     "lon": 5.583
   },
@@ -4139,7 +4147,7 @@
     "city": "Nijkerk",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 77.9,
+    "avg_days_open": 78.9,
     "lat": 52.214,
     "lon": 5.472
   },
@@ -4147,23 +4155,15 @@
     "city": "Lelystad",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 73.1,
+    "avg_days_open": 5.3,
     "lat": 52.4938,
     "lon": 5.4384
-  },
-  {
-    "city": "Roermond",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 18.4,
-    "lat": 51.1752,
-    "lon": 6.0063
   },
   {
     "city": "Zeist",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 9.4,
+    "avg_days_open": 10.4,
     "lat": 52.0699,
     "lon": 5.2319
   },
@@ -4171,7 +4171,7 @@
     "city": "Meliskerke",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 3.9,
+    "avg_days_open": 4.9,
     "lat": 51.5257,
     "lon": 3.5415
   },
@@ -4179,7 +4179,7 @@
     "city": "Hoofddorp",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 135.5,
+    "avg_days_open": 136.5,
     "lat": 52.3219,
     "lon": 4.6127
   },
@@ -4187,7 +4187,7 @@
     "city": "Ankeveen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 11.4,
+    "avg_days_open": 12.4,
     "lat": 52.2523,
     "lon": 5.082
   },
@@ -4195,7 +4195,7 @@
     "city": "Nederhorst den Berg",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 11.5,
+    "avg_days_open": 12.5,
     "lat": 52.2595,
     "lon": 5.0498
   },
@@ -4203,79 +4203,79 @@
     "city": "Papendorp",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 1.9,
+    "avg_days_open": 2.9,
     "lat": 52.0638,
     "lon": 5.0874
   },
   {
-    "city": "Enkhuizen",
+    "city": "Vianen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 54.5,
-    "lat": 52.7115,
-    "lon": 5.2868
-  },
-  {
-    "city": "Farmsum",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 3.9,
-    "lat": 53.295,
-    "lon": 6.9757
-  },
-  {
-    "city": "Leusden",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 1.4,
-    "lat": 52.1266,
-    "lon": 5.4343
-  },
-  {
-    "city": "Driebergen-Rijsenburg",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 14.3,
-    "lat": 52.0709,
-    "lon": 5.2594
-  },
-  {
-    "city": "Laakkwartier",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 0.9,
-    "lat": 52.0673,
-    "lon": 4.3189
-  },
-  {
-    "city": "Eemnes",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 6.7,
-    "lat": 52.2578,
-    "lon": 5.2809
+    "avg_days_open": 16.0,
+    "lat": 51.975,
+    "lon": 5.0812
   },
   {
     "city": "Overveen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 5.0,
+    "avg_days_open": 6.0,
     "lat": 52.3876,
     "lon": 4.6375
   },
   {
-    "city": "Naarden",
+    "city": "Papekop",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 1.6,
-    "lat": 52.2881,
-    "lon": 5.1469
+    "avg_days_open": 10.0,
+    "lat": 52.021,
+    "lon": 4.8686
+  },
+  {
+    "city": "Gorinchem",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 25.5,
+    "lat": 51.8326,
+    "lon": 5.0198
+  },
+  {
+    "city": "Farmsum",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 4.9,
+    "lat": 53.295,
+    "lon": 6.9757
+  },
+  {
+    "city": "Delft",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 66.1,
+    "lat": 51.9785,
+    "lon": 4.3972
+  },
+  {
+    "city": "Leusden",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 2.4,
+    "lat": 52.1266,
+    "lon": 5.4343
+  },
+  {
+    "city": "Laakkwartier",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 1.9,
+    "lat": 52.0673,
+    "lon": 4.3189
   },
   {
     "city": "Stoutenburg",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 14.9,
+    "avg_days_open": 15.9,
     "lat": 52.1444,
     "lon": 5.4226
   },
@@ -4283,7 +4283,7 @@
     "city": "Hoevelaken",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 113.1,
+    "avg_days_open": 114.1,
     "lat": 52.1745,
     "lon": 5.4706
   },
@@ -4291,7 +4291,7 @@
     "city": "Provincie Utrecht",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 145.5,
+    "avg_days_open": 146.5,
     "lat": 52.1186,
     "lon": 5.2097
   },
@@ -4299,7 +4299,7 @@
     "city": "Raalte",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 77.9,
+    "avg_days_open": 78.9,
     "lat": 52.3974,
     "lon": 6.2767
   },
@@ -4307,7 +4307,7 @@
     "city": "Rosmalen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 145.5,
+    "avg_days_open": 146.5,
     "lat": 51.734,
     "lon": 5.3945
   },
@@ -4315,15 +4315,23 @@
     "city": "Literatuurwijk",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 0.4,
+    "avg_days_open": 1.4,
     "lat": 52.3643,
     "lon": 5.1852
+  },
+  {
+    "city": "Assen",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 3.9,
+    "lat": 53.0004,
+    "lon": 6.516
   },
   {
     "city": "Bezuidenhout",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 132.5,
+    "avg_days_open": 133.5,
     "lat": 52.0819,
     "lon": 4.34
   },
@@ -4331,7 +4339,7 @@
     "city": "Heerlen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 2.3,
+    "avg_days_open": 3.3,
     "lat": 50.8449,
     "lon": 6.0065
   },
@@ -4339,15 +4347,23 @@
     "city": "Kamerik",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 15.9,
+    "avg_days_open": 16.9,
     "lat": 52.0855,
     "lon": 4.8982
+  },
+  {
+    "city": "Bilthoven",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 4.2,
+    "lat": 52.1253,
+    "lon": 5.1821
   },
   {
     "city": "Koog aan de Zaan",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 8.9,
+    "avg_days_open": 9.9,
     "lat": 52.4268,
     "lon": 4.81
   },
@@ -4355,7 +4371,7 @@
     "city": "Noordwijk aan Zee",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 27.9,
+    "avg_days_open": 28.9,
     "lat": 52.2184,
     "lon": 4.4307
   },
@@ -4363,7 +4379,7 @@
     "city": "Hoogvliet",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 385.9,
+    "avg_days_open": 386.9,
     "lat": 51.8738,
     "lon": 4.3594
   },
@@ -4371,7 +4387,7 @@
     "city": "Velden",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 32.5,
+    "avg_days_open": 33.5,
     "lat": 51.3937,
     "lon": 6.1759
   },
@@ -4379,7 +4395,7 @@
     "city": "Delfgauw",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 15.9,
+    "avg_days_open": 16.9,
     "lat": 51.9976,
     "lon": 4.3845
   },
@@ -4387,7 +4403,7 @@
     "city": "Teuge",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 8.3,
+    "avg_days_open": 9.3,
     "lat": 52.2005,
     "lon": 6.0331
   },
@@ -4395,7 +4411,7 @@
     "city": "Agniesebuurt",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 52.0,
+    "avg_days_open": 53.0,
     "lat": 51.9175,
     "lon": 4.478
   },
@@ -4403,7 +4419,7 @@
     "city": "Zaandam",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 78.9,
+    "avg_days_open": 79.9,
     "lat": 52.4699,
     "lon": 4.8327
   },
@@ -4411,7 +4427,7 @@
     "city": "'s-Graveland",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 2.9,
+    "avg_days_open": 3.9,
     "lat": 51.9414,
     "lon": 4.3998
   },
@@ -4419,7 +4435,7 @@
     "city": "Boskoop",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 2.9,
+    "avg_days_open": 3.9,
     "lat": 52.0441,
     "lon": 4.6724
   },
@@ -4427,7 +4443,7 @@
     "city": "Zoeterwoude",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 113.6,
+    "avg_days_open": 114.6,
     "lat": 52.1404,
     "lon": 4.5299
   },
@@ -4435,7 +4451,7 @@
     "city": "Tussen de Vaarten",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 1.5,
+    "avg_days_open": 2.5,
     "lat": 52.3595,
     "lon": 5.2621
   },
@@ -4443,7 +4459,7 @@
     "city": "Biezenmortel",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 48.8,
+    "avg_days_open": 49.8,
     "lat": 51.5856,
     "lon": 5.2081
   },
@@ -4451,7 +4467,7 @@
     "city": "Drouwenermond",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 5.9,
+    "avg_days_open": 6.9,
     "lat": 53.0,
     "lon": 6.9294
   },
@@ -4459,15 +4475,23 @@
     "city": "Barendrecht",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 2.9,
+    "avg_days_open": 3.9,
     "lat": 51.8599,
     "lon": 4.512
+  },
+  {
+    "city": "Oosterhout",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 8.9,
+    "lat": 51.6629,
+    "lon": 4.8709
   },
   {
     "city": "Aadorp",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 56.8,
+    "avg_days_open": 57.8,
     "lat": 52.3541,
     "lon": 6.6197
   },
@@ -4475,7 +4499,7 @@
     "city": "Scherpenzeel",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 46.0,
+    "avg_days_open": 47.0,
     "lat": 52.0825,
     "lon": 5.4758
   },
@@ -4483,7 +4507,7 @@
     "city": "Elst",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 62.9,
+    "avg_days_open": 63.9,
     "lat": 51.9154,
     "lon": 5.837
   },
@@ -4491,23 +4515,15 @@
     "city": "Harderwijk",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 8.0,
+    "avg_days_open": 9.0,
     "lat": 52.35,
     "lon": 5.6416
-  },
-  {
-    "city": "Sliedrecht",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 34.5,
-    "lat": 51.8308,
-    "lon": 4.7736
   },
   {
     "city": "Volendam",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 8.0,
+    "avg_days_open": 9.0,
     "lat": 52.4997,
     "lon": 5.0599
   },
@@ -4515,7 +4531,7 @@
     "city": "Nieuw West",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 57.2,
+    "avg_days_open": 58.2,
     "lat": 52.3993,
     "lon": 4.8067
   },
@@ -4523,79 +4539,47 @@
     "city": "Brunssum",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 3.9,
+    "avg_days_open": 4.9,
     "lat": 50.9341,
     "lon": 5.9424
+  },
+  {
+    "city": "Wolvega",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 78.9,
+    "lat": 52.8763,
+    "lon": 6.0153
   },
   {
     "city": "Echt-Susteren",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 3.8,
+    "avg_days_open": 4.8,
     "lat": 51.0767,
     "lon": 5.8892
-  },
-  {
-    "city": "Groenlo",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 137.1,
-    "lat": 52.0388,
-    "lon": 6.6062
   },
   {
     "city": "Zutphen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 137.1,
+    "avg_days_open": 138.1,
     "lat": 52.1264,
     "lon": 6.2472
   },
   {
-    "city": "Nieuw-Lekkerland",
+    "city": "Groenlo",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 34.5,
-    "lat": 51.8861,
-    "lon": 4.6871
-  },
-  {
-    "city": "Berkel-Enschot",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 34.5,
-    "lat": 51.5876,
-    "lon": 5.1459
-  },
-  {
-    "city": "Westerhaar-Vriezenveensewijk",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 34.5,
-    "lat": 52.4603,
-    "lon": 6.6288
-  },
-  {
-    "city": "Nijverdal",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 34.5,
-    "lat": 52.3677,
-    "lon": 6.4564
-  },
-  {
-    "city": "Tiel",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 34.5,
-    "lat": 51.8746,
-    "lon": 5.4054
+    "avg_days_open": 138.1,
+    "lat": 52.0388,
+    "lon": 6.6062
   },
   {
     "city": "Snikzwaag",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 14.5,
+    "avg_days_open": 15.5,
     "lat": 52.9762,
     "lon": 5.7917
   },
@@ -4603,7 +4587,7 @@
     "city": "Heerenveen",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 164.4,
+    "avg_days_open": 165.4,
     "lat": 52.9569,
     "lon": 5.939
   },
@@ -4611,7 +4595,7 @@
     "city": "Terband",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 0.0,
+    "avg_days_open": 1.0,
     "lat": 52.9672,
     "lon": 5.925
   },
@@ -4619,23 +4603,15 @@
     "city": "Arkel",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 8.0,
+    "avg_days_open": 9.0,
     "lat": 51.8678,
     "lon": 4.9947
-  },
-  {
-    "city": "Almelo",
-    "country": "Netherlands",
-    "count": 1,
-    "avg_days_open": 185.5,
-    "lat": 52.3894,
-    "lon": 6.6484
   },
   {
     "city": "Bergeijk",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 30.9,
+    "avg_days_open": 31.9,
     "lat": 51.309,
     "lon": 5.2872
   },
@@ -4643,8 +4619,40 @@
     "city": "Valkenswaard",
     "country": "Netherlands",
     "count": 1,
-    "avg_days_open": 44.3,
+    "avg_days_open": 45.3,
     "lat": 51.3403,
     "lon": 5.4689
+  },
+  {
+    "city": "Gammelke",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 4.2,
+    "lat": 52.2958,
+    "lon": 6.9021
+  },
+  {
+    "city": "De Lier",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 8.3,
+    "lat": 51.9704,
+    "lon": 4.2475
+  },
+  {
+    "city": "Enschede",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 42.8,
+    "lat": 52.2119,
+    "lon": 6.8205
+  },
+  {
+    "city": "Dirksland",
+    "country": "Netherlands",
+    "count": 1,
+    "avg_days_open": 352.6,
+    "lat": 51.7468,
+    "lon": 4.0951
   }
 ]

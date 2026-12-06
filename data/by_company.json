@@ -1,7 +1,7 @@
 [
   {
     "company": "Job-Room",
-    "count": 136
+    "count": 134
   },
   {
     "company": "Itera Campus",
@@ -9,18 +9,22 @@
   },
   {
     "company": "mycareernow GmbH",
-    "count": 28
-  },
-  {
-    "company": "Synsel Techniek",
     "count": 27
   },
   {
     "company": "Bij Oranje",
-    "count": 20
+    "count": 19
   },
   {
     "company": "Unknown",
+    "count": 17
+  },
+  {
+    "company": "AT&S Austria Technologie & Systemtechnik AG",
+    "count": 15
+  },
+  {
+    "company": "Andritz AG",
     "count": 15
   },
   {
@@ -28,20 +32,12 @@
     "count": 15
   },
   {
-    "company": "KIND GmbH & Co. KG",
-    "count": 14
-  },
-  {
-    "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 14
-  },
-  {
     "company": "We ARE Recruitment Group",
-    "count": 14
+    "count": 15
   },
   {
     "company": "Bright Professionals",
-    "count": 14
+    "count": 15
   },
   {
     "company": "Jobgether",
@@ -52,12 +48,12 @@
     "count": 13
   },
   {
-    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
+    "company": "KIND GmbH & Co. KG",
     "count": 12
   },
   {
-    "company": "Andritz AG",
-    "count": 11
+    "company": "Talent&Pro",
+    "count": 12
   },
   {
     "company": "BJAK",
@@ -68,8 +64,12 @@
     "count": 11
   },
   {
-    "company": "Talent&Pro",
+    "company": "Werken bij VDL",
     "count": 11
+  },
+  {
+    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
+    "count": 10
   },
   {
     "company": "Passion for People GmbH",
