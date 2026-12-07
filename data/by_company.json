@@ -1,7 +1,7 @@
 [
   {
     "company": "Job-Room",
-    "count": 134
+    "count": 120
   },
   {
     "company": "Itera Campus",
@@ -12,35 +12,39 @@
     "count": 27
   },
   {
-    "company": "Bij Oranje",
-    "count": 19
+    "company": "PLC Banen",
+    "count": 20
   },
   {
     "company": "Unknown",
+    "count": 18
+  },
+  {
+    "company": "Bij Oranje",
+    "count": 18
+  },
+  {
+    "company": "Bright Professionals",
     "count": 17
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 15
-  },
-  {
-    "company": "Andritz AG",
-    "count": 15
+    "count": 16
   },
   {
     "company": "PricewaterhouseCoopers",
-    "count": 15
+    "count": 16
   },
   {
     "company": "We ARE Recruitment Group",
     "count": 15
   },
   {
-    "company": "Bright Professionals",
-    "count": 15
+    "company": "Jobgether",
+    "count": 14
   },
   {
-    "company": "Jobgether",
+    "company": "Richemont",
     "count": 13
   },
   {
@@ -60,18 +64,6 @@
     "count": 11
   },
   {
-    "company": "Richemont",
-    "count": 11
-  },
-  {
-    "company": "Werken bij VDL",
-    "count": 11
-  },
-  {
-    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
-    "count": 10
-  },
-  {
     "company": "Passion for People GmbH",
     "count": 9
   },
@@ -84,7 +76,15 @@
     "count": 9
   },
   {
+    "company": "Lonza",
+    "count": 9
+  },
+  {
     "company": "ASML",
+    "count": 9
+  },
+  {
+    "company": "Ministerie van Defensie",
     "count": 9
   },
   {
@@ -96,7 +96,7 @@
     "count": 8
   },
   {
-    "company": "CompuGroup Medical SE & Co. KGaA",
+    "company": "Akkodis",
     "count": 8
   }
 ]
