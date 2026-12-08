@@ -1,27 +1,31 @@
 [
   {
     "company": "Job-Room",
-    "count": 120
+    "count": 121
   },
   {
     "company": "Itera Campus",
-    "count": 64
+    "count": 69
   },
   {
     "company": "mycareernow GmbH",
     "count": 27
   },
   {
-    "company": "PLC Banen",
+    "company": "Unknown",
     "count": 20
   },
   {
-    "company": "Unknown",
-    "count": 18
+    "company": "Bij Oranje",
+    "count": 19
   },
   {
-    "company": "Bij Oranje",
-    "count": 18
+    "company": "Jobgether",
+    "count": 17
+  },
+  {
+    "company": "PricewaterhouseCoopers",
+    "count": 17
   },
   {
     "company": "Bright Professionals",
@@ -32,16 +36,16 @@
     "count": 16
   },
   {
-    "company": "PricewaterhouseCoopers",
-    "count": 16
-  },
-  {
     "company": "We ARE Recruitment Group",
     "count": 15
   },
   {
-    "company": "Jobgether",
+    "company": "Andritz AG",
     "count": 14
+  },
+  {
+    "company": "KIND GmbH & Co. KG",
+    "count": 13
   },
   {
     "company": "Richemont",
@@ -52,16 +56,20 @@
     "count": 13
   },
   {
-    "company": "KIND GmbH & Co. KG",
-    "count": 12
-  },
-  {
-    "company": "Talent&Pro",
+    "company": "Ministerie van Defensie",
     "count": 12
   },
   {
     "company": "BJAK",
     "count": 11
+  },
+  {
+    "company": "Talent&Pro",
+    "count": 10
+  },
+  {
+    "company": "Werken bij VDL",
+    "count": 10
   },
   {
     "company": "Passion for People GmbH",
@@ -76,15 +84,7 @@
     "count": 9
   },
   {
-    "company": "Lonza",
-    "count": 9
-  },
-  {
     "company": "ASML",
-    "count": 9
-  },
-  {
-    "company": "Ministerie van Defensie",
     "count": 9
   },
   {
@@ -96,7 +96,7 @@
     "count": 8
   },
   {
-    "company": "Akkodis",
+    "company": "WEGMANN automotive GmbH",
     "count": 8
   }
 ]
