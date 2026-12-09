@@ -1,26 +1,30 @@
 [
   {
     "company": "Job-Room",
-    "count": 121
+    "count": 97
   },
   {
     "company": "Itera Campus",
-    "count": 69
+    "count": 54
   },
   {
     "company": "mycareernow GmbH",
     "count": 27
   },
   {
+    "company": "Bij Oranje",
+    "count": 21
+  },
+  {
     "company": "Unknown",
     "count": 20
   },
   {
-    "company": "Bij Oranje",
-    "count": 19
+    "company": "Bright Professionals",
+    "count": 18
   },
   {
-    "company": "Jobgether",
+    "company": "Jockel Brandschutztechnik-Service GmbH",
     "count": 17
   },
   {
@@ -28,27 +32,31 @@
     "count": 17
   },
   {
-    "company": "Bright Professionals",
-    "count": 17
-  },
-  {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
     "count": 16
   },
   {
-    "company": "We ARE Recruitment Group",
+    "company": "Jobgether",
     "count": 15
   },
   {
-    "company": "Andritz AG",
+    "company": "KIND GmbH & Co. KG",
     "count": 14
   },
   {
-    "company": "KIND GmbH & Co. KG",
-    "count": 13
+    "company": "NTT America, Inc.",
+    "count": 14
   },
   {
     "company": "Richemont",
+    "count": 14
+  },
+  {
+    "company": "We ARE Recruitment Group",
+    "count": 14
+  },
+  {
+    "company": "Ministerie van Defensie",
     "count": 13
   },
   {
@@ -56,19 +64,19 @@
     "count": 13
   },
   {
-    "company": "Ministerie van Defensie",
-    "count": 12
-  },
-  {
     "company": "BJAK",
     "count": 11
   },
   {
-    "company": "Talent&Pro",
+    "company": "ALTEN Consulting Services",
     "count": 10
   },
   {
-    "company": "Werken bij VDL",
+    "company": "Lonza",
+    "count": 10
+  },
+  {
+    "company": "Talent&Pro",
     "count": 10
   },
   {
@@ -84,19 +92,11 @@
     "count": 9
   },
   {
-    "company": "ASML",
+    "company": "Hamilton AG",
     "count": 9
   },
   {
     "company": "Stryker",
     "count": 9
-  },
-  {
-    "company": "HENSOLDT",
-    "count": 8
-  },
-  {
-    "company": "WEGMANN automotive GmbH",
-    "count": 8
   }
 ]
