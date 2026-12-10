@@ -1,74 +1,70 @@
 [
   {
     "company": "Job-Room",
-    "count": 97
+    "count": 103
+  },
+  {
+    "company": "Zonneplan",
+    "count": 31
   },
   {
     "company": "Itera Campus",
-    "count": 54
+    "count": 23
   },
   {
-    "company": "mycareernow GmbH",
-    "count": 27
+    "company": "Jobgether",
+    "count": 22
   },
   {
     "company": "Bij Oranje",
-    "count": 21
+    "count": 22
   },
   {
-    "company": "Unknown",
-    "count": 20
-  },
-  {
-    "company": "Bright Professionals",
+    "company": "KIND GmbH & Co. KG",
     "count": 18
-  },
-  {
-    "company": "Jockel Brandschutztechnik-Service GmbH",
-    "count": 17
-  },
-  {
-    "company": "PricewaterhouseCoopers",
-    "count": 17
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
     "count": 16
   },
   {
-    "company": "Jobgether",
+    "company": "PricewaterhouseCoopers",
     "count": 15
-  },
-  {
-    "company": "KIND GmbH & Co. KG",
-    "count": 14
-  },
-  {
-    "company": "NTT America, Inc.",
-    "count": 14
   },
   {
     "company": "Richemont",
     "count": 14
   },
   {
-    "company": "We ARE Recruitment Group",
+    "company": "Ministerie van Defensie",
     "count": 14
   },
   {
-    "company": "Ministerie van Defensie",
+    "company": "Unknown",
     "count": 13
   },
   {
-    "company": "CGI",
+    "company": "Talent&Pro",
     "count": 13
+  },
+  {
+    "company": "HENSOLDT",
+    "count": 12
+  },
+  {
+    "company": "GVB",
+    "count": 12
   },
   {
     "company": "BJAK",
     "count": 11
   },
   {
-    "company": "ALTEN Consulting Services",
+    "company": "Bright Professionals",
+    "count": 11
+  },
+  {
+    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
     "count": 10
   },
   {
@@ -76,19 +72,19 @@
     "count": 10
   },
   {
-    "company": "Talent&Pro",
-    "count": 10
+    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
+    "count": 9
+  },
+  {
+    "company": "FERCHAU GmbH",
+    "count": 9
   },
   {
     "company": "Passion for People GmbH",
     "count": 9
   },
   {
-    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
-    "count": 9
-  },
-  {
-    "company": "Accenture",
+    "company": "Andritz AG",
     "count": 9
   },
   {
@@ -96,7 +92,11 @@
     "count": 9
   },
   {
-    "company": "Stryker",
+    "company": "Just Eat Takeaway.com",
+    "count": 9
+  },
+  {
+    "company": "Werken voor Nederland",
     "count": 9
   }
 ]
