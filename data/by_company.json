@@ -1,50 +1,58 @@
 [
   {
     "company": "Job-Room",
-    "count": 103
+    "count": 125
+  },
+  {
+    "company": "Itera Campus",
+    "count": 31
   },
   {
     "company": "Zonneplan",
     "count": 31
   },
   {
-    "company": "Itera Campus",
-    "count": 23
+    "company": "mycareernow GmbH",
+    "count": 27
   },
   {
     "company": "Jobgether",
-    "count": 22
+    "count": 21
   },
   {
     "company": "Bij Oranje",
-    "count": 22
+    "count": 19
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 18
+    "count": 17
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 16
+    "count": 17
   },
   {
     "company": "PricewaterhouseCoopers",
-    "count": 15
+    "count": 17
   },
   {
     "company": "Richemont",
-    "count": 14
+    "count": 17
   },
   {
     "company": "Ministerie van Defensie",
-    "count": 14
-  },
-  {
-    "company": "Unknown",
-    "count": 13
+    "count": 17
   },
   {
     "company": "Talent&Pro",
+    "count": 16
+  },
+  {
+    "company": "YER",
+    "count": 15
+  },
+  {
+    "company": "Just Eat Takeaway.com",
     "count": 13
   },
   {
@@ -52,15 +60,19 @@
     "count": 12
   },
   {
-    "company": "GVB",
+    "company": "Nordson",
     "count": 12
+  },
+  {
+    "company": "Unknown",
+    "count": 11
   },
   {
     "company": "BJAK",
     "count": 11
   },
   {
-    "company": "Bright Professionals",
+    "company": "Lonza",
     "count": 11
   },
   {
@@ -68,16 +80,12 @@
     "count": 10
   },
   {
-    "company": "Lonza",
+    "company": "Werken voor Nederland",
     "count": 10
   },
   {
-    "company": "Hasso-Plattner-Institut für Digital Engineering gGmbH",
-    "count": 9
-  },
-  {
-    "company": "FERCHAU GmbH",
-    "count": 9
+    "company": "ilionx",
+    "count": 10
   },
   {
     "company": "Passion for People GmbH",
@@ -88,15 +96,7 @@
     "count": 9
   },
   {
-    "company": "Hamilton AG",
-    "count": 9
-  },
-  {
-    "company": "Just Eat Takeaway.com",
-    "count": 9
-  },
-  {
-    "company": "Werken voor Nederland",
+    "company": "GVB",
     "count": 9
   }
 ]
