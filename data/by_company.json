@@ -1,70 +1,74 @@
 [
   {
     "company": "Job-Room",
-    "count": 125
-  },
-  {
-    "company": "Itera Campus",
-    "count": 31
+    "count": 132
   },
   {
     "company": "Zonneplan",
-    "count": 31
+    "count": 36
   },
   {
-    "company": "mycareernow GmbH",
-    "count": 27
+    "company": "Talent&Pro",
+    "count": 35
   },
   {
     "company": "Jobgether",
-    "count": 21
+    "count": 25
   },
   {
-    "company": "Bij Oranje",
+    "company": "Ministerie van Defensie",
+    "count": 24
+  },
+  {
+    "company": "YER",
+    "count": 20
+  },
+  {
+    "company": "PricewaterhouseCoopers",
     "count": 19
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 17
+    "count": 18
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 17
-  },
-  {
-    "company": "PricewaterhouseCoopers",
-    "count": 17
-  },
-  {
-    "company": "Richemont",
-    "count": 17
-  },
-  {
-    "company": "Ministerie van Defensie",
-    "count": 17
-  },
-  {
-    "company": "Talent&Pro",
     "count": 16
   },
   {
-    "company": "YER",
+    "company": "Richemont",
+    "count": 16
+  },
+  {
+    "company": "Rexel & Wasco",
+    "count": 16
+  },
+  {
+    "company": "Bij Oranje",
     "count": 15
   },
   {
-    "company": "Just Eat Takeaway.com",
-    "count": 13
-  },
-  {
-    "company": "HENSOLDT",
-    "count": 12
+    "company": "CGI",
+    "count": 15
   },
   {
     "company": "Nordson",
-    "count": 12
+    "count": 14
   },
   {
     "company": "Unknown",
+    "count": 12
+  },
+  {
+    "company": "FERCHAU GmbH",
+    "count": 12
+  },
+  {
+    "company": "Just Eat Takeaway.com",
+    "count": 12
+  },
+  {
+    "company": "HENSOLDT",
     "count": 11
   },
   {
@@ -76,27 +80,23 @@
     "count": 11
   },
   {
-    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
-    "count": 10
-  },
-  {
-    "company": "Werken voor Nederland",
-    "count": 10
-  },
-  {
-    "company": "ilionx",
-    "count": 10
+    "company": "Itera Campus",
+    "count": 9
   },
   {
     "company": "Passion for People GmbH",
     "count": 9
   },
   {
-    "company": "Andritz AG",
+    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
     "count": 9
   },
   {
-    "company": "GVB",
+    "company": "Hitachi",
+    "count": 9
+  },
+  {
+    "company": "Roche",
     "count": 9
   }
 ]
