@@ -1,58 +1,82 @@
 [
   {
     "company": "Job-Room",
-    "count": 133
+    "count": 145
   },
   {
     "company": "Zonneplan",
-    "count": 37
+    "count": 41
   },
   {
     "company": "Jobgether",
-    "count": 20
+    "count": 22
+  },
+  {
+    "company": "Ministerie van Defensie",
+    "count": 19
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 19
+    "count": 18
+  },
+  {
+    "company": "YER",
+    "count": 18
   },
   {
     "company": "Richemont",
     "count": 17
   },
   {
+    "company": "Jockel Brandschutztechnik-Service GmbH",
+    "count": 16
+  },
+  {
+    "company": "Itera Campus",
+    "count": 16
+  },
+  {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
     "count": 16
   },
   {
-    "company": "Ministerie van Defensie",
-    "count": 15
-  },
-  {
     "company": "Andritz AG",
-    "count": 14
-  },
-  {
-    "company": "Just Eat Takeaway.com",
-    "count": 14
+    "count": 16
   },
   {
     "company": "PricewaterhouseCoopers",
+    "count": 16
+  },
+  {
+    "company": "CareerValue B.V.",
+    "count": 15
+  },
+  {
+    "company": "HENSOLDT",
+    "count": 14
+  },
+  {
+    "company": "FERCHAU GmbH",
+    "count": 14
+  },
+  {
+    "company": "Rexel & Wasco",
+    "count": 14
+  },
+  {
+    "company": "Lonza",
+    "count": 13
+  },
+  {
+    "company": "Just Eat Takeaway.com",
     "count": 13
   },
   {
     "company": "Nordson",
-    "count": 13
-  },
-  {
-    "company": "FERCHAU GmbH",
     "count": 12
   },
   {
-    "company": "Lonza",
-    "count": 12
-  },
-  {
-    "company": "HENSOLDT",
+    "company": "Unknown",
     "count": 11
   },
   {
@@ -60,23 +84,7 @@
     "count": 11
   },
   {
-    "company": "Werken voor Nederland",
-    "count": 11
-  },
-  {
-    "company": "Capgemini",
-    "count": 11
-  },
-  {
-    "company": "Ilionx",
-    "count": 11
-  },
-  {
-    "company": "Sentior, Ltd.",
-    "count": 11
-  },
-  {
-    "company": "YER",
+    "company": "WEGMANN automotive GmbH",
     "count": 10
   },
   {
@@ -88,15 +96,7 @@
     "count": 10
   },
   {
-    "company": "IT & Internet Karriere",
-    "count": 9
-  },
-  {
-    "company": "Itera Campus",
-    "count": 9
-  },
-  {
-    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
-    "count": 9
+    "company": "Capgemini",
+    "count": 10
   }
 ]
