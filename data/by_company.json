@@ -1,39 +1,31 @@
 [
   {
     "company": "Job-Room",
-    "count": 145
+    "count": 129
   },
   {
     "company": "Zonneplan",
-    "count": 41
-  },
-  {
-    "company": "Jobgether",
-    "count": 22
+    "count": 44
   },
   {
     "company": "Ministerie van Defensie",
-    "count": 19
+    "count": 22
+  },
+  {
+    "company": "Jobgether",
+    "count": 20
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 18
+    "count": 19
   },
   {
     "company": "YER",
-    "count": 18
+    "count": 19
   },
   {
     "company": "Richemont",
     "count": 17
-  },
-  {
-    "company": "Jockel Brandschutztechnik-Service GmbH",
-    "count": 16
-  },
-  {
-    "company": "Itera Campus",
-    "count": 16
   },
   {
     "company": "AT&S Austria Technologie & Systemtechnik AG",
@@ -48,16 +40,8 @@
     "count": 16
   },
   {
-    "company": "CareerValue B.V.",
-    "count": 15
-  },
-  {
-    "company": "HENSOLDT",
-    "count": 14
-  },
-  {
     "company": "FERCHAU GmbH",
-    "count": 14
+    "count": 15
   },
   {
     "company": "Rexel & Wasco",
@@ -65,18 +49,10 @@
   },
   {
     "company": "Lonza",
-    "count": 13
-  },
-  {
-    "company": "Just Eat Takeaway.com",
-    "count": 13
-  },
-  {
-    "company": "Nordson",
     "count": 12
   },
   {
-    "company": "Unknown",
+    "company": "Roche",
     "count": 11
   },
   {
@@ -84,19 +60,43 @@
     "count": 11
   },
   {
-    "company": "WEGMANN automotive GmbH",
-    "count": 10
-  },
-  {
-    "company": "Roche",
-    "count": 10
-  },
-  {
     "company": "Bij Oranje",
-    "count": 10
+    "count": 11
   },
   {
     "company": "Capgemini",
+    "count": 11
+  },
+  {
+    "company": "Unknown",
     "count": 10
+  },
+  {
+    "company": "Talent&Pro",
+    "count": 10
+  },
+  {
+    "company": "Nordson",
+    "count": 10
+  },
+  {
+    "company": "IT & Internet Karriere",
+    "count": 9
+  },
+  {
+    "company": "HENSOLDT",
+    "count": 9
+  },
+  {
+    "company": "WEGMANN automotive GmbH",
+    "count": 9
+  },
+  {
+    "company": "Itera Campus",
+    "count": 9
+  },
+  {
+    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+    "count": 9
   }
 ]
