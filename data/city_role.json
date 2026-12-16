@@ -1,65 +1,93 @@
 [
   {
-    "city": "Bad Schussenried",
-    "country": "Germany",
-    "role": "Program Manager",
-    "count": 2,
-    "avg_days_open": 3.6
-  },
-  {
     "city": "Frankfurt am Main",
     "country": "Germany",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 125.8
+    "avg_days_open": 126.5
   },
   {
     "city": "Hamburg",
     "country": "Germany",
     "role": "Program Manager",
-    "count": 4,
-    "avg_days_open": 23.8
+    "count": 3,
+    "avg_days_open": 10.0
   },
   {
     "city": "Hameln",
     "country": "Germany",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 47.9
-  },
-  {
-    "city": "Berlin",
-    "country": "Germany",
-    "role": "Program Manager",
-    "count": 1,
-    "avg_days_open": 17.7
+    "avg_days_open": 48.5
   },
   {
     "city": "Eschborn",
     "country": "Germany",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 0.2
+    "avg_days_open": 0.9
   },
   {
     "city": "Ulm",
     "country": "Germany",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 18.7
-  },
-  {
-    "city": "Manching",
-    "country": "Germany",
-    "role": "Program Manager",
-    "count": 2,
-    "avg_days_open": 0.2
+    "avg_days_open": 19.3
   },
   {
     "city": "Stuttgart",
     "country": "Germany",
     "role": "Program Manager",
     "count": 2,
+    "avg_days_open": 0.9
+  },
+  {
+    "city": "Bielefeld",
+    "country": "Germany",
+    "role": "Program Manager",
+    "count": 1,
+    "avg_days_open": 55.8
+  },
+  {
+    "city": "Deutschland",
+    "country": "Germany",
+    "role": "Program Manager",
+    "count": 13,
+    "avg_days_open": 11.0
+  },
+  {
+    "city": "Kirchdorf",
+    "country": "Germany",
+    "role": "Program Manager",
+    "count": 2,
+    "avg_days_open": 0.9
+  },
+  {
+    "city": "München",
+    "country": "Germany",
+    "role": "Program Manager",
+    "count": 2,
+    "avg_days_open": 10.3
+  },
+  {
+    "city": "Bad Schussenried",
+    "country": "Germany",
+    "role": "Program Manager",
+    "count": 2,
+    "avg_days_open": 6.8
+  },
+  {
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "Program Manager",
+    "count": 1,
+    "avg_days_open": 18.3
+  },
+  {
+    "city": "Aachen",
+    "country": "Germany",
+    "role": "Program Manager",
+    "count": 1,
     "avg_days_open": 0.2
   },
   {
@@ -67,441 +95,455 @@
     "country": "Germany",
     "role": "Program Manager",
     "count": 3,
-    "avg_days_open": 21.4
+    "avg_days_open": 22.0
   },
   {
-    "city": "Deutschland",
+    "city": "Manching",
     "country": "Germany",
     "role": "Program Manager",
-    "count": 22,
-    "avg_days_open": 28.6
+    "count": 1,
+    "avg_days_open": 0.9
   },
   {
-    "city": "Kirchdorf",
+    "city": "Gerlingen",
     "country": "Germany",
     "role": "Program Manager",
-    "count": 2,
-    "avg_days_open": 0.2
+    "count": 10,
+    "avg_days_open": 13.7
   },
   {
     "city": "Darmstadt",
     "country": "Germany",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 624.2
-  },
-  {
-    "city": "München",
-    "country": "Germany",
-    "role": "Program Manager",
-    "count": 1,
-    "avg_days_open": 19.3
-  },
-  {
-    "city": "Wiesbaden",
-    "country": "Germany",
-    "role": "Program Manager",
-    "count": 1,
-    "avg_days_open": 32.3
-  },
-  {
-    "city": "Büsnau",
-    "country": "Germany",
-    "role": "Program Manager",
-    "count": 1,
-    "avg_days_open": 19.3
+    "avg_days_open": 624.8
   },
   {
     "city": "Deutschland",
     "country": "Germany",
     "role": "Release Manager",
-    "count": 20,
-    "avg_days_open": 21.5
+    "count": 21,
+    "avg_days_open": 21.6
+  },
+  {
+    "city": "Hamburg",
+    "country": "Germany",
+    "role": "Release Manager",
+    "count": 2,
+    "avg_days_open": 13.4
   },
   {
     "city": "Saarbrücken",
     "country": "Germany",
     "role": "Release Manager",
     "count": 2,
-    "avg_days_open": 26.5
+    "avg_days_open": 27.0
   },
   {
     "city": "Soltau",
     "country": "Germany",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 181.5
+    "avg_days_open": 182.1
   },
   {
     "city": "Burgdorf",
     "country": "Germany",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 181.5
-  },
-  {
-    "city": "Duisburg",
-    "country": "Germany",
-    "role": "Release Manager",
-    "count": 2,
-    "avg_days_open": 50.3
+    "avg_days_open": 182.1
   },
   {
     "city": "Burgwedel",
     "country": "Germany",
     "role": "Release Manager",
-    "count": 7,
-    "avg_days_open": 104.0
-  },
-  {
-    "city": "Hamburg",
-    "country": "Germany",
-    "role": "Release Manager",
-    "count": 2,
-    "avg_days_open": 12.8
-  },
-  {
-    "city": "Köln",
-    "country": "Germany",
-    "role": "Release Manager",
-    "count": 1,
-    "avg_days_open": 7.7
-  },
-  {
-    "city": "Burg",
-    "country": "Germany",
-    "role": "Release Manager",
-    "count": 1,
-    "avg_days_open": 72.1
-  },
-  {
-    "city": "Geneicken",
-    "country": "Germany",
-    "role": "Release Manager",
-    "count": 3,
-    "avg_days_open": 6.0
+    "count": 5,
+    "avg_days_open": 143.9
   },
   {
     "city": "Wedemark",
     "country": "Germany",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 181.5
+    "avg_days_open": 182.1
   },
   {
     "city": "Lehrte",
     "country": "Germany",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 142.9
+    "avg_days_open": 143.5
   },
   {
     "city": "Celle",
     "country": "Germany",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 181.5
+    "avg_days_open": 182.1
+  },
+  {
+    "city": "Duisburg",
+    "country": "Germany",
+    "role": "Release Manager",
+    "count": 2,
+    "avg_days_open": 50.9
+  },
+  {
+    "city": "Osnabrück",
+    "country": "Germany",
+    "role": "Release Manager",
+    "count": 1,
+    "avg_days_open": 11.7
+  },
+  {
+    "city": "Köln",
+    "country": "Germany",
+    "role": "Release Manager",
+    "count": 1,
+    "avg_days_open": 8.3
+  },
+  {
+    "city": "Eschborn",
+    "country": "Germany",
+    "role": "Release Manager",
+    "count": 1,
+    "avg_days_open": 7.2
+  },
+  {
+    "city": "Burg",
+    "country": "Germany",
+    "role": "Release Manager",
+    "count": 1,
+    "avg_days_open": 72.7
+  },
+  {
+    "city": "Geneicken",
+    "country": "Germany",
+    "role": "Release Manager",
+    "count": 3,
+    "avg_days_open": 6.7
   },
   {
     "city": "Salzgitter",
     "country": "Germany",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 190.0
+    "avg_days_open": 190.7
   },
   {
     "city": "Altstadt-Lehel",
     "country": "Germany",
     "role": "Release Manager",
     "count": 4,
-    "avg_days_open": 5.7
+    "avg_days_open": 6.4
   },
   {
     "city": "Mitte",
     "country": "Germany",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 1188.7
-  },
-  {
-    "city": "Altstadt",
-    "country": "Germany",
-    "role": "Release Manager",
-    "count": 1,
-    "avg_days_open": 96.3
+    "avg_days_open": 1189.4
   },
   {
     "city": "Oberkochen",
     "country": "Germany",
     "role": "PMO",
-    "count": 1,
-    "avg_days_open": 0.9
-  },
-  {
-    "city": "Deutschland",
-    "country": "Germany",
-    "role": "PMO",
-    "count": 13,
-    "avg_days_open": 4.9
-  },
-  {
-    "city": "Bremen",
-    "country": "Germany",
-    "role": "PMO",
-    "count": 3,
-    "avg_days_open": 21.9
+    "count": 2,
+    "avg_days_open": 7.2
   },
   {
     "city": "Ulm",
     "country": "Germany",
     "role": "PMO",
-    "count": 6,
-    "avg_days_open": 13.6
-  },
-  {
-    "city": "Sindelfingen",
-    "country": "Germany",
-    "role": "PMO",
-    "count": 1,
-    "avg_days_open": 1.2
+    "count": 7,
+    "avg_days_open": 14.1
   },
   {
     "city": "Regensburg",
     "country": "Germany",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 13.9
+    "avg_days_open": 14.5
+  },
+  {
+    "city": "München",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 3,
+    "avg_days_open": 3.6
   },
   {
     "city": "Dresden",
     "country": "Germany",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 15.4
+    "avg_days_open": 16.1
   },
   {
     "city": "Hannover",
     "country": "Germany",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 0.1
-  },
-  {
-    "city": "Frankfurt am Main",
-    "country": "Germany",
-    "role": "PMO",
-    "count": 5,
-    "avg_days_open": 9.6
+    "avg_days_open": 0.7
   },
   {
     "city": "Düsseldorf",
     "country": "Germany",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 25.8
+    "avg_days_open": 5.8
   },
   {
-    "city": "Heidelberg",
+    "city": "Frankfurt am Main",
     "country": "Germany",
     "role": "PMO",
-    "count": 1,
-    "avg_days_open": 0.9
+    "count": 4,
+    "avg_days_open": 10.9
   },
   {
     "city": "Veitshöchheim",
     "country": "Germany",
     "role": "PMO",
-    "count": 5,
-    "avg_days_open": 8.9
+    "count": 2,
+    "avg_days_open": 12.7
   },
   {
-    "city": "Frauenland",
+    "city": "Hamburg",
     "country": "Germany",
     "role": "PMO",
-    "count": 1,
-    "avg_days_open": 6.6
+    "count": 3,
+    "avg_days_open": 9.9
+  },
+  {
+    "city": "Deutschland",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 5,
+    "avg_days_open": 5.4
+  },
+  {
+    "city": "Bremen",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 2,
+    "avg_days_open": 19.8
   },
   {
     "city": "Fulda",
     "country": "Germany",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 28.6
+    "avg_days_open": 29.2
+  },
+  {
+    "city": "Sindelfingen",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 1,
+    "avg_days_open": 1.8
+  },
+  {
+    "city": "Kiel",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 2,
+    "avg_days_open": 5.8
+  },
+  {
+    "city": "Heidelberg",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 1,
+    "avg_days_open": 1.6
+  },
+  {
+    "city": "Stuttgart",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 2,
+    "avg_days_open": 15.3
+  },
+  {
+    "city": "Kempten (Allgäu)",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 1,
+    "avg_days_open": 15.5
   },
   {
     "city": "Karlsruhe",
     "country": "Germany",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 1.0
+    "avg_days_open": 1.6
+  },
+  {
+    "city": "Troisdorf",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 1,
+    "avg_days_open": 64.4
   },
   {
     "city": "Mannheim",
     "country": "Germany",
     "role": "PMO",
-    "count": 2,
-    "avg_days_open": 1.2
+    "count": 1,
+    "avg_days_open": 1.8
   },
   {
-    "city": "Kiel",
+    "city": "Essen",
     "country": "Germany",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 8.6
+    "avg_days_open": 1.7
   },
   {
-    "city": "München",
+    "city": "Berlin",
     "country": "Germany",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 11.8
   },
   {
-    "city": "Zell am Main",
+    "city": "Grevenbroich",
     "country": "Germany",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 0.6
+    "avg_days_open": 25.7
+  },
+  {
+    "city": "Köln",
+    "country": "Germany",
+    "role": "PMO",
+    "count": 1,
+    "avg_days_open": 0.7
   },
   {
     "city": "Frankfurt am Main",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 1.6
-  },
-  {
-    "city": "Gescher",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 6.8
-  },
-  {
-    "city": "Offenburg",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 13.2
-  },
-  {
-    "city": "Deutschland",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 5,
-    "avg_days_open": 8.5
-  },
-  {
-    "city": "Hannover",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 8.1
-  },
-  {
-    "city": "Wetzlar",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 18.7
-  },
-  {
-    "city": "Kempten (Allgäu)",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 4,
-    "avg_days_open": 13.3
-  },
-  {
-    "city": "Bremen",
     "country": "Germany",
     "role": "Project Manager",
     "count": 1,
     "avg_days_open": 2.9
   },
   {
+    "city": "Offenburg",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 13.8
+  },
+  {
+    "city": "Gescher",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 7.4
+  },
+  {
+    "city": "Kempten (Allgäu)",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 2,
+    "avg_days_open": 18.0
+  },
+  {
+    "city": "Wetzlar",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 19.3
+  },
+  {
+    "city": "Deutschland",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 5,
+    "avg_days_open": 8.8
+  },
+  {
     "city": "Kiel",
     "country": "Germany",
     "role": "Project Manager",
     "count": 3,
-    "avg_days_open": 10.5
+    "avg_days_open": 19.1
   },
   {
     "city": "Berlin",
     "country": "Germany",
     "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 4.8
-  },
-  {
-    "city": "Leinfelden-Echterdingen",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 27.8
-  },
-  {
-    "city": "Oberkochen",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 9.9
+    "count": 4,
+    "avg_days_open": 16.4
   },
   {
     "city": "Bad Soden am Taunus",
     "country": "Germany",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 0.2
+    "avg_days_open": 0.8
   },
   {
     "city": "Ebersberg",
     "country": "Germany",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 0.2
-  },
-  {
-    "city": "Herzogenrath",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 8.2
-  },
-  {
-    "city": "Gladbeck",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 3.4
-  },
-  {
-    "city": "Altstadt",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 110.5
-  },
-  {
-    "city": "Lichtenau",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 11.1
-  },
-  {
-    "city": "Hamburg",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 3,
-    "avg_days_open": 12.1
+    "avg_days_open": 0.8
   },
   {
     "city": "Freiburg (Elbe)",
     "country": "Germany",
     "role": "Project Manager",
     "count": 2,
-    "avg_days_open": 5.0
+    "avg_days_open": 5.7
+  },
+  {
+    "city": "Hamburg",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 2,
+    "avg_days_open": 9.1
+  },
+  {
+    "city": "Hannover",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 2,
+    "avg_days_open": 3.5
+  },
+  {
+    "city": "Ahrensburg",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 23.2
+  },
+  {
+    "city": "Marburg",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 32.9
+  },
+  {
+    "city": "Koblenz",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 5.5
+  },
+  {
+    "city": "Köln",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 1.8
+  },
+  {
+    "city": "Lichtenau",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 11.7
   },
   {
     "city": "Essen",
@@ -511,5631 +553,5610 @@
     "avg_days_open": 8.5
   },
   {
-    "city": "Jena",
+    "city": "Bremen",
     "country": "Germany",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 2.9
+    "avg_days_open": 23.8
   },
   {
-    "city": "Mannheim",
+    "city": "Kassel",
     "country": "Germany",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 5.9
+    "avg_days_open": 11.8
   },
   {
-    "city": "Ahrensburg",
+    "city": "Düsseldorf",
     "country": "Germany",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 22.6
-  },
-  {
-    "city": "Hanau",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 11.2
-  },
-  {
-    "city": "Marburg",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 32.2
-  },
-  {
-    "city": "Köln",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 1.2
-  },
-  {
-    "city": "Grafenau",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 1.9
-  },
-  {
-    "city": "Koblenz",
-    "country": "Germany",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 4.9
+    "avg_days_open": 76.5
   },
   {
     "city": "Bocholt",
     "country": "Germany",
     "role": "Project Manager",
     "count": 2,
-    "avg_days_open": 24.9
+    "avg_days_open": 25.5
   },
   {
-    "city": "Tübingen",
+    "city": "Oberkochen",
     "country": "Germany",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 1.6
+    "avg_days_open": 19.7
   },
   {
-    "city": "Berlin",
+    "city": "Aachen",
     "country": "Germany",
-    "role": "Delivery Manager",
-    "count": 5,
-    "avg_days_open": 8.3
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 11.7
   },
   {
-    "city": "Köln",
+    "city": "Grafenau",
     "country": "Germany",
-    "role": "Delivery Manager",
-    "count": 2,
-    "avg_days_open": 13.6
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 0.7
   },
   {
-    "city": "Deutschland",
+    "city": "Ludwigsburg",
     "country": "Germany",
-    "role": "Delivery Manager",
-    "count": 34,
-    "avg_days_open": 17.9
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 3.2
+  },
+  {
+    "city": "Neckarsulm",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 19.2
+  },
+  {
+    "city": "Neuenburg am Rhein",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 28.5
+  },
+  {
+    "city": "Damme",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 0.2
+  },
+  {
+    "city": "Bensheim",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 3.5
+  },
+  {
+    "city": "Mainz",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 4.5
+  },
+  {
+    "city": "Gütersloh",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 14.2
+  },
+  {
+    "city": "Lübeck",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 1.8
+  },
+  {
+    "city": "Mönchengladbach",
+    "country": "Germany",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 2.2
   },
   {
     "city": "Aachen",
     "country": "Germany",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 11.2
+    "avg_days_open": 11.8
+  },
+  {
+    "city": "Deutschland",
+    "country": "Germany",
+    "role": "Delivery Manager",
+    "count": 36,
+    "avg_days_open": 16.1
   },
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
     "role": "Delivery Manager",
-    "count": 3,
-    "avg_days_open": 26.9
+    "count": 2,
+    "avg_days_open": 27.3
   },
   {
-    "city": "Innenstadt",
+    "city": "München",
+    "country": "Germany",
+    "role": "Delivery Manager",
+    "count": 2,
+    "avg_days_open": 13.1
+  },
+  {
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "Delivery Manager",
+    "count": 5,
+    "avg_days_open": 8.9
+  },
+  {
+    "city": "Köln",
     "country": "Germany",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 5.0
-  },
-  {
-    "city": "Sonnenberg",
-    "country": "Germany",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 14.7
+    "avg_days_open": 18.9
   },
   {
     "city": "Cloppenburg",
     "country": "Germany",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 6.1
+    "avg_days_open": 6.7
   },
   {
-    "city": "München",
+    "city": "Aubing-Lochhausen-Langwied",
     "country": "Germany",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 0.6
   },
   {
     "city": "Garching bei München",
     "country": "Germany",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 6.3
+    "avg_days_open": 6.9
   },
   {
     "city": "Hamburg",
     "country": "Germany",
     "role": "Change Manager",
     "count": 2,
-    "avg_days_open": 4.2
-  },
-  {
-    "city": "Deutschland",
-    "country": "Germany",
-    "role": "Change Manager",
-    "count": 14,
-    "avg_days_open": 41.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Kitzingen",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 5.2
+    "avg_days_open": 5.8
   },
   {
     "city": "Gunzenhausen",
     "country": "Germany",
     "role": "Change Manager",
     "count": 2,
-    "avg_days_open": 11.9
+    "avg_days_open": 12.6
+  },
+  {
+    "city": "Deutschland",
+    "country": "Germany",
+    "role": "Change Manager",
+    "count": 12,
+    "avg_days_open": 48.5
   },
   {
     "city": "Erlangen-Höchstadt (Kreis)",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 108.7
+    "avg_days_open": 109.3
   },
   {
     "city": "Schalke",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 3.9
+    "avg_days_open": 4.5
   },
   {
     "city": "Altstadt",
     "country": "Germany",
     "role": "Change Manager",
     "count": 3,
-    "avg_days_open": 378.5
+    "avg_days_open": 379.2
   },
   {
     "city": "Paderborn",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 19.5
+    "avg_days_open": 20.1
   },
   {
     "city": "Haren (Ems)",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 34.3
-  },
-  {
-    "city": "Hamburg-Altstadt",
-    "country": "Germany",
-    "role": "Change Manager",
-    "count": 1,
-    "avg_days_open": 0.8
+    "avg_days_open": 35.0
   },
   {
     "city": "Feilitzsch",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 537.5
+    "avg_days_open": 538.1
   },
   {
     "city": "Wedding",
     "country": "Germany",
     "role": "Change Manager",
     "count": 2,
-    "avg_days_open": 18.0
+    "avg_days_open": 18.6
   },
   {
     "city": "Bad Schussenried",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 34.7
+    "avg_days_open": 35.4
   },
   {
-    "city": "Eschborn",
+    "city": "Aachen",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 6.6
+    "avg_days_open": 11.7
   },
   {
     "city": "Mülheim an der Ruhr",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 4.0
+    "avg_days_open": 4.6
   },
   {
     "city": "Buntekuh",
     "country": "Germany",
     "role": "Change Manager",
-    "count": 2,
-    "avg_days_open": 63.2
-  },
-  {
-    "city": "Altenwerder",
-    "country": "Germany",
-    "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 46.6
+    "avg_days_open": 7.4
   },
   {
     "city": "Hörde",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 96.3
+    "avg_days_open": 96.9
   },
   {
     "city": "Lübeck",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 17.9
+    "avg_days_open": 18.5
   },
   {
     "city": "Donauwörth",
     "country": "Germany",
     "role": "Change Manager",
-    "count": 3,
-    "avg_days_open": 12.4
-  },
-  {
-    "city": "Düsseldorf",
-    "country": "Germany",
-    "role": "Change Manager",
-    "count": 1,
-    "avg_days_open": 4.9
+    "count": 4,
+    "avg_days_open": 13.0
   },
   {
     "city": "Alsterdorf",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 56.3
+    "avg_days_open": 56.9
   },
   {
     "city": "Manching",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 4.9
   },
   {
     "city": "Villingen",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 125.7
+    "avg_days_open": 126.3
   },
   {
     "city": "Jena",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 1.2
+    "avg_days_open": 1.8
   },
   {
     "city": "Brühlervorstadt",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 57.3
+    "avg_days_open": 57.9
   },
   {
     "city": "Haar",
     "country": "Germany",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 14.5
+    "avg_days_open": 15.1
   },
   {
     "city": "Kluftern",
     "country": "Germany",
     "role": "Change Manager",
+    "count": 2,
+    "avg_days_open": 4.7
+  },
+  {
+    "city": "Bult",
+    "country": "Germany",
+    "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 3.5
+    "avg_days_open": 13.9
+  },
+  {
+    "city": "Altenwerder",
+    "country": "Germany",
+    "role": "Change Manager",
+    "count": 1,
+    "avg_days_open": 7.8
+  },
+  {
+    "city": "Nürnberg",
+    "country": "Germany",
+    "role": "Change Manager",
+    "count": 1,
+    "avg_days_open": 14.9
   },
   {
     "city": "Bonn",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 2,
-    "avg_days_open": 18.4
+    "avg_days_open": 19.0
+  },
+  {
+    "city": "Köln",
+    "country": "Germany",
+    "role": "Agile Coach",
+    "count": 3,
+    "avg_days_open": 12.4
   },
   {
     "city": "Halle (Saale)",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 7.5
+    "avg_days_open": 8.1
   },
   {
-    "city": "Köln",
+    "city": "Deutschland",
     "country": "Germany",
     "role": "Agile Coach",
-    "count": 3,
-    "avg_days_open": 11.8
+    "count": 17,
+    "avg_days_open": 50.0
   },
   {
     "city": "Tiefenbronn",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 2,
-    "avg_days_open": 1.6
-  },
-  {
-    "city": "Deutschland",
-    "country": "Germany",
-    "role": "Agile Coach",
-    "count": 18,
-    "avg_days_open": 43.1
+    "avg_days_open": 29.1
   },
   {
     "city": "Altstadt-Nord",
     "country": "Germany",
     "role": "Agile Coach",
-    "count": 2,
-    "avg_days_open": 0.7
+    "count": 1,
+    "avg_days_open": 1.2
   },
   {
     "city": "Landsberg am Lech",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 3,
-    "avg_days_open": 34.7
+    "avg_days_open": 35.3
   },
   {
     "city": "Hammerbrook",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 2,
-    "avg_days_open": 344.7
+    "avg_days_open": 345.3
   },
   {
     "city": "Augsburg",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 150.4
+    "avg_days_open": 151.0
   },
   {
     "city": "Kreuzberg",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 150.1
+    "avg_days_open": 150.7
   },
   {
     "city": "Berlin",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 3,
-    "avg_days_open": 134.5
-  },
-  {
-    "city": "Hamburg",
-    "country": "Germany",
-    "role": "Agile Coach",
-    "count": 1,
-    "avg_days_open": 7.2
+    "avg_days_open": 135.1
   },
   {
     "city": "Düsseldorf",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 7.2
+    "avg_days_open": 7.8
+  },
+  {
+    "city": "Hamburg",
+    "country": "Germany",
+    "role": "Agile Coach",
+    "count": 1,
+    "avg_days_open": 7.8
   },
   {
     "city": "Moosach",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 46.4
+    "avg_days_open": 47.0
   },
   {
     "city": "Stuttgart",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 13.5
+    "avg_days_open": 14.1
   },
   {
     "city": "Süd",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 28.7
+    "avg_days_open": 29.4
   },
   {
     "city": "Hemelingen",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 2,
-    "avg_days_open": 43.9
+    "avg_days_open": 44.6
   },
   {
     "city": "Rüttenscheid",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 132.9
+    "avg_days_open": 133.5
   },
   {
     "city": "Neuostheim",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 214.1
+    "avg_days_open": 214.7
   },
   {
     "city": "Neuss",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 23.3
+    "avg_days_open": 24.0
   },
   {
     "city": "Karlsruhe (Kreis)",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 303.2
+    "avg_days_open": 303.8
   },
   {
     "city": "Eil",
     "country": "Germany",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 69.8
+    "avg_days_open": 70.4
+  },
+  {
+    "city": "Dresden",
+    "country": "Germany",
+    "role": "Agile Coach",
+    "count": 1,
+    "avg_days_open": 908.6
+  },
+  {
+    "city": "Bickendorf",
+    "country": "Germany",
+    "role": "Agile Coach",
+    "count": 1,
+    "avg_days_open": 6.4
   },
   {
     "city": "Deutschland",
     "country": "Germany",
     "role": "Scrum Master",
-    "count": 11,
-    "avg_days_open": 33.6
+    "count": 10,
+    "avg_days_open": 37.0
   },
   {
     "city": "Freiburg im Breisgau",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 44.1
+    "avg_days_open": 44.7
   },
   {
     "city": "Oranienburg",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 5.4
+    "avg_days_open": 6.1
   },
   {
     "city": "Elverdissen",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.3
   },
   {
     "city": "Barenburg",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.3
   },
   {
     "city": "Altstadt",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.3
   },
   {
     "city": "Holthausen",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.3
   },
   {
     "city": "Altstadt-Nord",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.3
   },
   {
     "city": "Ebingen",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.3
   },
   {
     "city": "Langenfeld (Rheinland)",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.3
   },
   {
     "city": "Centrum",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.3
   },
   {
     "city": "Berlin",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 111.5
+    "avg_days_open": 112.2
   },
   {
     "city": "Sindlingen",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 502.2
+    "avg_days_open": 502.8
   },
   {
     "city": "Augsburg",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 24.5
+    "avg_days_open": 25.1
   },
   {
-    "city": "München",
+    "city": "Rothenturm",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 14.3
+    "avg_days_open": 0.4
+  },
+  {
+    "city": "Tübingen",
+    "country": "Germany",
+    "role": "Scrum Master",
+    "count": 1,
+    "avg_days_open": 0.2
   },
   {
     "city": "Bremen",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 7.0
+    "avg_days_open": 7.6
   },
   {
     "city": "Herzogenrath",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 428.5
+    "avg_days_open": 429.1
   },
   {
     "city": "Au-Haidhausen",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 20.3
+    "avg_days_open": 20.9
   },
   {
     "city": "Bonn",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 7.9
+    "avg_days_open": 8.5
   },
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 12.0
+    "avg_days_open": 12.6
   },
   {
     "city": "Allach-Untermenzing",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 3,
-    "avg_days_open": 40.2
+    "avg_days_open": 40.8
   },
   {
     "city": "Hammerbrook",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 714.0
+    "avg_days_open": 714.6
   },
   {
     "city": "Hagsfeld",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 82.3
+    "avg_days_open": 82.9
   },
   {
     "city": "Aachen",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 801.4
+    "avg_days_open": 802.1
   },
   {
     "city": "Schöneberg",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 714.0
-  },
-  {
-    "city": "Altstadt-Lehel",
-    "country": "Germany",
-    "role": "Scrum Master",
-    "count": 1,
-    "avg_days_open": 5.7
+    "avg_days_open": 714.6
   },
   {
     "city": "Elberfeld",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 11.7
+    "avg_days_open": 12.4
   },
   {
     "city": "Bothfeld",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 1042.6
+    "avg_days_open": 1043.2
   },
   {
     "city": "Karlsruhe (Kreis)",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 303.2
+    "avg_days_open": 303.8
   },
   {
     "city": "Gartenstadt/Stadtweide",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 1127.6
+    "avg_days_open": 1128.3
   },
   {
     "city": "Beiertheim-Bulach",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 714.0
+    "avg_days_open": 714.6
   },
   {
     "city": "Nürnberg",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 37.3
+    "avg_days_open": 37.9
   },
   {
     "city": "Betzenhausen",
     "country": "Germany",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 1127.6
+    "avg_days_open": 1128.3
   },
   {
     "city": "Deutschland",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 8,
-    "avg_days_open": 219.7
+    "avg_days_open": 218.9
+  },
+  {
+    "city": "Wiesbaden",
+    "country": "Germany",
+    "role": "Release Train Engineer",
+    "count": 1,
+    "avg_days_open": 1.5
   },
   {
     "city": "Altona-Altstadt",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 36.5
+    "avg_days_open": 37.1
   },
   {
     "city": "Altstadt",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 96.3
+    "avg_days_open": 96.9
   },
   {
     "city": "Altstadt-Lehel",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 2,
-    "avg_days_open": 6.2
+    "avg_days_open": 6.9
   },
   {
     "city": "Bult",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 0.2
+    "avg_days_open": 0.8
   },
   {
     "city": "Westend-Süd",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 0.2
+    "avg_days_open": 0.8
   },
   {
     "city": "Mitte",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 0.2
+    "avg_days_open": 0.8
   },
   {
     "city": "Gleißbühl",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 0.2
+    "avg_days_open": 0.8
+  },
+  {
+    "city": "Hamburg-Altstadt",
+    "country": "Germany",
+    "role": "Release Train Engineer",
+    "count": 1,
+    "avg_days_open": 0.8
+  },
+  {
+    "city": "Friedrichstadt",
+    "country": "Germany",
+    "role": "Release Train Engineer",
+    "count": 1,
+    "avg_days_open": 0.8
+  },
+  {
+    "city": "Altstadt-Nord",
+    "country": "Germany",
+    "role": "Release Train Engineer",
+    "count": 1,
+    "avg_days_open": 0.8
+  },
+  {
+    "city": "Wedding",
+    "country": "Germany",
+    "role": "Release Train Engineer",
+    "count": 1,
+    "avg_days_open": 0.8
   },
   {
     "city": "Ehmen",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 28.5
+    "avg_days_open": 29.1
   },
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 2,
-    "avg_days_open": 18.4
-  },
-  {
-    "city": "Wiesbaden",
-    "country": "Germany",
-    "role": "Release Train Engineer",
-    "count": 1,
-    "avg_days_open": 0.9
+    "avg_days_open": 19.0
   },
   {
     "city": "Allach-Untermenzing",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 46.1
+    "avg_days_open": 46.7
   },
   {
     "city": "Gallus",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 4.5
+    "avg_days_open": 5.1
   },
   {
     "city": "Monheim am Rhein",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 37.3
+    "avg_days_open": 37.9
   },
   {
     "city": "Kreuzberg",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 2,
-    "avg_days_open": 4.8
+    "avg_days_open": 5.5
   },
   {
     "city": "Sonnenberg",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 5.7
+    "avg_days_open": 6.4
   },
   {
     "city": "Ermingen",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 55.5
+    "avg_days_open": 56.1
   },
   {
     "city": "Köln",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 66.3
+    "avg_days_open": 66.9
   },
   {
     "city": "Stuttgart",
     "country": "Germany",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 33.3
+    "avg_days_open": 34.0
+  },
+  {
+    "city": "Neckarsulm",
+    "country": "Germany",
+    "role": "Portfolio Manager",
+    "count": 1,
+    "avg_days_open": 0.1
   },
   {
     "city": "Hannover",
     "country": "Germany",
     "role": "Portfolio Manager",
     "count": 4,
-    "avg_days_open": 3.8
+    "avg_days_open": 4.0
+  },
+  {
+    "city": "Hamburg",
+    "country": "Germany",
+    "role": "Portfolio Manager",
+    "count": 12,
+    "avg_days_open": 20.9
+  },
+  {
+    "city": "Bocholt",
+    "country": "Germany",
+    "role": "Portfolio Manager",
+    "count": 1,
+    "avg_days_open": 11.2
   },
   {
     "city": "Mühldorf am Inn",
     "country": "Germany",
     "role": "Portfolio Manager",
     "count": 2,
-    "avg_days_open": 21.2
-  },
-  {
-    "city": "Hamburg",
-    "country": "Germany",
-    "role": "Portfolio Manager",
-    "count": 12,
-    "avg_days_open": 20.3
+    "avg_days_open": 21.9
   },
   {
     "city": "Winterbach",
     "country": "Germany",
     "role": "Portfolio Manager",
     "count": 2,
-    "avg_days_open": 13.9
+    "avg_days_open": 14.6
   },
   {
     "city": "Remscheid",
     "country": "Germany",
     "role": "Portfolio Manager",
     "count": 2,
-    "avg_days_open": 15.8
+    "avg_days_open": 16.4
   },
   {
     "city": "Buchen",
     "country": "Germany",
     "role": "Portfolio Manager",
     "count": 2,
-    "avg_days_open": 15.4
+    "avg_days_open": 16.0
   },
   {
     "city": "München",
     "country": "Germany",
     "role": "Portfolio Manager",
-    "count": 1,
-    "avg_days_open": 11.1
+    "count": 2,
+    "avg_days_open": 11.7
   },
   {
     "city": "Deutschland",
     "country": "Germany",
     "role": "Portfolio Manager",
-    "count": 22,
-    "avg_days_open": 12.1
-  },
-  {
-    "city": "Bonn",
-    "country": "Germany",
-    "role": "Portfolio Manager",
-    "count": 2,
-    "avg_days_open": 4.0
+    "count": 21,
+    "avg_days_open": 12.7
   },
   {
     "city": "Wedding",
     "country": "Germany",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 4.9
   },
   {
     "city": "Bonn",
     "country": "Germany",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 11.2
+    "avg_days_open": 11.8
   },
   {
     "city": "Hannover",
     "country": "Germany",
     "role": "Transformation Manager",
     "count": 2,
-    "avg_days_open": 1.2
-  },
-  {
-    "city": "Ludwigsburg",
-    "country": "Germany",
-    "role": "Transformation Manager",
-    "count": 1,
-    "avg_days_open": 11.2
+    "avg_days_open": 1.9
   },
   {
     "city": "Schwäbisch Gmünd",
     "country": "Germany",
     "role": "Transformation Manager",
     "count": 2,
-    "avg_days_open": 3.0
+    "avg_days_open": 3.6
   },
   {
     "city": "Berlin",
     "country": "Germany",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 2.6
+    "avg_days_open": 3.2
   },
   {
     "city": "Hamburg",
     "country": "Germany",
     "role": "Transformation Manager",
-    "count": 2,
-    "avg_days_open": 21.0
-  },
-  {
-    "city": "Deutschland",
-    "country": "Germany",
-    "role": "Transformation Manager",
-    "count": 28,
-    "avg_days_open": 15.3
-  },
-  {
-    "city": "Dreieich",
-    "country": "Germany",
-    "role": "Transformation Manager",
-    "count": 2,
-    "avg_days_open": 22.1
-  },
-  {
-    "city": "Riederich",
-    "country": "Germany",
-    "role": "Transformation Manager",
-    "count": 2,
-    "avg_days_open": 25.3
-  },
-  {
-    "city": "Marktoberdorf",
-    "country": "Germany",
-    "role": "Transformation Manager",
     "count": 4,
-    "avg_days_open": 27.6
+    "avg_days_open": 16.6
   },
   {
-    "city": "Herzogenrath",
+    "city": "Ludwigsburg",
     "country": "Germany",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 6.3
+    "avg_days_open": 11.8
   },
   {
     "city": "Wiesbaden",
     "country": "Germany",
     "role": "Transformation Manager",
-    "count": 2,
-    "avg_days_open": 11.0
+    "count": 1,
+    "avg_days_open": 18.7
   },
   {
     "city": "Herford",
     "country": "Germany",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 7.1
+    "avg_days_open": 7.7
   },
   {
-    "city": "Elverdissen",
+    "city": "Deutschland",
+    "country": "Germany",
+    "role": "Transformation Manager",
+    "count": 24,
+    "avg_days_open": 15.0
+  },
+  {
+    "city": "Dreieich",
     "country": "Germany",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 0.6
+  },
+  {
+    "city": "München",
+    "country": "Germany",
+    "role": "Transformation Manager",
+    "count": 1,
+    "avg_days_open": 11.7
+  },
+  {
+    "city": "Riederich",
+    "country": "Germany",
+    "role": "Transformation Manager",
+    "count": 2,
+    "avg_days_open": 25.9
+  },
+  {
+    "city": "Marktoberdorf",
+    "country": "Germany",
+    "role": "Transformation Manager",
+    "count": 4,
+    "avg_days_open": 28.4
+  },
+  {
+    "city": "Winterbach",
+    "country": "Germany",
+    "role": "Transformation Manager",
+    "count": 1,
+    "avg_days_open": 23.2
   },
   {
     "city": "Deutschland",
     "country": "Germany",
     "role": "Product Owner",
-    "count": 6,
-    "avg_days_open": 12.7
+    "count": 5,
+    "avg_days_open": 10.0
   },
   {
     "city": "Oldenburg",
     "country": "Germany",
     "role": "Product Owner",
-    "count": 2,
-    "avg_days_open": 17.0
-  },
-  {
-    "city": "Künzelsau",
-    "country": "Germany",
-    "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 2.4
-  },
-  {
-    "city": "St. Georgen im Schwarzwald",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 3.6
+    "avg_days_open": 9.3
   },
   {
     "city": "Espelkamp",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 8.6
-  },
-  {
-    "city": "Berlin",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 3,
-    "avg_days_open": 15.5
-  },
-  {
-    "city": "Straubing",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 11.1
-  },
-  {
-    "city": "Weinheim",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 11.1
-  },
-  {
-    "city": "Rottendorf",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 24.7
+    "avg_days_open": 9.2
   },
   {
     "city": "Hattersheim am Main",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 15.9
+    "avg_days_open": 16.5
   },
   {
-    "city": "Dortmund",
+    "city": "München",
     "country": "Germany",
     "role": "Product Owner",
-    "count": 2,
-    "avg_days_open": 11.2
+    "count": 3,
+    "avg_days_open": 7.9
+  },
+  {
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "Product Owner",
+    "count": 5,
+    "avg_days_open": 10.9
+  },
+  {
+    "city": "Straubing",
+    "country": "Germany",
+    "role": "Product Owner",
+    "count": 1,
+    "avg_days_open": 11.7
+  },
+  {
+    "city": "Weinheim",
+    "country": "Germany",
+    "role": "Product Owner",
+    "count": 1,
+    "avg_days_open": 11.7
   },
   {
     "city": "Hamburg",
     "country": "Germany",
     "role": "Product Owner",
-    "count": 4,
-    "avg_days_open": 18.1
-  },
-  {
-    "city": "Minden",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 12.7
-  },
-  {
-    "city": "Köln",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 3,
-    "avg_days_open": 9.6
-  },
-  {
-    "city": "Reutlingen",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 10.1
-  },
-  {
-    "city": "Oberkochen",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 19.6
-  },
-  {
-    "city": "Hannover",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 4,
-    "avg_days_open": 11.4
+    "count": 5,
+    "avg_days_open": 16.1
   },
   {
     "city": "Bad Kreuznach",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 1.2
+    "avg_days_open": 1.8
   },
   {
-    "city": "Mannheim",
+    "city": "Hannover",
+    "country": "Germany",
+    "role": "Product Owner",
+    "count": 4,
+    "avg_days_open": 12.0
+  },
+  {
+    "city": "Reutlingen",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 5.2
+    "avg_days_open": 10.7
   },
   {
-    "city": "Kiel",
+    "city": "Celle",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 5.2
+    "avg_days_open": 3.2
   },
   {
-    "city": "Damme",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 2.9
-  },
-  {
-    "city": "Eckernförde",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 7.2
-  },
-  {
-    "city": "Betzenhausen",
+    "city": "Dortmund",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
     "avg_days_open": 11.8
   },
   {
-    "city": "Kempten (Allgäu)",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 12.7
-  },
-  {
-    "city": "Böblingen",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 0.2
-  },
-  {
-    "city": "Kelsterbach",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 6.5
-  },
-  {
     "city": "Essen",
     "country": "Germany",
     "role": "Product Owner",
-    "count": 2,
-    "avg_days_open": 11.2
-  },
-  {
-    "city": "Koblenz",
-    "country": "Germany",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 4.9
+    "count": 3,
+    "avg_days_open": 17.7
   },
   {
     "city": "Unterschleißheim",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 8.2
+    "avg_days_open": 8.8
   },
   {
     "city": "Karlsruhe",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 11.2
+    "avg_days_open": 11.8
+  },
+  {
+    "city": "Köln",
+    "country": "Germany",
+    "role": "Product Owner",
+    "count": 1,
+    "avg_days_open": 7.2
+  },
+  {
+    "city": "Stuttgart",
+    "country": "Germany",
+    "role": "Product Owner",
+    "count": 2,
+    "avg_days_open": 5.7
+  },
+  {
+    "city": "Renningen",
+    "country": "Germany",
+    "role": "Product Owner",
+    "count": 3,
+    "avg_days_open": 29.7
   },
   {
     "city": "Bremen",
     "country": "Germany",
     "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 4.6
+    "count": 2,
+    "avg_days_open": 8.4
   },
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 3.6
+    "avg_days_open": 4.2
   },
   {
-    "city": "Köln",
+    "city": "Bad Friedrichshall",
     "country": "Germany",
-    "role": "Product Manager",
-    "count": 2,
-    "avg_days_open": 10.6
-  },
-  {
-    "city": "Berlin",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 4,
-    "avg_days_open": 36.5
-  },
-  {
-    "city": "Dortmund",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 2,
-    "avg_days_open": 8.4
-  },
-  {
-    "city": "Höxter",
-    "country": "Germany",
-    "role": "Product Manager",
+    "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 4.4
+    "avg_days_open": 19.2
   },
   {
-    "city": "Hamburg",
+    "city": "Oberkochen",
     "country": "Germany",
-    "role": "Product Manager",
-    "count": 4,
-    "avg_days_open": 13.2
-  },
-  {
-    "city": "Sulingen",
-    "country": "Germany",
-    "role": "Product Manager",
+    "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 24.7
+    "avg_days_open": 20.7
   },
   {
-    "city": "Deutschland",
+    "city": "Eschborn",
     "country": "Germany",
-    "role": "Product Manager",
-    "count": 4,
-    "avg_days_open": 10.8
-  },
-  {
-    "city": "Veitshöchheim",
-    "country": "Germany",
-    "role": "Product Manager",
+    "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 7.9
+    "avg_days_open": 11.2
   },
   {
-    "city": "Nordrhein-Westfalen",
+    "city": "Wetzlar",
     "country": "Germany",
-    "role": "Product Manager",
+    "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 19.6
+    "avg_days_open": 19.7
   },
   {
-    "city": "Stuttgart",
+    "city": "Passau",
     "country": "Germany",
-    "role": "Product Manager",
+    "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 15.0
-  },
-  {
-    "city": "Karlsruhe",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 2,
-    "avg_days_open": 12.4
+    "avg_days_open": 16.6
   },
   {
     "city": "Kurtscheid",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 33.8
+    "avg_days_open": 11.8
   },
   {
-    "city": "Rheinbach",
+    "city": "Köln",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 3,
+    "avg_days_open": 10.0
+  },
+  {
+    "city": "Karlsruhe",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 2,
+    "avg_days_open": 8.7
+  },
+  {
+    "city": "Deutschland",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 4,
+    "avg_days_open": 19.7
+  },
+  {
+    "city": "Veitshöchheim",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 2.6
+    "avg_days_open": 8.5
   },
   {
     "city": "Senden",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 5.2
+    "avg_days_open": 5.8
+  },
+  {
+    "city": "Rheinbach",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 3.2
+  },
+  {
+    "city": "Freiburg im Breisgau",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 22.2
   },
   {
     "city": "Reutlingen",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 18.2
-  },
-  {
-    "city": "Freiburg im Breisgau",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 21.6
+    "avg_days_open": 18.8
   },
   {
     "city": "Ennepetal",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 23.2
+    "avg_days_open": 23.8
   },
   {
     "city": "Trier",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 15.6
+    "avg_days_open": 16.2
+  },
+  {
+    "city": "Hannover",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 7.8
+  },
+  {
+    "city": "Stuttgart",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 2,
+    "avg_days_open": 17.2
+  },
+  {
+    "city": "München",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 3,
+    "avg_days_open": 15.1
+  },
+  {
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 6,
+    "avg_days_open": 27.2
   },
   {
     "city": "Flensburg",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 11.1
+    "avg_days_open": 11.7
   },
   {
     "city": "Düsseldorf",
     "country": "Germany",
     "role": "Product Manager",
-    "count": 2,
-    "avg_days_open": 5.3
+    "count": 3,
+    "avg_days_open": 14.9
   },
   {
     "city": "Mannheim",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 11.1
-  },
-  {
-    "city": "Hannover",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 7.2
-  },
-  {
-    "city": "München",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 2,
-    "avg_days_open": 12.8
-  },
-  {
-    "city": "Stephanskirchen",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 95.0
-  },
-  {
-    "city": "Espelkamp",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 17.7
+    "avg_days_open": 11.7
   },
   {
     "city": "Ratingen",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 1.2
-  },
-  {
-    "city": "Bonn",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 13.9
-  },
-  {
-    "city": "Bremen",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 10.9
-  },
-  {
-    "city": "Gilching",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 0.2
-  },
-  {
-    "city": "Idar-Oberstein",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 7.9
-  },
-  {
-    "city": "Westhausen",
-    "country": "Germany",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 15.6
+    "avg_days_open": 1.8
   },
   {
     "city": "Essen",
     "country": "Germany",
     "role": "Product Manager",
     "count": 2,
-    "avg_days_open": 2.6
+    "avg_days_open": 3.0
+  },
+  {
+    "city": "Bonn",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 14.5
+  },
+  {
+    "city": "Bremen",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 11.5
+  },
+  {
+    "city": "Hamburg",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 2,
+    "avg_days_open": 11.8
+  },
+  {
+    "city": "Dortmund",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 8.2
+  },
+  {
+    "city": "Leipzig",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 42.9
+  },
+  {
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 2,
+    "avg_days_open": 20.6
   },
   {
     "city": "Planegg",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 11.1
+    "avg_days_open": 11.7
   },
   {
-    "city": "Biberach",
+    "city": "Roth",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 2.9
+    "avg_days_open": 11.8
   },
   {
-    "city": "Weßling",
+    "city": "Neuwied",
     "country": "Germany",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 25.6
+    "avg_days_open": 1.2
   },
   {
-    "city": "Berlin",
+    "city": "Künzelsau",
     "country": "Germany",
-    "role": "Quality Manager",
-    "count": 3,
-    "avg_days_open": 3.3
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 11.7
+  },
+  {
+    "city": "Duisburg",
+    "country": "Germany",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 1.7
   },
   {
     "city": "Deutschland",
     "country": "Germany",
     "role": "Quality Manager",
-    "count": 16,
-    "avg_days_open": 22.5
+    "count": 20,
+    "avg_days_open": 21.1
   },
   {
     "city": "Köln",
     "country": "Germany",
     "role": "Quality Manager",
-    "count": 5,
-    "avg_days_open": 29.8
-  },
-  {
-    "city": "Hoya",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 2,
-    "avg_days_open": 0.4
+    "count": 3,
+    "avg_days_open": 48.7
   },
   {
     "city": "Kiel",
     "country": "Germany",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 5.2
-  },
-  {
-    "city": "Freiburg im Breisgau",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 15.6
-  },
-  {
-    "city": "Griesheim",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 11.1
-  },
-  {
-    "city": "Lenzen (Elbe)",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 11.1
-  },
-  {
-    "city": "Stuttgart",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 0.1
-  },
-  {
-    "city": "Gescher",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 2,
-    "avg_days_open": 10.9
-  },
-  {
-    "city": "Kassel",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 2.6
-  },
-  {
-    "city": "Bremen",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 2,
-    "avg_days_open": 24.1
-  },
-  {
-    "city": "Bietigheim-Bissingen",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 2,
-    "avg_days_open": 1.2
+    "avg_days_open": 5.8
   },
   {
     "city": "Einbeck",
     "country": "Germany",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 7.2
+    "avg_days_open": 7.8
+  },
+  {
+    "city": "Griesheim",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 11.7
+  },
+  {
+    "city": "Lenzen (Elbe)",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 11.7
+  },
+  {
+    "city": "Stuttgart",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 0.7
+  },
+  {
+    "city": "Gescher",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 2,
+    "avg_days_open": 11.6
+  },
+  {
+    "city": "Kassel",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 3.2
   },
   {
     "city": "Homburg",
     "country": "Germany",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 6.6
+    "avg_days_open": 7.2
   },
   {
     "city": "Hamburg",
     "country": "Germany",
     "role": "Quality Manager",
     "count": 3,
-    "avg_days_open": 17.9
-  },
-  {
-    "city": "Memmingen",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 0.7
-  },
-  {
-    "city": "Zell am Main",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 14.7
+    "avg_days_open": 18.5
   },
   {
     "city": "Pforzheim",
     "country": "Germany",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 6.1
+    "avg_days_open": 6.7
   },
   {
-    "city": "Wiesloch",
+    "city": "Hoya",
     "country": "Germany",
     "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 3.7
-  },
-  {
-    "city": "Wetzlar",
-    "country": "Germany",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 9.6
+    "count": 2,
+    "avg_days_open": 1.1
   },
   {
     "city": "Kehl",
     "country": "Germany",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 38.1
+    "avg_days_open": 38.7
+  },
+  {
+    "city": "Freiburg im Breisgau",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 16.2
+  },
+  {
+    "city": "Bremen",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 2,
+    "avg_days_open": 24.7
+  },
+  {
+    "city": "Memmingen",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 1.4
+  },
+  {
+    "city": "Holzwickede",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 24.2
+  },
+  {
+    "city": "Ingelheim am Rhein",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 40.9
+  },
+  {
+    "city": "Wiesloch",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 4.4
+  },
+  {
+    "city": "Neuss",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 0.7
+  },
+  {
+    "city": "Wetzlar",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 10.2
+  },
+  {
+    "city": "Neuenburg am Rhein",
+    "country": "Germany",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 11.7
   },
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 3.0
-  },
-  {
-    "city": "Altstadt",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 23.5
-  },
-  {
-    "city": "Berlin",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 2,
-    "avg_days_open": 0.3
-  },
-  {
-    "city": "Schwerin",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 3,
-    "avg_days_open": 27.2
-  },
-  {
-    "city": "Bad Godesberg",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 2,
-    "avg_days_open": 18.1
-  },
-  {
-    "city": "Calbe (Saale)",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 2,
-    "avg_days_open": 4.6
+    "avg_days_open": 3.6
   },
   {
     "city": "Paderborn",
     "country": "Germany",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 16.8
+    "avg_days_open": 17.4
   },
   {
-    "city": "Jena",
+    "city": "Schwerin",
     "country": "Germany",
     "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 11.2
-  },
-  {
-    "city": "Leverkusen",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 11.1
-  },
-  {
-    "city": "Deutschland",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 8,
-    "avg_days_open": 5.4
+    "count": 3,
+    "avg_days_open": 27.8
   },
   {
     "city": "Waiblingen",
     "country": "Germany",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 1.2
+    "avg_days_open": 1.9
   },
   {
-    "city": "München",
+    "city": "Dietzenbach",
     "country": "Germany",
     "role": "Quality Engineer",
-    "count": 2,
-    "avg_days_open": 18.7
+    "count": 1,
+    "avg_days_open": 11.7
   },
   {
-    "city": "Wermelskirchen",
+    "city": "Leverkusen",
     "country": "Germany",
     "role": "Quality Engineer",
-    "count": 2,
-    "avg_days_open": 6.7
+    "count": 1,
+    "avg_days_open": 11.7
   },
   {
     "city": "Bonn",
     "country": "Germany",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 0.2
-  },
-  {
-    "city": "Bielefeld",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 3,
-    "avg_days_open": 6.3
-  },
-  {
-    "city": "Leipzig",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 2,
-    "avg_days_open": 15.2
-  },
-  {
-    "city": "Jülich",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 3,
-    "avg_days_open": 27.5
-  },
-  {
-    "city": "Garching bei München",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 0.7
-  },
-  {
-    "city": "Taufkirchen",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 0.7
-  },
-  {
-    "city": "Hannover",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 26.6
-  },
-  {
-    "city": "Erkelenz",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 2.6
-  },
-  {
-    "city": "Gartenstadt",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 1.7
-  },
-  {
-    "city": "Denzlingen",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 37.6
-  },
-  {
-    "city": "Freiburg im Breisgau",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 2,
-    "avg_days_open": 13.2
-  },
-  {
-    "city": "Kiel",
-    "country": "Germany",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 2.6
+    "avg_days_open": 0.8
   },
   {
     "city": "Monheim",
     "country": "Germany",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 19.3
+    "avg_days_open": 18.2
   },
   {
-    "city": "Leoben",
-    "country": "Austria",
-    "role": "Program Manager",
+    "city": "Wermelskirchen",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 2,
+    "avg_days_open": 7.3
+  },
+  {
+    "city": "Bielefeld",
+    "country": "Germany",
+    "role": "Quality Engineer",
     "count": 3,
-    "avg_days_open": 12.3
+    "avg_days_open": 6.9
+  },
+  {
+    "city": "Leipzig",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 2,
+    "avg_days_open": 15.8
+  },
+  {
+    "city": "Jülich",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 3,
+    "avg_days_open": 28.1
+  },
+  {
+    "city": "Deutschland",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 7,
+    "avg_days_open": 5.8
+  },
+  {
+    "city": "München",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 26.7
+  },
+  {
+    "city": "Freiburg im Breisgau",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 2,
+    "avg_days_open": 13.9
+  },
+  {
+    "city": "Erkelenz",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 3.2
+  },
+  {
+    "city": "Altstadt",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 24.1
+  },
+  {
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 2,
+    "avg_days_open": 1.0
+  },
+  {
+    "city": "Bad Godesberg",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 2,
+    "avg_days_open": 18.6
+  },
+  {
+    "city": "Calbe (Saale)",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 2,
+    "avg_days_open": 5.2
+  },
+  {
+    "city": "Jena",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 11.8
+  },
+  {
+    "city": "Kiel",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 3.2
+  },
+  {
+    "city": "Garching bei München",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 1.4
+  },
+  {
+    "city": "Taufkirchen",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 1.4
+  },
+  {
+    "city": "Hannover",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 27.2
+  },
+  {
+    "city": "Gartenstadt",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 2.4
+  },
+  {
+    "city": "Denzlingen",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 38.2
+  },
+  {
+    "city": "Lindau (Bodensee)",
+    "country": "Germany",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 11.7
   },
   {
     "city": "Villach",
     "country": "Austria",
     "role": "Program Manager",
     "count": 3,
-    "avg_days_open": 30.7
+    "avg_days_open": 31.3
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Program Manager",
-    "count": 9,
-    "avg_days_open": 32.4
+    "count": 8,
+    "avg_days_open": 27.0
   },
   {
     "city": "Österreich",
     "country": "Austria",
     "role": "Program Manager",
     "count": 10,
-    "avg_days_open": 25.4
+    "avg_days_open": 25.9
   },
   {
     "city": "Schrems",
     "country": "Austria",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 22.5
+    "avg_days_open": 23.1
   },
   {
     "city": "Graz",
     "country": "Austria",
     "role": "Program Manager",
-    "count": 1,
-    "avg_days_open": 0.5
+    "count": 2,
+    "avg_days_open": 0.6
+  },
+  {
+    "city": "Leoben",
+    "country": "Austria",
+    "role": "Program Manager",
+    "count": 3,
+    "avg_days_open": 12.9
   },
   {
     "city": "Österreich",
     "country": "Austria",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 180.1
+    "avg_days_open": 180.7
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Release Manager",
     "count": 2,
-    "avg_days_open": 35.9
+    "avg_days_open": 36.5
   },
   {
     "city": "Villach",
     "country": "Austria",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 2.1
-  },
-  {
-    "city": "Salzburg",
-    "country": "Austria",
-    "role": "PMO",
-    "count": 1,
-    "avg_days_open": 9.2
+    "avg_days_open": 2.8
   },
   {
     "city": "Österreich",
     "country": "Austria",
     "role": "PMO",
     "count": 10,
-    "avg_days_open": 23.1
+    "avg_days_open": 23.7
+  },
+  {
+    "city": "Salzburg",
+    "country": "Austria",
+    "role": "PMO",
+    "count": 1,
+    "avg_days_open": 9.9
   },
   {
     "city": "Wieden",
     "country": "Austria",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 12.2
+    "avg_days_open": 12.8
   },
   {
     "city": "Amstetten",
     "country": "Austria",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 11.9
+    "avg_days_open": 12.6
   },
   {
     "city": "Leoben",
     "country": "Austria",
     "role": "PMO",
     "count": 4,
-    "avg_days_open": 9.7
-  },
-  {
-    "city": "Graz",
-    "country": "Austria",
-    "role": "PMO",
-    "count": 2,
-    "avg_days_open": 8.9
+    "avg_days_open": 10.3
   },
   {
     "city": "Niederndorf",
     "country": "Austria",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 34.7
+    "avg_days_open": 35.4
   },
   {
-    "city": "Kufstein",
+    "city": "Graz",
     "country": "Austria",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 11.5
-  },
-  {
-    "city": "Schwoich",
-    "country": "Austria",
-    "role": "PMO",
-    "count": 1,
-    "avg_days_open": 1.7
+    "avg_days_open": 9.6
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "PMO",
     "count": 3,
-    "avg_days_open": 27.9
+    "avg_days_open": 28.6
   },
   {
     "city": "Traun",
     "country": "Austria",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 34.3
+    "avg_days_open": 35.0
+  },
+  {
+    "city": "Kufstein",
+    "country": "Austria",
+    "role": "PMO",
+    "count": 2,
+    "avg_days_open": 12.2
+  },
+  {
+    "city": "Schwoich",
+    "country": "Austria",
+    "role": "PMO",
+    "count": 1,
+    "avg_days_open": 2.4
   },
   {
     "city": "Weiz",
     "country": "Austria",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 12.5
+    "avg_days_open": 13.1
   },
   {
     "city": "Simmering",
     "country": "Austria",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 2.8
+    "avg_days_open": 3.5
   },
   {
     "city": "Jenbach",
     "country": "Austria",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 27.0
+    "avg_days_open": 27.7
   },
   {
     "city": "Döbling",
     "country": "Austria",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 14.0
   },
   {
     "city": "Leoben",
     "country": "Austria",
     "role": "Project Manager",
     "count": 6,
-    "avg_days_open": 24.5
-  },
-  {
-    "city": "Wien",
-    "country": "Austria",
-    "role": "Project Manager",
-    "count": 14,
-    "avg_days_open": 31.3
-  },
-  {
-    "city": "Enns",
-    "country": "Austria",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 3.2
+    "avg_days_open": 25.1
   },
   {
     "city": "Graz",
     "country": "Austria",
     "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 8.4
+    "count": 3,
+    "avg_days_open": 78.6
   },
   {
-    "city": "Österreich",
+    "city": "Wien",
     "country": "Austria",
     "role": "Project Manager",
     "count": 10,
-    "avg_days_open": 154.7
-  },
-  {
-    "city": "Linz",
-    "country": "Austria",
-    "role": "Project Manager",
-    "count": 3,
-    "avg_days_open": 25.1
-  },
-  {
-    "city": "Weiz",
-    "country": "Austria",
-    "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 4.3
-  },
-  {
-    "city": "Raaba-Grambach",
-    "country": "Austria",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 4.7
+    "avg_days_open": 57.6
   },
   {
     "city": "Leonding",
     "country": "Austria",
     "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 241.7
+    "count": 2,
+    "avg_days_open": 241.6
   },
   {
     "city": "Liesing",
     "country": "Austria",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 38.3
+    "avg_days_open": 38.9
   },
   {
     "city": "Innere Stadt",
     "country": "Austria",
     "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 13.3
+    "count": 2,
+    "avg_days_open": 9.9
   },
   {
     "city": "St. Marienkirchen am Hausruck",
     "country": "Austria",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 32.5
+    "avg_days_open": 33.1
+  },
+  {
+    "city": "Linz",
+    "country": "Austria",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 67.3
   },
   {
     "city": "Salzburg",
     "country": "Austria",
     "role": "Project Manager",
     "count": 3,
-    "avg_days_open": 40.6
+    "avg_days_open": 41.2
+  },
+  {
+    "city": "Österreich",
+    "country": "Austria",
+    "role": "Project Manager",
+    "count": 13,
+    "avg_days_open": 133.6
   },
   {
     "city": "Schrems",
     "country": "Austria",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 164.6
+    "avg_days_open": 165.2
+  },
+  {
+    "city": "Donaustadt",
+    "country": "Austria",
+    "role": "Project Manager",
+    "count": 2,
+    "avg_days_open": 36.2
+  },
+  {
+    "city": "Wieden",
+    "country": "Austria",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 25.1
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Delivery Manager",
-    "count": 16,
-    "avg_days_open": 111.4
+    "count": 17,
+    "avg_days_open": 105.5
+  },
+  {
+    "city": "Österreich",
+    "country": "Austria",
+    "role": "Delivery Manager",
+    "count": 14,
+    "avg_days_open": 45.4
+  },
+  {
+    "city": "Linz",
+    "country": "Austria",
+    "role": "Delivery Manager",
+    "count": 1,
+    "avg_days_open": 19.9
+  },
+  {
+    "city": "Leopoldstadt",
+    "country": "Austria",
+    "role": "Delivery Manager",
+    "count": 1,
+    "avg_days_open": 1.9
+  },
+  {
+    "city": "Innere Stadt",
+    "country": "Austria",
+    "role": "Delivery Manager",
+    "count": 1,
+    "avg_days_open": 7.9
   },
   {
     "city": "Graz",
     "country": "Austria",
     "role": "Delivery Manager",
     "count": 2,
-    "avg_days_open": 35.5
-  },
-  {
-    "city": "Österreich",
-    "country": "Austria",
-    "role": "Delivery Manager",
-    "count": 13,
-    "avg_days_open": 48.2
+    "avg_days_open": 36.1
   },
   {
     "city": "Pörtschach am Wörther See",
     "country": "Austria",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 10.3
-  },
-  {
-    "city": "Linz",
-    "country": "Austria",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 19.3
-  },
-  {
-    "city": "Leopoldstadt",
-    "country": "Austria",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 1.3
-  },
-  {
-    "city": "Innere Stadt",
-    "country": "Austria",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 7.3
+    "avg_days_open": 10.9
   },
   {
     "city": "Enns",
     "country": "Austria",
     "role": "Delivery Manager",
     "count": 2,
-    "avg_days_open": 171.6
+    "avg_days_open": 172.2
   },
   {
     "city": "Wels",
     "country": "Austria",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 65.4
+    "avg_days_open": 66.0
   },
   {
     "city": "Alsergrund",
     "country": "Austria",
     "role": "Delivery Manager",
     "count": 2,
-    "avg_days_open": 118.8
+    "avg_days_open": 119.4
   },
   {
     "city": "Vorarlberg",
     "country": "Austria",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 5.0
+    "avg_days_open": 5.6
   },
   {
     "city": "Innsbruck",
     "country": "Austria",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 11.3
+    "avg_days_open": 12.0
   },
   {
     "city": "Salzburg",
     "country": "Austria",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 63.6
+    "avg_days_open": 64.2
   },
   {
     "city": "Österreich",
     "country": "Austria",
     "role": "Change Manager",
     "count": 4,
-    "avg_days_open": 39.5
-  },
-  {
-    "city": "Wien",
-    "country": "Austria",
-    "role": "Change Manager",
-    "count": 5,
-    "avg_days_open": 41.5
+    "avg_days_open": 40.1
   },
   {
     "city": "Graz",
     "country": "Austria",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 95.8
+    "avg_days_open": 96.4
+  },
+  {
+    "city": "Wien",
+    "country": "Austria",
+    "role": "Change Manager",
+    "count": 6,
+    "avg_days_open": 35.1
   },
   {
     "city": "Linz",
     "country": "Austria",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 14.0
+    "avg_days_open": 14.6
   },
   {
     "city": "Nenzing",
     "country": "Austria",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 91.8
+    "avg_days_open": 92.4
   },
   {
     "city": "Vorarlberg",
     "country": "Austria",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 5.0
+    "avg_days_open": 5.6
   },
   {
     "city": "Innere Stadt",
     "country": "Austria",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 48.6
+    "avg_days_open": 49.2
   },
   {
     "city": "Thalheim bei Wels",
     "country": "Austria",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 41.4
+    "avg_days_open": 42.0
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Agile Coach",
-    "count": 3,
-    "avg_days_open": 173.1
+    "count": 2,
+    "avg_days_open": 256.5
   },
   {
     "city": "Innere Stadt",
     "country": "Austria",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 97.5
+    "avg_days_open": 98.1
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Scrum Master",
     "count": 3,
-    "avg_days_open": 54.7
+    "avg_days_open": 55.4
   },
   {
     "city": "Österreich",
     "country": "Austria",
     "role": "Scrum Master",
     "count": 5,
-    "avg_days_open": 94.7
+    "avg_days_open": 95.3
   },
   {
     "city": "Donaustadt",
     "country": "Austria",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 13.0
   },
   {
     "city": "Leopoldstadt",
     "country": "Austria",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 34.8
+    "avg_days_open": 35.5
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Portfolio Manager",
-    "count": 13,
-    "avg_days_open": 72.8
+    "count": 14,
+    "avg_days_open": 68.3
+  },
+  {
+    "city": "Graz",
+    "country": "Austria",
+    "role": "Portfolio Manager",
+    "count": 1,
+    "avg_days_open": 46.3
   },
   {
     "city": "Österreich",
     "country": "Austria",
     "role": "Portfolio Manager",
     "count": 13,
-    "avg_days_open": 78.7
+    "avg_days_open": 79.3
   },
   {
     "city": "Innsbruck",
     "country": "Austria",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 311.8
+    "avg_days_open": 312.4
   },
   {
     "city": "Salzburg",
     "country": "Austria",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 311.8
+    "avg_days_open": 312.4
   },
   {
     "city": "Amstetten",
     "country": "Austria",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 5.9
+    "avg_days_open": 6.6
   },
   {
     "city": "Jenbach",
     "country": "Austria",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 48.4
+    "avg_days_open": 49.0
   },
   {
     "city": "Wieden",
     "country": "Austria",
     "role": "Portfolio Manager",
-    "count": 1,
-    "avg_days_open": 160.2
+    "count": 2,
+    "avg_days_open": 80.7
   },
   {
     "city": "Wels",
     "country": "Austria",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 34.3
+    "avg_days_open": 35.0
   },
   {
     "city": "Alsergrund",
     "country": "Austria",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 180.2
+    "avg_days_open": 180.8
   },
   {
     "city": "Salzburg",
     "country": "Austria",
     "role": "Transformation Manager",
     "count": 3,
-    "avg_days_open": 16.6
+    "avg_days_open": 17.2
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Transformation Manager",
     "count": 5,
-    "avg_days_open": 17.5
+    "avg_days_open": 18.2
   },
   {
     "city": "Österreich",
     "country": "Austria",
     "role": "Transformation Manager",
     "count": 3,
-    "avg_days_open": 136.1
+    "avg_days_open": 136.7
   },
   {
     "city": "Salzburg",
     "country": "Austria",
     "role": "Product Owner",
     "count": 2,
-    "avg_days_open": 13.4
-  },
-  {
-    "city": "Österreich",
-    "country": "Austria",
-    "role": "Product Owner",
-    "count": 12,
-    "avg_days_open": 43.4
-  },
-  {
-    "city": "Wels",
-    "country": "Austria",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 5.7
-  },
-  {
-    "city": "Wien",
-    "country": "Austria",
-    "role": "Product Owner",
-    "count": 13,
-    "avg_days_open": 71.0
-  },
-  {
-    "city": "Linz",
-    "country": "Austria",
-    "role": "Product Owner",
-    "count": 3,
-    "avg_days_open": 37.7
+    "avg_days_open": 14.0
   },
   {
     "city": "St. Marienkirchen am Hausruck",
     "country": "Austria",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 24.5
+    "avg_days_open": 25.1
+  },
+  {
+    "city": "Wien",
+    "country": "Austria",
+    "role": "Product Owner",
+    "count": 14,
+    "avg_days_open": 66.5
+  },
+  {
+    "city": "Österreich",
+    "country": "Austria",
+    "role": "Product Owner",
+    "count": 12,
+    "avg_days_open": 44.0
   },
   {
     "city": "Leopoldstadt",
     "country": "Austria",
     "role": "Product Owner",
     "count": 2,
-    "avg_days_open": 26.9
+    "avg_days_open": 27.5
+  },
+  {
+    "city": "Linz",
+    "country": "Austria",
+    "role": "Product Owner",
+    "count": 3,
+    "avg_days_open": 38.3
   },
   {
     "city": "Innere Stadt",
     "country": "Austria",
     "role": "Product Owner",
     "count": 4,
-    "avg_days_open": 4.5
+    "avg_days_open": 5.2
   },
   {
     "city": "Wieden",
     "country": "Austria",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 25.3
+    "avg_days_open": 26.0
   },
   {
     "city": "Graz",
     "country": "Austria",
     "role": "Product Owner",
     "count": 2,
-    "avg_days_open": 37.0
+    "avg_days_open": 37.5
+  },
+  {
+    "city": "Wels",
+    "country": "Austria",
+    "role": "Product Owner",
+    "count": 1,
+    "avg_days_open": 6.4
   },
   {
     "city": "Sankt Veit in der Südsteiermark",
     "country": "Austria",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 12.9
   },
   {
     "city": "Leibnitz",
     "country": "Austria",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 9.2
+    "avg_days_open": 9.9
   },
   {
     "city": "Landstraße",
     "country": "Austria",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 119.2
+    "avg_days_open": 119.8
   },
   {
     "city": "Amstetten",
     "country": "Austria",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 26.5
+    "avg_days_open": 27.1
   },
   {
     "city": "Kalsdorf bei Graz",
     "country": "Austria",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 104.3
+    "avg_days_open": 105.0
   },
   {
-    "city": "Reutte",
+    "city": "Österreich",
     "country": "Austria",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 6.3
+    "role": "Product Manager",
+    "count": 17,
+    "avg_days_open": 85.4
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Product Manager",
     "count": 14,
-    "avg_days_open": 43.2
-  },
-  {
-    "city": "Österreich",
-    "country": "Austria",
-    "role": "Product Manager",
-    "count": 18,
-    "avg_days_open": 80.4
+    "avg_days_open": 37.6
   },
   {
     "city": "Linz",
     "country": "Austria",
     "role": "Product Manager",
-    "count": 3,
-    "avg_days_open": 26.8
-  },
-  {
-    "city": "Graz",
-    "country": "Austria",
-    "role": "Product Manager",
     "count": 4,
-    "avg_days_open": 7.2
+    "avg_days_open": 19.8
   },
   {
     "city": "Liesing",
     "country": "Austria",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 57.4
+    "avg_days_open": 58.0
+  },
+  {
+    "city": "Kufstein",
+    "country": "Austria",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 1.0
+  },
+  {
+    "city": "Graz",
+    "country": "Austria",
+    "role": "Product Manager",
+    "count": 3,
+    "avg_days_open": 8.7
   },
   {
     "city": "Leopoldstadt",
     "country": "Austria",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 5.0
   },
   {
     "city": "Kitzbühel",
     "country": "Austria",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 45.8
+    "avg_days_open": 46.4
+  },
+  {
+    "city": "Wels",
+    "country": "Austria",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 0.4
   },
   {
     "city": "Innere Stadt",
     "country": "Austria",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 4.9
   },
   {
     "city": "Wieden",
     "country": "Austria",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 3.8
-  },
-  {
-    "city": "Wien",
-    "country": "Austria",
-    "role": "Quality Manager",
-    "count": 13,
-    "avg_days_open": 216.2
-  },
-  {
-    "city": "Innsbruck",
-    "country": "Austria",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 4.7
-  },
-  {
-    "city": "Österreich",
-    "country": "Austria",
-    "role": "Quality Manager",
-    "count": 12,
-    "avg_days_open": 73.9
+    "avg_days_open": 4.4
   },
   {
     "city": "Weiz",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 12.5
+    "avg_days_open": 13.1
+  },
+  {
+    "city": "Wien",
+    "country": "Austria",
+    "role": "Quality Manager",
+    "count": 13,
+    "avg_days_open": 216.9
+  },
+  {
+    "city": "Österreich",
+    "country": "Austria",
+    "role": "Quality Manager",
+    "count": 12,
+    "avg_days_open": 74.5
   },
   {
     "city": "Mutters",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 14.3
+    "avg_days_open": 14.9
+  },
+  {
+    "city": "Innsbruck",
+    "country": "Austria",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 5.4
   },
   {
     "city": "Linz",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 15.5
+    "avg_days_open": 16.1
   },
   {
     "city": "Eugendorf",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 46.4
+    "avg_days_open": 47.0
   },
   {
     "city": "Graz",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 6.3
+    "avg_days_open": 6.9
   },
   {
     "city": "Regau",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 68.4
+    "avg_days_open": 69.0
   },
   {
     "city": "Brixlegg",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 42.8
+    "avg_days_open": 43.4
   },
   {
     "city": "Fußach",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 25.3
+    "avg_days_open": 26.0
   },
   {
     "city": "Salzburg",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 18.5
+    "avg_days_open": 19.1
+  },
+  {
+    "city": "Thomasberg",
+    "country": "Austria",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 0.4
   },
   {
     "city": "Leoben",
     "country": "Austria",
     "role": "Quality Manager",
-    "count": 2,
-    "avg_days_open": 17.6
+    "count": 1,
+    "avg_days_open": 14.0
   },
   {
     "city": "Pinkafeld",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 15.3
+    "avg_days_open": 15.9
+  },
+  {
+    "city": "Raaba-Grambach",
+    "country": "Austria",
+    "role": "Quality Manager",
+    "count": 1,
+    "avg_days_open": 0.8
   },
   {
     "city": "Pischelsdorf am Engelbach",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 27.3
+    "avg_days_open": 28.0
   },
   {
     "city": "Klagenfurt",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 5.5
+    "avg_days_open": 6.1
   },
   {
     "city": "Rauchenwarth",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 139.4
+    "avg_days_open": 140.0
   },
   {
     "city": "Leopoldstadt",
     "country": "Austria",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 145.0
+    "avg_days_open": 145.6
   },
   {
     "city": "Leoben",
     "country": "Austria",
     "role": "Quality Engineer",
-    "count": 4,
-    "avg_days_open": 15.5
+    "count": 3,
+    "avg_days_open": 13.9
   },
   {
     "city": "Villach",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 5.4
+    "avg_days_open": 6.0
   },
   {
     "city": "Kirchdorf an der Krems",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 4.2
-  },
-  {
-    "city": "Weiz",
-    "country": "Austria",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 5.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Linz",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 3,
-    "avg_days_open": 4.0
+    "avg_days_open": 4.7
   },
   {
     "city": "Wien",
     "country": "Austria",
     "role": "Quality Engineer",
-    "count": 5,
-    "avg_days_open": 36.1
+    "count": 6,
+    "avg_days_open": 35.6
   },
   {
     "city": "Schrems",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 67.5
+    "avg_days_open": 68.2
   },
   {
     "city": "Fehring",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 6,
-    "avg_days_open": 13.4
+    "avg_days_open": 14.0
+  },
+  {
+    "city": "Weiz",
+    "country": "Austria",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 5.8
   },
   {
     "city": "Naas",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Graz",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 112.8
+    "avg_days_open": 113.4
   },
   {
     "city": "Sattledt",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 3.3
+    "avg_days_open": 4.0
   },
   {
     "city": "Althofen",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 40.4
+    "avg_days_open": 41.0
   },
   {
     "city": "Innsbruck",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 395.2
+    "avg_days_open": 395.8
   },
   {
     "city": "Jenbach",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 7,
-    "avg_days_open": 94.3
+    "avg_days_open": 94.9
   },
   {
     "city": "Österreich",
     "country": "Austria",
     "role": "Quality Engineer",
-    "count": 7,
-    "avg_days_open": 22.6
+    "count": 8,
+    "avg_days_open": 21.0
   },
   {
     "city": "Geistthal-Södingberg",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 0.7
+    "avg_days_open": 1.4
   },
   {
     "city": "Salzburg",
     "country": "Austria",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 27.3
+    "avg_days_open": 28.0
+  },
+  {
+    "city": "Wieden",
+    "country": "Austria",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 35.9
   },
   {
     "city": "Genf",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 22,
-    "avg_days_open": 33.6
+    "avg_days_open": 36.5
   },
   {
     "city": "Dierikon",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 15.2
+    "avg_days_open": 15.8
   },
   {
     "city": "Frauenfeld",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 6.3
+    "avg_days_open": 6.9
   },
   {
     "city": "Aarwangen",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 6.7
+    "avg_days_open": 7.3
   },
   {
     "city": "Lalden",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 8.3
+    "avg_days_open": 8.9
   },
   {
     "city": "Kanton Genf",
     "country": "Switzerland",
     "role": "Program Manager",
-    "count": 4,
-    "avg_days_open": 58.9
+    "count": 3,
+    "avg_days_open": 74.1
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Program Manager",
-    "count": 4,
-    "avg_days_open": 12.3
+    "count": 5,
+    "avg_days_open": 10.5
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 24.9
+    "avg_days_open": 25.5
   },
   {
     "city": "Luzern",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 52.0
+    "avg_days_open": 52.6
   },
   {
     "city": "Steinach",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 21.7
+    "avg_days_open": 22.3
   },
   {
     "city": "Allschwil",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 4.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Baden",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 3.3
+    "avg_days_open": 3.9
   },
   {
     "city": "Meyrin",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 2,
-    "avg_days_open": 61.5
+    "avg_days_open": 62.1
   },
   {
     "city": "Le Mont-sur-Lausanne",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 24.9
+    "avg_days_open": 25.5
   },
   {
     "city": "Chêne-Bougeries",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 39.9
+    "avg_days_open": 40.5
   },
   {
     "city": "Zollikon",
     "country": "Switzerland",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 69.9
+    "avg_days_open": 70.6
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 8,
-    "avg_days_open": 44.6
+    "avg_days_open": 45.2
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 3,
-    "avg_days_open": 16.2
+    "avg_days_open": 16.8
   },
   {
     "city": "Lausanne",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 2,
-    "avg_days_open": 105.0
+    "avg_days_open": 105.6
   },
   {
     "city": "Mendrisio",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 14.2
+    "avg_days_open": 14.8
   },
   {
     "city": "Wallisellen",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 217.1
+    "avg_days_open": 217.7
   },
   {
     "city": "Bonaduz",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 2,
-    "avg_days_open": 37.0
+    "avg_days_open": 37.6
+  },
+  {
+    "city": "Genf",
+    "country": "Switzerland",
+    "role": "Release Manager",
+    "count": 1,
+    "avg_days_open": 1.1
   },
   {
     "city": "Kanton Genf",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 80.0
+    "avg_days_open": 80.6
   },
   {
     "city": "Renens",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 34.9
+    "avg_days_open": 35.5
   },
   {
     "city": "Bern",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 27.1
+    "avg_days_open": 27.8
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 34.9
+    "avg_days_open": 35.5
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "PMO",
     "count": 9,
-    "avg_days_open": 49.3
+    "avg_days_open": 49.9
   },
   {
     "city": "Solothurn",
     "country": "Switzerland",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 19.4
+    "avg_days_open": 20.1
   },
   {
     "city": "Genf",
     "country": "Switzerland",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 9.3
+    "avg_days_open": 9.9
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "PMO",
     "count": 9,
-    "avg_days_open": 39.2
+    "avg_days_open": 39.8
   },
   {
     "city": "Baden",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 14.3
+    "avg_days_open": 14.9
   },
   {
     "city": "Le Mont-sur-Lausanne",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 23.9
+    "avg_days_open": 24.5
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "PMO",
     "count": 3,
-    "avg_days_open": 6.8
+    "avg_days_open": 7.4
   },
   {
     "city": "Liestal",
     "country": "Switzerland",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 9.6
+    "avg_days_open": 10.2
   },
   {
     "city": "Aarau",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 15.0
+    "avg_days_open": 15.6
   },
   {
     "city": "Mendrisio",
     "country": "Switzerland",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 14.2
+    "avg_days_open": 14.8
   },
   {
     "city": "Kanton Genf",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 8.0
+    "avg_days_open": 8.6
   },
   {
     "city": "Freienbach",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 16.9
+    "avg_days_open": 17.5
   },
   {
     "city": "Pfäffikon",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 18.0
+    "avg_days_open": 18.6
   },
   {
     "city": "Einsiedeln",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 7.3
+    "avg_days_open": 7.9
   },
   {
     "city": "Uitikon",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 18.9
+    "avg_days_open": 19.5
   },
   {
     "city": "Zug",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Le Chenit",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 10.3
+    "avg_days_open": 10.9
   },
   {
     "city": "Altendorf",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 7.9
+    "avg_days_open": 8.5
   },
   {
     "city": "Sennwald",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 0.3
+    "avg_days_open": 0.9
   },
   {
     "city": "Ittigen",
     "country": "Switzerland",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 13.9
   },
   {
-    "city": "Zürich",
+    "city": "Stein",
     "country": "Switzerland",
-    "role": "Project Manager",
-    "count": 8,
-    "avg_days_open": 57.0
+    "role": "PMO",
+    "count": 1,
+    "avg_days_open": 5.9
   },
   {
     "city": "Lausanne",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 12.0
+    "avg_days_open": 12.6
+  },
+  {
+    "city": "Zürich",
+    "country": "Switzerland",
+    "role": "Project Manager",
+    "count": 8,
+    "avg_days_open": 57.7
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Project Manager",
-    "count": 17,
-    "avg_days_open": 110.2
+    "count": 15,
+    "avg_days_open": 82.6
+  },
+  {
+    "city": "Mägenwil",
+    "country": "Switzerland",
+    "role": "Project Manager",
+    "count": 2,
+    "avg_days_open": 1.0
   },
   {
     "city": "Thun",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 2,
-    "avg_days_open": 3.1
+    "avg_days_open": 3.8
   },
   {
     "city": "Wohlen",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 21.3
+    "avg_days_open": 21.9
   },
   {
     "city": "Wallisellen",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 7.1
+    "avg_days_open": 7.7
   },
   {
     "city": "Ennetbürgen",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 19.6
+    "avg_days_open": 20.3
   },
   {
     "city": "Arisdorf",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 5.5
+    "avg_days_open": 6.1
   },
   {
     "city": "Köniz",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 27.9
+    "avg_days_open": 28.5
   },
   {
     "city": "Genf",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 2,
-    "avg_days_open": 25.1
+    "avg_days_open": 25.8
   },
   {
     "city": "Chiasso",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 130.6
-  },
-  {
-    "city": "Mägenwil",
-    "country": "Switzerland",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 0.2
+    "avg_days_open": 131.2
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 12.0
+    "avg_days_open": 12.6
   },
   {
     "city": "Le Mont-sur-Lausanne",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 9.3
+    "avg_days_open": 9.9
   },
   {
     "city": "Wangen",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 0.9
+    "avg_days_open": 1.5
+  },
+  {
+    "city": "Reiden",
+    "country": "Switzerland",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 0.2
   },
   {
     "city": "Fehraltorf",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 33.0
+    "avg_days_open": 33.6
   },
   {
     "city": "Sennwald",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 2,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Sursee",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 11.3
+    "avg_days_open": 11.9
   },
   {
     "city": "Bern",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 10.3
+    "avg_days_open": 10.9
   },
   {
     "city": "Bellinzona",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 13.9
   },
   {
     "city": "Aarau",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 13.5
+    "avg_days_open": 14.1
   },
   {
     "city": "Baar",
     "country": "Switzerland",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 42.4
+    "avg_days_open": 43.0
+  },
+  {
+    "city": "Neuenburg",
+    "country": "Switzerland",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 6.5
   },
   {
     "city": "Baden",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 2,
-    "avg_days_open": 15.8
+    "avg_days_open": 16.4
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 18,
-    "avg_days_open": 90.3
+    "avg_days_open": 90.9
   },
   {
     "city": "Mont-sur-Rolle",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 12.9
   },
   {
     "city": "Volketswil",
     "country": "Switzerland",
     "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 0.2
+    "count": 2,
+    "avg_days_open": 0.8
   },
   {
     "city": "Olten",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Risch",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 14.3
+    "avg_days_open": 14.9
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 8,
-    "avg_days_open": 52.8
+    "avg_days_open": 53.4
   },
   {
     "city": "Cham",
     "country": "Switzerland",
     "role": "Delivery Manager",
-    "count": 3,
-    "avg_days_open": 47.0
+    "count": 2,
+    "avg_days_open": 68.9
   },
   {
     "city": "Jouxtens-Mézery",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 2.3
+    "avg_days_open": 2.9
   },
   {
     "city": "Prilly",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 2,
-    "avg_days_open": 4.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Bussnang",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 1.3
+    "avg_days_open": 1.9
   },
   {
     "city": "Weinfelden",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 18.0
+    "avg_days_open": 18.6
   },
   {
     "city": "Genf",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 3,
-    "avg_days_open": 12.2
+    "avg_days_open": 12.8
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 5.1
+    "avg_days_open": 5.7
   },
   {
     "city": "Delsberg",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 4.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Zug",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 114.0
+    "avg_days_open": 114.6
   },
   {
     "city": "Kanton Genf",
     "country": "Switzerland",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 6.9
+    "avg_days_open": 7.5
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 19,
-    "avg_days_open": 103.1
+    "avg_days_open": 102.7
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 3,
-    "avg_days_open": 55.4
+    "avg_days_open": 56.0
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 3,
-    "avg_days_open": 32.1
+    "avg_days_open": 24.9
   },
   {
     "city": "Solothurn",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 9.3
+    "avg_days_open": 9.9
   },
   {
     "city": "Meyrin",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 52.0
+    "avg_days_open": 52.6
   },
   {
     "city": "Opfikon",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 2.3
+    "avg_days_open": 2.9
   },
   {
     "city": "La Tène",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 12.3
-  },
-  {
-    "city": "Schaffhausen",
-    "country": "Switzerland",
-    "role": "Change Manager",
-    "count": 1,
-    "avg_days_open": 16.9
+    "avg_days_open": 12.9
   },
   {
     "city": "Aarau",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 5.5
+    "avg_days_open": 6.1
   },
   {
     "city": "Lalden",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 4.9
   },
   {
     "city": "Kanton Neuenburg",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 4,
-    "avg_days_open": 11.3
+    "avg_days_open": 11.9
+  },
+  {
+    "city": "Zug",
+    "country": "Switzerland",
+    "role": "Change Manager",
+    "count": 1,
+    "avg_days_open": 0.5
   },
   {
     "city": "Kanton Genf",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 14.2
+    "avg_days_open": 14.8
   },
   {
     "city": "Visp",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 75.9
+    "avg_days_open": 76.5
   },
   {
     "city": "Kriens",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 11.3
+    "avg_days_open": 11.9
   },
   {
     "city": "Duillier",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 12.1
+    "avg_days_open": 12.7
   },
   {
     "city": "Nidau",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 69.6
+    "avg_days_open": 70.2
   },
   {
     "city": "Bellevue",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 95.0
+    "avg_days_open": 95.7
   },
   {
     "city": "Biel",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 11.3
+    "avg_days_open": 11.9
   },
   {
     "city": "Vernier",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Satigny",
     "country": "Switzerland",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 12.9
+  },
+  {
+    "city": "Bern",
+    "country": "Switzerland",
+    "role": "Change Manager",
+    "count": 1,
+    "avg_days_open": 94.6
   },
   {
     "city": "Kriens",
     "country": "Switzerland",
     "role": "Agile Coach",
     "count": 3,
-    "avg_days_open": 12.2
+    "avg_days_open": 12.8
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Agile Coach",
     "count": 2,
-    "avg_days_open": 100.6
+    "avg_days_open": 101.2
   },
   {
     "city": "Bellinzona",
     "country": "Switzerland",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 11.3
+    "avg_days_open": 11.9
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Agile Coach",
     "count": 2,
-    "avg_days_open": 7.1
+    "avg_days_open": 7.7
   },
   {
     "city": "Mont-sur-Rolle",
     "country": "Switzerland",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 13.9
   },
   {
     "city": "Bern",
     "country": "Switzerland",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 8.4
+    "avg_days_open": 9.0
   },
   {
     "city": "Bremgarten bei Bern",
     "country": "Switzerland",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 6.9
+    "avg_days_open": 7.5
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Agile Coach",
     "count": 2,
-    "avg_days_open": 4.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Kaiseraugst",
     "country": "Switzerland",
     "role": "Agile Coach",
-    "count": 6,
-    "avg_days_open": 6.6
+    "count": 5,
+    "avg_days_open": 6.9
   },
   {
     "city": "Bern",
     "country": "Switzerland",
     "role": "Scrum Master",
-    "count": 6,
-    "avg_days_open": 38.4
+    "count": 7,
+    "avg_days_open": 27.2
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Scrum Master",
     "count": 6,
-    "avg_days_open": 53.1
+    "avg_days_open": 53.8
+  },
+  {
+    "city": "Zollikofen",
+    "country": "Switzerland",
+    "role": "Scrum Master",
+    "count": 1,
+    "avg_days_open": 0.2
   },
   {
     "city": "Oberengstringen",
     "country": "Switzerland",
     "role": "Scrum Master",
     "count": 2,
-    "avg_days_open": 26.2
+    "avg_days_open": 26.8
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Scrum Master",
     "count": 4,
-    "avg_days_open": 110.0
+    "avg_days_open": 110.7
   },
   {
     "city": "Oberbüren",
     "country": "Switzerland",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 20.1
+    "avg_days_open": 20.7
   },
   {
     "city": "Opfikon",
     "country": "Switzerland",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 3.3
+    "avg_days_open": 3.9
   },
   {
     "city": "Carouge",
     "country": "Switzerland",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 23.9
+    "avg_days_open": 24.5
   },
   {
     "city": "Nyon",
     "country": "Switzerland",
     "role": "Scrum Master",
     "count": 3,
-    "avg_days_open": 3.8
+    "avg_days_open": 4.4
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 9.3
+    "avg_days_open": 9.9
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 9.3
+    "avg_days_open": 9.9
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 12.9
+    "avg_days_open": 13.5
   },
   {
     "city": "Kanton Genf",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 7,
-    "avg_days_open": 24.7
+    "avg_days_open": 25.3
   },
   {
     "city": "Ostermundigen",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 27.1
+    "avg_days_open": 27.8
   },
   {
     "city": "Genf",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 3,
-    "avg_days_open": 4.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Portfolio Manager",
-    "count": 16,
-    "avg_days_open": 206.0
+    "count": 17,
+    "avg_days_open": 195.4
   },
   {
     "city": "Bern",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 21.7
+    "avg_days_open": 22.3
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Portfolio Manager",
-    "count": 9,
-    "avg_days_open": 9.5
+    "count": 10,
+    "avg_days_open": 9.1
   },
   {
     "city": "Opfikon",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 12.9
   },
   {
     "city": "Schaffhausen",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 17.9
+    "avg_days_open": 18.5
   },
   {
     "city": "Münsterlingen",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 10.3
+    "avg_days_open": 10.9
   },
   {
     "city": "Zug",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 2,
-    "avg_days_open": 8.2
+    "avg_days_open": 8.8
   },
   {
     "city": "Olten",
     "country": "Switzerland",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 1.9
-  },
-  {
-    "city": "Münchenbuchsee",
-    "country": "Switzerland",
-    "role": "Portfolio Manager",
-    "count": 1,
-    "avg_days_open": 4.3
-  },
-  {
-    "city": "Lindau",
-    "country": "Switzerland",
-    "role": "Portfolio Manager",
-    "count": 1,
-    "avg_days_open": 82.0
+    "avg_days_open": 2.5
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Transformation Manager",
     "count": 16,
-    "avg_days_open": 34.5
+    "avg_days_open": 35.1
   },
   {
     "city": "Köniz",
     "country": "Switzerland",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 0.9
+    "avg_days_open": 1.5
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Transformation Manager",
     "count": 24,
-    "avg_days_open": 122.4
+    "avg_days_open": 123.0
   },
   {
     "city": "Schwyz",
     "country": "Switzerland",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 14.3
+    "avg_days_open": 14.9
   },
   {
     "city": "Genf",
     "country": "Switzerland",
     "role": "Transformation Manager",
     "count": 2,
-    "avg_days_open": 10.8
+    "avg_days_open": 11.4
   },
   {
     "city": "Winterthur",
     "country": "Switzerland",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 10.3
+    "avg_days_open": 10.9
   },
   {
     "city": "Reinach",
     "country": "Switzerland",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 66.5
+    "avg_days_open": 67.2
   },
   {
     "city": "Oberengstringen",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 6.9
+    "avg_days_open": 7.5
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Product Owner",
-    "count": 12,
-    "avg_days_open": 85.2
+    "count": 11,
+    "avg_days_open": 76.0
   },
   {
     "city": "Bern",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 7,
-    "avg_days_open": 13.3
+    "avg_days_open": 13.9
+  },
+  {
+    "city": "Genf",
+    "country": "Switzerland",
+    "role": "Product Owner",
+    "count": 3,
+    "avg_days_open": 13.6
+  },
+  {
+    "city": "Zürich",
+    "country": "Switzerland",
+    "role": "Product Owner",
+    "count": 6,
+    "avg_days_open": 14.5
   },
   {
     "city": "Baar",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 61.5
-  },
-  {
-    "city": "Genf",
-    "country": "Switzerland",
-    "role": "Product Owner",
-    "count": 3,
-    "avg_days_open": 13.0
-  },
-  {
-    "city": "Zürich",
-    "country": "Switzerland",
-    "role": "Product Owner",
-    "count": 6,
-    "avg_days_open": 13.8
-  },
-  {
-    "city": "Windisch",
-    "country": "Switzerland",
-    "role": "Product Owner",
-    "count": 2,
-    "avg_days_open": 4.0
+    "avg_days_open": 0.5
   },
   {
     "city": "Bonaduz",
     "country": "Switzerland",
     "role": "Product Owner",
-    "count": 4,
-    "avg_days_open": 18.0
+    "count": 5,
+    "avg_days_open": 21.8
   },
   {
     "city": "Schlieren",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 13.0
+    "avg_days_open": 13.6
   },
   {
     "city": "Münchenstein",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 5.0
+    "avg_days_open": 5.7
   },
   {
-    "city": "Volketswil",
+    "city": "Windisch",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 1.5
+    "avg_days_open": 7.1
   },
   {
     "city": "Schwerzenbach",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 33.9
+    "avg_days_open": 34.5
   },
   {
     "city": "Kanton Genf",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 9.9
+    "avg_days_open": 10.5
   },
   {
     "city": "Kriens",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 12.9
   },
   {
     "city": "Glarus",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Ammerswil",
     "country": "Switzerland",
     "role": "Product Owner",
     "count": 2,
-    "avg_days_open": 1.8
+    "avg_days_open": 2.4
+  },
+  {
+    "city": "Mont-sur-Rolle",
+    "country": "Switzerland",
+    "role": "Product Owner",
+    "count": 1,
+    "avg_days_open": 5.9
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Product Manager",
-    "count": 6,
-    "avg_days_open": 36.8
-  },
-  {
-    "city": "Schweiz",
-    "country": "Switzerland",
-    "role": "Product Manager",
-    "count": 22,
-    "avg_days_open": 38.2
+    "count": 7,
+    "avg_days_open": 44.9
   },
   {
     "city": "Bern",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 4.2
+    "avg_days_open": 4.8
+  },
+  {
+    "city": "Schweiz",
+    "country": "Switzerland",
+    "role": "Product Manager",
+    "count": 21,
+    "avg_days_open": 37.4
   },
   {
     "city": "Hochdorf",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 25.9
+    "avg_days_open": 26.5
   },
   {
     "city": "Sankt Gallen",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 19.2
+    "avg_days_open": 19.8
   },
   {
     "city": "Bülach",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 20.5
+    "avg_days_open": 21.1
   },
   {
     "city": "Sarnen",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 12.1
+    "avg_days_open": 12.7
   },
   {
     "city": "Losone",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 50.3
+    "avg_days_open": 50.9
   },
   {
     "city": "Genf",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Vernier",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 0.3
+    "avg_days_open": 0.9
   },
   {
     "city": "Muttenz",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 18.4
+    "avg_days_open": 19.0
   },
   {
     "city": "Dagmersellen",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 25.1
+    "avg_days_open": 25.7
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 22.1
+    "avg_days_open": 22.8
   },
   {
     "city": "Grenchen",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 97.0
+    "avg_days_open": 97.6
   },
   {
     "city": "Freiburg",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 494.5
-  },
-  {
-    "city": "Olten",
-    "country": "Switzerland",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 32.6
+    "avg_days_open": 495.1
   },
   {
     "city": "Schlieren",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 11.3
+    "avg_days_open": 11.9
   },
   {
     "city": "Witterswil",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 8.0
+    "avg_days_open": 8.6
   },
   {
     "city": "Neuhausen am Rheinfall",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 27.1
+    "avg_days_open": 27.8
   },
   {
     "city": "Oberkirch",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 63.5
+    "avg_days_open": 64.2
   },
   {
     "city": "Domat/Ems",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 7.1
+    "avg_days_open": 7.7
   },
   {
     "city": "Mägenwil",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 11.3
+    "avg_days_open": 11.9
   },
   {
-    "city": "Kriens",
+    "city": "Zug",
     "country": "Switzerland",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 108.0
+    "avg_days_open": 2.5
+  },
+  {
+    "city": "Stäfa",
+    "country": "Switzerland",
+    "role": "Product Manager",
+    "count": 1,
+    "avg_days_open": 7.9
   },
   {
     "city": "Monthey",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 10,
-    "avg_days_open": 76.8
+    "avg_days_open": 77.4
   },
   {
     "city": "Basel",
     "country": "Switzerland",
     "role": "Quality Manager",
-    "count": 5,
-    "avg_days_open": 6.0
+    "count": 4,
+    "avg_days_open": 6.9
   },
   {
     "city": "Domat/Ems",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 32.5
+    "avg_days_open": 33.0
   },
   {
     "city": "Ueberstorf",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 31.9
+    "avg_days_open": 32.5
   },
   {
     "city": "Kanton Waadt",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 1.1
+    "avg_days_open": 1.7
   },
   {
     "city": "Birsfelden",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 56.9
+    "avg_days_open": 57.5
   },
   {
     "city": "Zollikon",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 13.9
   },
   {
     "city": "Baden",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 21.3
+    "avg_days_open": 21.9
   },
   {
     "city": "Zug",
     "country": "Switzerland",
     "role": "Quality Manager",
-    "count": 3,
-    "avg_days_open": 101.5
+    "count": 4,
+    "avg_days_open": 78.1
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 4,
-    "avg_days_open": 14.6
+    "avg_days_open": 15.2
   },
   {
     "city": "Seon",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 4.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Dornach",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 41.9
+    "avg_days_open": 42.5
   },
   {
     "city": "Risch",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 13.8
+    "avg_days_open": 14.4
   },
   {
     "city": "Surpierre",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 15.8
+    "avg_days_open": 16.4
   },
   {
     "city": "Solothurn",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 28.4
+    "avg_days_open": 29.0
   },
   {
     "city": "Neuenburg",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 2.9
+    "avg_days_open": 3.5
   },
   {
     "city": "Sisseln",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 8.0
+    "avg_days_open": 8.6
   },
   {
     "city": "Bubendorf",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 27.6
+    "avg_days_open": 28.2
   },
   {
     "city": "Oftringen",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 2.9
+    "avg_days_open": 3.5
   },
   {
     "city": "Kanton Neuenburg",
     "country": "Switzerland",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 32.9
+    "avg_days_open": 33.5
   },
   {
     "city": "Sankt Gallen",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 68.5
+    "avg_days_open": 69.2
   },
   {
     "city": "Sarnen",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 27.1
+    "avg_days_open": 27.8
   },
   {
     "city": "Neuenburg",
     "country": "Switzerland",
     "role": "Quality Engineer",
-    "count": 3,
-    "avg_days_open": 8.2
+    "count": 4,
+    "avg_days_open": 6.8
   },
   {
     "city": "Schweiz",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 13,
-    "avg_days_open": 23.3
+    "avg_days_open": 20.2
   },
   {
     "city": "Tévenon",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 0.3
+    "avg_days_open": 0.9
   },
   {
     "city": "Risch",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 12.9
   },
   {
     "city": "Develier",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 217.1
+    "avg_days_open": 217.7
   },
   {
     "city": "Buchs",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 3,
-    "avg_days_open": 6.8
+    "avg_days_open": 7.4
   },
   {
     "city": "Mendrisio",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 14.2
+    "avg_days_open": 14.8
   },
   {
     "city": "Zürich",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 3,
-    "avg_days_open": 31.8
+    "avg_days_open": 32.5
   },
   {
     "city": "Wohlen",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 29.2
+    "avg_days_open": 29.8
   },
   {
     "city": "Bonaduz",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 85.8
+    "avg_days_open": 86.4
   },
   {
     "city": "Kanton Neuenburg",
     "country": "Switzerland",
     "role": "Quality Engineer",
-    "count": 2,
-    "avg_days_open": 18.9
+    "count": 1,
+    "avg_days_open": 34.5
   },
   {
     "city": "Allschwil",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 34.5
+    "avg_days_open": 35.1
   },
   {
     "city": "Winterthur",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 90.0
+    "avg_days_open": 90.6
   },
   {
     "city": "Niedergesteln",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 2.3
+    "avg_days_open": 2.9
   },
   {
     "city": "Horgen",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 7.3
+    "avg_days_open": 7.9
   },
   {
     "city": "Biel",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 4.2
+    "avg_days_open": 4.8
   },
   {
     "city": "Lalden",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 10.3
+    "avg_days_open": 10.9
   },
   {
     "city": "Horn",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 4.9
   },
   {
     "city": "Sennwald",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 1.3
+    "avg_days_open": 1.9
   },
   {
     "city": "Uitikon",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 20.0
+    "avg_days_open": 20.6
   },
   {
     "city": "Untersiggenthal",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 14.3
+    "avg_days_open": 14.9
   },
   {
     "city": "Nyon",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 4.9
   },
   {
     "city": "Savièse",
     "country": "Switzerland",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 595.5
+    "avg_days_open": 596.1
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Program Manager",
-    "count": 29,
-    "avg_days_open": 52.5
+    "count": 36,
+    "avg_days_open": 25.0
   },
   {
     "city": "Hengelo",
     "country": "Netherlands",
     "role": "Program Manager",
-    "count": 2,
-    "avg_days_open": 125.7
+    "count": 1,
+    "avg_days_open": 195.7
   },
   {
     "city": "Veldhoven",
     "country": "Netherlands",
     "role": "Program Manager",
-    "count": 4,
-    "avg_days_open": 7.3
+    "count": 3,
+    "avg_days_open": 6.6
   },
   {
     "city": "Oldenzaal",
     "country": "Netherlands",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 61.7
+    "avg_days_open": 62.3
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Program Manager",
-    "count": 8,
-    "avg_days_open": 87.2
+    "count": 5,
+    "avg_days_open": 128.8
   },
   {
     "city": "Oud Gastel",
     "country": "Netherlands",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 6.3
+    "avg_days_open": 6.9
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 19.3
+    "avg_days_open": 19.9
   },
   {
     "city": "Wervershoof",
     "country": "Netherlands",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 104.7
+    "avg_days_open": 105.3
   },
   {
     "city": "Sittard-Geleen",
     "country": "Netherlands",
     "role": "Program Manager",
     "count": 1,
-    "avg_days_open": 5.3
-  },
-  {
-    "city": "Katwijk aan Zee",
-    "country": "Netherlands",
-    "role": "Program Manager",
-    "count": 1,
-    "avg_days_open": 195.1
-  },
-  {
-    "city": "Arnhem",
-    "country": "Netherlands",
-    "role": "Program Manager",
-    "count": 1,
-    "avg_days_open": 624.5
+    "avg_days_open": 5.9
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Release Manager",
-    "count": 12,
-    "avg_days_open": 10.1
+    "count": 19,
+    "avg_days_open": 8.6
   },
   {
     "city": "Veldhoven",
     "country": "Netherlands",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 60.3
+    "avg_days_open": 60.9
   },
   {
     "city": "Sevenum",
     "country": "Netherlands",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 7.7
+    "avg_days_open": 8.3
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 29.3
+    "avg_days_open": 29.9
   },
   {
     "city": "Rotterdam",
     "country": "Netherlands",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 98.7
+    "avg_days_open": 99.3
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 31.5
+    "avg_days_open": 32.1
   },
   {
     "city": "Eindhoven",
     "country": "Netherlands",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 3.7
+    "avg_days_open": 4.4
   },
   {
     "city": "Bunnik",
     "country": "Netherlands",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 26.2
+    "avg_days_open": 26.8
   },
   {
     "city": "Vught",
     "country": "Netherlands",
     "role": "Release Manager",
     "count": 1,
-    "avg_days_open": 20.3
+    "avg_days_open": 20.9
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "PMO",
-    "count": 27,
-    "avg_days_open": 8.9
+    "count": 29,
+    "avg_days_open": 8.4
   },
   {
     "city": "Veldhoven",
     "country": "Netherlands",
     "role": "PMO",
-    "count": 4,
-    "avg_days_open": 106.1
+    "count": 2,
+    "avg_days_open": 183.0
   },
   {
     "city": "Den Haag",
     "country": "Netherlands",
     "role": "PMO",
     "count": 6,
-    "avg_days_open": 6.2
+    "avg_days_open": 6.8
   },
   {
     "city": "Tuil",
     "country": "Netherlands",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 34.3
+    "avg_days_open": 34.9
   },
   {
     "city": "'s-Hertogenbosch",
     "country": "Netherlands",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 89.0
+    "avg_days_open": 89.7
   },
   {
     "city": "Eindhoven",
     "country": "Netherlands",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 6.7
+    "avg_days_open": 7.4
   },
   {
     "city": "Haarlem",
     "country": "Netherlands",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 7.3
+    "avg_days_open": 7.9
   },
   {
     "city": "Bussum",
     "country": "Netherlands",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 8.3
+    "avg_days_open": 9.0
   },
   {
     "city": "Oud West",
     "country": "Netherlands",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 32.3
+    "avg_days_open": 32.9
   },
   {
     "city": "Loosdrecht",
     "country": "Netherlands",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 8.3
+    "avg_days_open": 8.9
   },
   {
     "city": "Waalre",
     "country": "Netherlands",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 34.3
+    "avg_days_open": 34.9
   },
   {
     "city": "Willemspark",
     "country": "Netherlands",
     "role": "PMO",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 6.0
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "PMO",
     "count": 2,
-    "avg_days_open": 245.1
+    "avg_days_open": 245.6
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Project Manager",
-    "count": 30,
-    "avg_days_open": 6.2
+    "count": 26,
+    "avg_days_open": 7.2
   },
   {
     "city": "Barneveld",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 0.4
+    "avg_days_open": 1.0
   },
   {
     "city": "Diemen",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 14.7
+    "avg_days_open": 15.4
   },
   {
     "city": "Eindhoven",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
   },
   {
     "city": "Dordrecht",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 2,
-    "avg_days_open": 9.6
+    "avg_days_open": 10.2
   },
   {
     "city": "Leersum",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 39.2
-  },
-  {
-    "city": "Hagestein",
-    "country": "Netherlands",
-    "role": "Project Manager",
-    "count": 1,
-    "avg_days_open": 39.2
+    "avg_days_open": 39.8
   },
   {
     "city": "Renswoude",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 39.2
+    "avg_days_open": 39.8
   },
   {
-    "city": "Culemborg",
+    "city": "Hagestein",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 15.0
+    "avg_days_open": 39.8
+  },
+  {
+    "city": "Rotterdam",
+    "country": "Netherlands",
+    "role": "Project Manager",
+    "count": 4,
+    "avg_days_open": 8.6
+  },
+  {
+    "city": "Utrecht",
+    "country": "Netherlands",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 7.3
   },
   {
     "city": "Andelst",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 39.2
+    "avg_days_open": 39.8
   },
   {
     "city": "Bennekom",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 39.2
-  },
-  {
-    "city": "Rotterdam",
-    "country": "Netherlands",
-    "role": "Project Manager",
-    "count": 2,
-    "avg_days_open": 9.2
+    "avg_days_open": 39.8
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 0.5
+    "avg_days_open": 1.1
+  },
+  {
+    "city": "Borne",
+    "country": "Netherlands",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 7.3
   },
   {
     "city": "Schiphol",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 17.9
+    "avg_days_open": 18.5
   },
   {
     "city": "Arnhem",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
+  },
+  {
+    "city": "Roermond",
+    "country": "Netherlands",
+    "role": "Project Manager",
+    "count": 1,
+    "avg_days_open": 98.8
   },
   {
     "city": "Zwolle",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 0.5
+    "avg_days_open": 1.1
   },
   {
     "city": "Bunschoten",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 18.5
+    "avg_days_open": 19.1
   },
   {
     "city": "Kaag",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 14.1
+    "avg_days_open": 14.7
   },
   {
     "city": "Schildersbuurt",
     "country": "Netherlands",
     "role": "Project Manager",
     "count": 1,
-    "avg_days_open": 19.8
+    "avg_days_open": 20.4
+  },
+  {
+    "city": "Nederland",
+    "country": "Netherlands",
+    "role": "Delivery Manager",
+    "count": 37,
+    "avg_days_open": 11.2
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 67.5
-  },
-  {
-    "city": "Nederland",
-    "country": "Netherlands",
-    "role": "Delivery Manager",
-    "count": 29,
-    "avg_days_open": 19.6
+    "avg_days_open": 68.1
   },
   {
     "city": "Hilversum",
     "country": "Netherlands",
     "role": "Delivery Manager",
-    "count": 3,
-    "avg_days_open": 69.9
+    "count": 1,
+    "avg_days_open": 156.5
   },
   {
     "city": "Lemelerveld",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 25.5
+    "avg_days_open": 26.1
   },
   {
     "city": "Zoetermeer",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 13.7
+    "avg_days_open": 14.4
   },
   {
     "city": "Stadskern",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 94.3
+    "avg_days_open": 94.9
   },
   {
     "city": "Hengelo",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 26.3
+    "avg_days_open": 26.9
   },
   {
     "city": "Veldhoven",
     "country": "Netherlands",
     "role": "Delivery Manager",
-    "count": 3,
-    "avg_days_open": 27.2
+    "count": 2,
+    "avg_days_open": 41.3
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 2,
-    "avg_days_open": 82.8
+    "avg_days_open": 83.5
   },
   {
     "city": "Almere",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 54.5
+    "avg_days_open": 55.1
   },
   {
     "city": "Noord west",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 38.2
+    "avg_days_open": 38.8
   },
   {
     "city": "Duiven",
     "country": "Netherlands",
     "role": "Delivery Manager",
     "count": 1,
-    "avg_days_open": 19.5
-  },
-  {
-    "city": "Haarlem",
-    "country": "Netherlands",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 19.3
-  },
-  {
-    "city": "Voorthuizen",
-    "country": "Netherlands",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 14.7
-  },
-  {
-    "city": "Schiphol",
-    "country": "Netherlands",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 97.3
-  },
-  {
-    "city": "Spoorwijk",
-    "country": "Netherlands",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 54.3
-  },
-  {
-    "city": "Eindhoven",
-    "country": "Netherlands",
-    "role": "Delivery Manager",
-    "count": 1,
-    "avg_days_open": 40.7
+    "avg_days_open": 20.1
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Change Manager",
-    "count": 38,
-    "avg_days_open": 6.4
+    "count": 39,
+    "avg_days_open": 6.9
   },
   {
     "city": "Hengelo",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 32.5
+    "avg_days_open": 33.1
   },
   {
     "city": "Veldhoven",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 13.5
+    "avg_days_open": 14.1
   },
   {
     "city": "Rotterdam",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 11.9
+    "avg_days_open": 12.5
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 2,
-    "avg_days_open": 26.9
+    "avg_days_open": 27.6
   },
   {
     "city": "'s-Hertogenbosch",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 11.9
+    "avg_days_open": 12.5
   },
   {
     "city": "Arnhem",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 11.9
+    "avg_days_open": 12.5
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Change Manager",
-    "count": 2,
-    "avg_days_open": 12.7
+    "count": 1,
+    "avg_days_open": 11.9
   },
   {
     "city": "Binnenstad",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 56.3
+    "avg_days_open": 56.9
   },
   {
     "city": "Nijmegen",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 34.3
+    "avg_days_open": 34.9
   },
   {
     "city": "Zevenbergen",
     "country": "Netherlands",
     "role": "Change Manager",
     "count": 1,
-    "avg_days_open": 26.0
+    "avg_days_open": 26.6
+  },
+  {
+    "city": "Nederland",
+    "country": "Netherlands",
+    "role": "Agile Coach",
+    "count": 46,
+    "avg_days_open": 5.3
   },
   {
     "city": "Vught",
     "country": "Netherlands",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 480.3
-  },
-  {
-    "city": "Nederland",
-    "country": "Netherlands",
-    "role": "Agile Coach",
-    "count": 34,
-    "avg_days_open": 22.9
+    "avg_days_open": 480.9
   },
   {
     "city": "Zeist",
     "country": "Netherlands",
     "role": "Agile Coach",
-    "count": 2,
-    "avg_days_open": 12.8
-  },
-  {
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "role": "Agile Coach",
-    "count": 4,
-    "avg_days_open": 36.5
+    "count": 1,
+    "avg_days_open": 6.4
   },
   {
     "city": "Arnhem",
     "country": "Netherlands",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 12.5
+    "avg_days_open": 13.1
   },
   {
-    "city": "Rotterdam",
-    "country": "Netherlands",
-    "role": "Agile Coach",
-    "count": 4,
-    "avg_days_open": 5.2
-  },
-  {
-    "city": "Oud West",
+    "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Agile Coach",
     "count": 1,
-    "avg_days_open": 4.2
-  },
-  {
-    "city": "Dichterswijk",
-    "country": "Netherlands",
-    "role": "Agile Coach",
-    "count": 1,
-    "avg_days_open": 139.3
-  },
-  {
-    "city": "'s-Gravenhage",
-    "country": "Netherlands",
-    "role": "Agile Coach",
-    "count": 1,
-    "avg_days_open": 7.9
-  },
-  {
-    "city": "Den Haag",
-    "country": "Netherlands",
-    "role": "Agile Coach",
-    "count": 1,
-    "avg_days_open": 5.3
+    "avg_days_open": 4.8
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Scrum Master",
-    "count": 19,
-    "avg_days_open": 5.1
+    "count": 29,
+    "avg_days_open": 27.0
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Scrum Master",
+    "count": 2,
+    "avg_days_open": 58.2
+  },
+  {
+    "city": "Oud West",
+    "country": "Netherlands",
+    "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 111.7
+    "avg_days_open": 4.8
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 96.6
+    "avg_days_open": 97.3
   },
   {
     "city": "Den Haag",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 3.3
+    "avg_days_open": 3.9
   },
   {
     "city": "Groningen",
     "country": "Netherlands",
     "role": "Scrum Master",
-    "count": 2,
-    "avg_days_open": 9.9
+    "count": 1,
+    "avg_days_open": 4.9
   },
   {
     "city": "Rotterdam",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 4,
-    "avg_days_open": 92.6
+    "avg_days_open": 85.2
   },
   {
     "city": "Maassluis",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 35.5
+    "avg_days_open": 36.1
   },
   {
     "city": "Zwolle",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 54.5
+    "avg_days_open": 55.1
   },
   {
     "city": "Weert",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 12.5
+    "avg_days_open": 13.1
   },
   {
     "city": "Ankeveen",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 21.9
+    "avg_days_open": 22.5
   },
   {
     "city": "Nederhorst den Berg",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 22.0
+    "avg_days_open": 22.6
   },
   {
     "city": "Vught",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 480.3
+    "avg_days_open": 480.9
+  },
+  {
+    "city": "'s-Gravenhage",
+    "country": "Netherlands",
+    "role": "Scrum Master",
+    "count": 1,
+    "avg_days_open": 8.5
   },
   {
     "city": "Veldhoven",
     "country": "Netherlands",
     "role": "Scrum Master",
     "count": 1,
-    "avg_days_open": 372.3
-  },
-  {
-    "city": "Papendorp",
-    "country": "Netherlands",
-    "role": "Scrum Master",
-    "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 372.9
   },
   {
     "city": "Assen",
     "country": "Netherlands",
     "role": "Scrum Master",
-    "count": 2,
-    "avg_days_open": 0.3
+    "count": 1,
+    "avg_days_open": 1.2
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Release Train Engineer",
-    "count": 12,
-    "avg_days_open": 11.5
+    "count": 19,
+    "avg_days_open": 9.5
   },
   {
-    "city": "Eindhoven",
+    "city": "Assen",
     "country": "Netherlands",
     "role": "Release Train Engineer",
-    "count": 1,
-    "avg_days_open": 31.7
+    "count": 2,
+    "avg_days_open": 0.9
   },
   {
     "city": "Den Haag",
     "country": "Netherlands",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 6.3
+    "avg_days_open": 6.9
   },
   {
     "city": "Rotterdam",
     "country": "Netherlands",
     "role": "Release Train Engineer",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 13.9
   },
   {
     "city": "Zwolle",
     "country": "Netherlands",
     "role": "Portfolio Manager",
-    "count": 2,
-    "avg_days_open": 36.3
+    "count": 3,
+    "avg_days_open": 27.0
   },
   {
     "city": "Schiphol",
     "country": "Netherlands",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 0.5
+    "avg_days_open": 1.1
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Portfolio Manager",
-    "count": 46,
-    "avg_days_open": 3.0
+    "count": 45,
+    "avg_days_open": 3.5
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Portfolio Manager",
     "count": 1,
-    "avg_days_open": 58.3
+    "avg_days_open": 58.9
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Transformation Manager",
-    "count": 36,
-    "avg_days_open": 20.0
+    "count": 40,
+    "avg_days_open": 12.4
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Transformation Manager",
     "count": 2,
-    "avg_days_open": 100.8
+    "avg_days_open": 101.5
   },
   {
     "city": "Leusden",
     "country": "Netherlands",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 11.9
+    "avg_days_open": 12.5
   },
   {
     "city": "Rotterdam",
     "country": "Netherlands",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 17.3
+    "avg_days_open": 17.9
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Transformation Manager",
     "count": 2,
-    "avg_days_open": 85.4
+    "avg_days_open": 86.0
   },
   {
     "city": "Amstelveen",
     "country": "Netherlands",
     "role": "Transformation Manager",
-    "count": 2,
-    "avg_days_open": 10.6
+    "count": 1,
+    "avg_days_open": 7.8
   },
   {
     "city": "Bunnik",
     "country": "Netherlands",
     "role": "Transformation Manager",
     "count": 1,
-    "avg_days_open": 8.7
-  },
-  {
-    "city": "Diemen",
-    "country": "Netherlands",
-    "role": "Transformation Manager",
-    "count": 1,
-    "avg_days_open": 46.3
+    "avg_days_open": 9.3
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Product Owner",
-    "count": 31,
-    "avg_days_open": 46.4
+    "count": 36,
+    "avg_days_open": 41.4
   },
   {
     "city": "Arnhem",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 11.3
+    "avg_days_open": 11.9
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 2,
-    "avg_days_open": 19.8
+    "avg_days_open": 20.4
   },
   {
     "city": "Provincie Utrecht",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 155.9
+    "avg_days_open": 156.5
   },
   {
     "city": "Zoetermeer",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 7.3
+    "avg_days_open": 7.9
   },
   {
     "city": "Maassluis",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 35.5
+    "avg_days_open": 36.1
   },
   {
     "city": "Amsterdam",
     "country": "Netherlands",
     "role": "Product Owner",
-    "count": 3,
-    "avg_days_open": 14.1
+    "count": 2,
+    "avg_days_open": 3.3
   },
   {
     "city": "Oud West",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 4.9
   },
   {
     "city": "Deventer",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 19.3
+    "avg_days_open": 19.9
   },
   {
     "city": "Raalte",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 88.3
+    "avg_days_open": 88.9
   },
   {
     "city": "Helmond",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 7.7
+    "avg_days_open": 8.4
   },
   {
     "city": "Bavel",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 26.3
+    "avg_days_open": 26.9
   },
   {
     "city": "Rosmalen",
     "country": "Netherlands",
     "role": "Product Owner",
     "count": 1,
-    "avg_days_open": 155.9
-  },
-  {
-    "city": "Den Haag",
-    "country": "Netherlands",
-    "role": "Product Owner",
-    "count": 2,
-    "avg_days_open": 3.6
-  },
-  {
-    "city": "Literatuurwijk",
-    "country": "Netherlands",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 10.9
-  },
-  {
-    "city": "Eindhoven",
-    "country": "Netherlands",
-    "role": "Product Owner",
-    "count": 1,
-    "avg_days_open": 0.7
-  },
-  {
-    "city": "Dordrecht",
-    "country": "Netherlands",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 33.8
+    "avg_days_open": 156.5
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Product Manager",
-    "count": 46,
-    "avg_days_open": 4.3
+    "count": 49,
+    "avg_days_open": 5.5
   },
   {
     "city": "Almere",
     "country": "Netherlands",
     "role": "Product Manager",
     "count": 1,
-    "avg_days_open": 68.4
-  },
-  {
-    "city": "Centrum",
-    "country": "Netherlands",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 0.6
-  },
-  {
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "role": "Product Manager",
-    "count": 1,
-    "avg_days_open": 3.6
+    "avg_days_open": 69.0
   },
   {
     "city": "Zoeterwoude",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 124.1
+    "avg_days_open": 124.7
   },
   {
     "city": "Arnhem",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 2,
-    "avg_days_open": 168.9
+    "avg_days_open": 169.6
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Quality Manager",
-    "count": 30,
-    "avg_days_open": 30.6
+    "count": 33,
+    "avg_days_open": 19.0
   },
   {
     "city": "Venlo",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 10.5
+    "avg_days_open": 11.1
   },
   {
     "city": "Doetinchem",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 25.5
+    "avg_days_open": 26.1
   },
   {
     "city": "Utrecht",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 40.3
+    "avg_days_open": 40.9
   },
   {
     "city": "Oud Zuid",
     "country": "Netherlands",
     "role": "Quality Manager",
-    "count": 2,
-    "avg_days_open": 112.8
+    "count": 1,
+    "avg_days_open": 95.9
   },
   {
     "city": "Tussen de Vaarten",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 12.0
+    "avg_days_open": 12.6
   },
   {
     "city": "Biezenmortel",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 59.3
+    "avg_days_open": 59.9
   },
   {
     "city": "Drouwenermond",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 16.3
+    "avg_days_open": 16.9
   },
   {
     "city": "Veghel",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 313.0
+    "avg_days_open": 313.6
   },
   {
     "city": "Barendrecht",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 13.3
+    "avg_days_open": 13.9
   },
   {
     "city": "Oosterhout",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 18.3
+    "avg_days_open": 18.9
   },
   {
     "city": "Veldhoven",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 4.3
+    "avg_days_open": 4.9
   },
   {
     "city": "Oss",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 0.3
+    "avg_days_open": 0.9
   },
   {
     "city": "Noord west",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 41.3
+    "avg_days_open": 41.9
   },
   {
     "city": "Aadorp",
     "country": "Netherlands",
     "role": "Quality Manager",
     "count": 1,
-    "avg_days_open": 67.3
-  },
-  {
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 147.3
-  },
-  {
-    "city": "Elst",
-    "country": "Netherlands",
-    "role": "Quality Manager",
-    "count": 1,
-    "avg_days_open": 73.3
+    "avg_days_open": 67.9
   },
   {
     "city": "Echt",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 14.4
+    "avg_days_open": 15.0
   },
   {
     "city": "Maastricht",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 6.2
+    "avg_days_open": 6.8
   },
   {
     "city": "Riel",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 12.3
+    "avg_days_open": 13.0
   },
   {
     "city": "Gammelke",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 13.6
+    "avg_days_open": 14.2
   },
   {
-    "city": "Zutphen",
+    "city": "Echt-Susteren",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 147.5
-  },
-  {
-    "city": "Varsseveld",
-    "country": "Netherlands",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 147.5
-  },
-  {
-    "city": "Duiven",
-    "country": "Netherlands",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 147.5
-  },
-  {
-    "city": "Zevenaar",
-    "country": "Netherlands",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 147.5
-  },
-  {
-    "city": "Groenlo",
-    "country": "Netherlands",
-    "role": "Quality Engineer",
-    "count": 1,
-    "avg_days_open": 147.5
+    "avg_days_open": 0.5
   },
   {
     "city": "Doetinchem",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 147.5
+    "avg_days_open": 148.2
   },
   {
-    "city": "Krimpen aan den IJssel",
+    "city": "Varsseveld",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 1.3
+    "avg_days_open": 148.2
+  },
+  {
+    "city": "Groenlo",
+    "country": "Netherlands",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 148.2
+  },
+  {
+    "city": "Zevenaar",
+    "country": "Netherlands",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 148.2
+  },
+  {
+    "city": "Zutphen",
+    "country": "Netherlands",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 148.2
+  },
+  {
+    "city": "Duiven",
+    "country": "Netherlands",
+    "role": "Quality Engineer",
+    "count": 1,
+    "avg_days_open": 148.2
   },
   {
     "city": "Eindhoven",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 2,
-    "avg_days_open": 5.3
+    "avg_days_open": 5.9
+  },
+  {
+    "city": "Krimpen aan den IJssel",
+    "country": "Netherlands",
+    "role": "Quality Engineer",
+    "count": 2,
+    "avg_days_open": 3.2
   },
   {
     "city": "Bunschoten",
     "country": "Netherlands",
     "role": "Quality Engineer",
     "count": 1,
-    "avg_days_open": 18.5
+    "avg_days_open": 19.1
   },
   {
     "city": "Nederland",
     "country": "Netherlands",
     "role": "Quality Engineer",
-    "count": 36,
-    "avg_days_open": 3.7
+    "count": 34,
+    "avg_days_open": 4.5
   }
 ]

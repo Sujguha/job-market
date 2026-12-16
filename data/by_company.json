@@ -1,30 +1,26 @@
 [
   {
     "company": "Job-Room",
-    "count": 129
+    "count": 136
   },
   {
     "company": "Zonneplan",
-    "count": 44
-  },
-  {
-    "company": "Ministerie van Defensie",
-    "count": 22
-  },
-  {
-    "company": "Jobgether",
-    "count": 20
-  },
-  {
-    "company": "KIND GmbH & Co. KG",
-    "count": 19
+    "count": 39
   },
   {
     "company": "YER",
     "count": 19
   },
   {
-    "company": "Richemont",
+    "company": "Ministerie van Defensie",
+    "count": 19
+  },
+  {
+    "company": "KIND GmbH & Co. KG",
+    "count": 18
+  },
+  {
+    "company": "Jobgether",
     "count": 17
   },
   {
@@ -32,19 +28,19 @@
     "count": 16
   },
   {
-    "company": "Andritz AG",
-    "count": 16
-  },
-  {
     "company": "PricewaterhouseCoopers",
     "count": 16
   },
   {
-    "company": "FERCHAU GmbH",
+    "company": "Richemont",
+    "count": 16
+  },
+  {
+    "company": "Bosch Gruppe",
     "count": 15
   },
   {
-    "company": "Rexel & Wasco",
+    "company": "FERCHAU GmbH",
     "count": 14
   },
   {
@@ -64,39 +60,43 @@
     "count": 11
   },
   {
-    "company": "Capgemini",
-    "count": 11
+    "company": "HENSOLDT",
+    "count": 10
+  },
+  {
+    "company": "KONE GmbH",
+    "count": 10
   },
   {
     "company": "Unknown",
     "count": 10
   },
   {
-    "company": "Talent&Pro",
-    "count": 10
-  },
-  {
-    "company": "Nordson",
-    "count": 10
-  },
-  {
-    "company": "IT & Internet Karriere",
-    "count": 9
-  },
-  {
-    "company": "HENSOLDT",
-    "count": 9
-  },
-  {
-    "company": "WEGMANN automotive GmbH",
-    "count": 9
-  },
-  {
     "company": "Itera Campus",
     "count": 9
   },
   {
-    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+    "company": "Passion for People GmbH",
     "count": 9
+  },
+  {
+    "company": "Andritz AG",
+    "count": 9
+  },
+  {
+    "company": "XXXLdigital - Part of XXXL Group",
+    "count": 9
+  },
+  {
+    "company": "Werken voor Nederland",
+    "count": 9
+  },
+  {
+    "company": "Capgemini",
+    "count": 9
+  },
+  {
+    "company": "IT & Internet Karriere",
+    "count": 8
   }
 ]
