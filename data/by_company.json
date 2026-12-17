@@ -1,42 +1,58 @@
 [
   {
     "company": "Job-Room",
-    "count": 136
+    "count": 123
   },
   {
     "company": "Zonneplan",
-    "count": 39
+    "count": 45
+  },
+  {
+    "company": "StackFuel GmbH",
+    "count": 38
+  },
+  {
+    "company": "Ministerie van Defensie",
+    "count": 31
+  },
+  {
+    "company": "PricewaterhouseCoopers",
+    "count": 21
+  },
+  {
+    "company": "Bosch Gruppe",
+    "count": 20
   },
   {
     "company": "YER",
     "count": 19
   },
   {
-    "company": "Ministerie van Defensie",
-    "count": 19
-  },
-  {
-    "company": "KIND GmbH & Co. KG",
-    "count": 18
-  },
-  {
-    "company": "Jobgether",
+    "company": "Talent&Pro",
     "count": 17
   },
   {
-    "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 16
-  },
-  {
-    "company": "PricewaterhouseCoopers",
-    "count": 16
+    "company": "Rexel & Wasco",
+    "count": 17
   },
   {
     "company": "Richemont",
     "count": 16
   },
   {
-    "company": "Bosch Gruppe",
+    "company": "Jobgether",
+    "count": 15
+  },
+  {
+    "company": "Bij Oranje",
+    "count": 15
+  },
+  {
+    "company": "CGI",
+    "count": 15
+  },
+  {
+    "company": "Soma Works",
     "count": 15
   },
   {
@@ -44,32 +60,32 @@
     "count": 14
   },
   {
-    "company": "Lonza",
+    "company": "KIND GmbH & Co. KG",
+    "count": 12
+  },
+  {
+    "company": "AT&S Austria Technologie & Systemtechnik AG",
     "count": 12
   },
   {
     "company": "Roche",
+    "count": 12
+  },
+  {
+    "company": "Lonza",
+    "count": 12
+  },
+  {
+    "company": "Mokveld",
+    "count": 12
+  },
+  {
+    "company": "Unknown",
     "count": 11
   },
   {
     "company": "BJAK",
     "count": 11
-  },
-  {
-    "company": "Bij Oranje",
-    "count": 11
-  },
-  {
-    "company": "HENSOLDT",
-    "count": 10
-  },
-  {
-    "company": "KONE GmbH",
-    "count": 10
-  },
-  {
-    "company": "Unknown",
-    "count": 10
   },
   {
     "company": "Itera Campus",
@@ -80,23 +96,7 @@
     "count": 9
   },
   {
-    "company": "Andritz AG",
+    "company": "Accenture",
     "count": 9
-  },
-  {
-    "company": "XXXLdigital - Part of XXXL Group",
-    "count": 9
-  },
-  {
-    "company": "Werken voor Nederland",
-    "count": 9
-  },
-  {
-    "company": "Capgemini",
-    "count": 9
-  },
-  {
-    "company": "IT & Internet Karriere",
-    "count": 8
   }
 ]

@@ -888,5 +888,15 @@
       "Switzerland": 580,
       "Netherlands": 696
     }
+  },
+  {
+    "date": "2026-12-17",
+    "total_postings": 2359,
+    "by_country": {
+      "Germany": 718,
+      "Austria": 418,
+      "Switzerland": 575,
+      "Netherlands": 648
+    }
   }
 ]
