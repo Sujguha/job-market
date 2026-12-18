@@ -1,63 +1,55 @@
 [
   {
     "company": "Job-Room",
-    "count": 123
-  },
-  {
-    "company": "Zonneplan",
-    "count": 45
+    "count": 126
   },
   {
     "company": "StackFuel GmbH",
-    "count": 38
+    "count": 43
   },
   {
-    "company": "Ministerie van Defensie",
-    "count": 31
-  },
-  {
-    "company": "PricewaterhouseCoopers",
-    "count": 21
+    "company": "Zonneplan",
+    "count": 37
   },
   {
     "company": "Bosch Gruppe",
-    "count": 20
+    "count": 25
+  },
+  {
+    "company": "Sentior, Ltd.",
+    "count": 24
   },
   {
     "company": "YER",
     "count": 19
   },
   {
-    "company": "Talent&Pro",
-    "count": 17
-  },
-  {
-    "company": "Rexel & Wasco",
-    "count": 17
-  },
-  {
-    "company": "Richemont",
-    "count": 16
-  },
-  {
-    "company": "Jobgether",
-    "count": 15
-  },
-  {
-    "company": "Bij Oranje",
-    "count": 15
-  },
-  {
-    "company": "CGI",
-    "count": 15
-  },
-  {
-    "company": "Soma Works",
-    "count": 15
+    "company": "Werken voor Nederland",
+    "count": 18
   },
   {
     "company": "FERCHAU GmbH",
-    "count": 14
+    "count": 15
+  },
+  {
+    "company": "PricewaterhouseCoopers",
+    "count": 15
+  },
+  {
+    "company": "Richemont",
+    "count": 15
+  },
+  {
+    "company": "Ministerie van Defensie",
+    "count": 15
+  },
+  {
+    "company": "Lonza",
+    "count": 13
+  },
+  {
+    "company": "Just Eat Takeaway.com",
+    "count": 13
   },
   {
     "company": "KIND GmbH & Co. KG",
@@ -68,15 +60,11 @@
     "count": 12
   },
   {
-    "company": "Roche",
+    "company": "Andritz AG",
     "count": 12
   },
   {
-    "company": "Lonza",
-    "count": 12
-  },
-  {
-    "company": "Mokveld",
+    "company": "Soma Works",
     "count": 12
   },
   {
@@ -88,6 +76,14 @@
     "count": 11
   },
   {
+    "company": "Roche",
+    "count": 10
+  },
+  {
+    "company": "Dura Vermeer",
+    "count": 10
+  },
+  {
     "company": "Itera Campus",
     "count": 9
   },
@@ -96,7 +92,11 @@
     "count": 9
   },
   {
-    "company": "Accenture",
+    "company": "Jobgether",
     "count": 9
+  },
+  {
+    "company": "Advantest Europe GmbH",
+    "count": 8
   }
 ]
