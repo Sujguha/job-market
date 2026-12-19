@@ -1,7 +1,7 @@
 [
   {
     "company": "Job-Room",
-    "count": 126
+    "count": 119
   },
   {
     "company": "StackFuel GmbH",
@@ -9,30 +9,26 @@
   },
   {
     "company": "Zonneplan",
-    "count": 37
+    "count": 33
   },
   {
     "company": "Bosch Gruppe",
     "count": 25
   },
   {
-    "company": "Sentior, Ltd.",
-    "count": 24
+    "company": "Ministerie van Defensie",
+    "count": 20
   },
   {
     "company": "YER",
-    "count": 19
-  },
-  {
-    "company": "Werken voor Nederland",
     "count": 18
   },
   {
-    "company": "FERCHAU GmbH",
-    "count": 15
+    "company": "Sentior, Ltd.",
+    "count": 17
   },
   {
-    "company": "PricewaterhouseCoopers",
+    "company": "FERCHAU GmbH",
     "count": 15
   },
   {
@@ -40,35 +36,31 @@
     "count": 15
   },
   {
-    "company": "Ministerie van Defensie",
+    "company": "Werken voor Nederland",
     "count": 15
   },
   {
-    "company": "Lonza",
-    "count": 13
-  },
-  {
-    "company": "Just Eat Takeaway.com",
-    "count": 13
+    "company": "AT&S Austria Technologie & Systemtechnik AG",
+    "count": 14
   },
   {
     "company": "KIND GmbH & Co. KG",
-    "count": 12
-  },
-  {
-    "company": "AT&S Austria Technologie & Systemtechnik AG",
-    "count": 12
-  },
-  {
-    "company": "Andritz AG",
-    "count": 12
-  },
-  {
-    "company": "Soma Works",
-    "count": 12
+    "count": 13
   },
   {
     "company": "Unknown",
+    "count": 13
+  },
+  {
+    "company": "Andritz AG",
+    "count": 13
+  },
+  {
+    "company": "PricewaterhouseCoopers",
+    "count": 13
+  },
+  {
+    "company": "Roche",
     "count": 11
   },
   {
@@ -76,7 +68,19 @@
     "count": 11
   },
   {
-    "company": "Roche",
+    "company": "Lonza",
+    "count": 11
+  },
+  {
+    "company": "Just Eat Takeaway.com",
+    "count": 11
+  },
+  {
+    "company": "ilionx",
+    "count": 11
+  },
+  {
+    "company": "Jobgether",
     "count": 10
   },
   {
@@ -84,19 +88,15 @@
     "count": 10
   },
   {
-    "company": "Itera Campus",
-    "count": 9
-  },
-  {
     "company": "Passion for People GmbH",
     "count": 9
   },
   {
-    "company": "Jobgether",
+    "company": "Capgemini",
     "count": 9
   },
   {
-    "company": "Advantest Europe GmbH",
+    "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
     "count": 8
   }
 ]

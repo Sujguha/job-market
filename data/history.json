@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-09-02",
-    "total_postings": 675,
-    "by_country": {
-      "Germany": 246,
-      "Austria": 77,
-      "Switzerland": 178,
-      "Netherlands": 174
-    }
-  },
-  {
     "date": "2026-09-03",
     "total_postings": 671,
     "by_country": {
@@ -897,6 +887,16 @@
       "Austria": 421,
       "Switzerland": 577,
       "Netherlands": 742
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "total_postings": 2442,
+    "by_country": {
+      "Germany": 714,
+      "Austria": 425,
+      "Switzerland": 570,
+      "Netherlands": 733
     }
   }
 ]
